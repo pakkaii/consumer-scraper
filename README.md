@@ -42,6 +42,32 @@ You need Python 3.12 or later, git, and [uv](https://docs.astral.sh/uv/getting-s
 
 Claude work in this project runs on a Claude Max plan through Claude Code. Do not set `ANTHROPIC_API_KEY` anywhere: Claude Code would bill that key instead of the plan. The key check above reports it if one is set.
 
+## Phase 1: building the catalogue
+
+Run these in order. The first three are slow and only need to run once.
+
+```powershell
+uv run python -m tone_signal.download
+```
+
+```powershell
+uv run python -m tone_signal.catalogue_scan
+```
+
+```powershell
+uv run python -m tone_signal.review_scan
+```
+
+```powershell
+uv run python -m tone_signal.storefront
+```
+
+```powershell
+uv run python -m tone_signal.catalogue
+```
+
+The storefront step opens a browser window on your screen and browses Amazon's store pages slowly. It stops by itself if Amazon shows a CAPTCHA or block page. The results and the list of gaps are in [docs/phase1_catalogue.md](docs/phase1_catalogue.md).
+
 ## Folder layout
 
 Items marked with a phase number do not exist yet.
@@ -62,7 +88,11 @@ docs/
 src/tone_signal/
   settings.py            loads config.toml and .env, guards Claude billing
   check_gateway.py       free key check
-  catalogue.py           (Phase 1) builds products.csv
+  download.py            downloads the dataset files into data/raw/
+  catalogue_scan.py      (Phase 1) wide net: possibly-Logitech products in the dataset
+  review_scan.py         (Phase 1) pulls those products' reviews out of the big files
+  storefront.py          (Phase 1) lists products on the live Amazon storefronts; you run it
+  catalogue.py           (Phase 1) keep/leave-out rules; writes products.csv and the gap report
   historical.py          (Phase 2) dataset reviews into reviews.csv
   scrape.py              (Phase 3) recent reviews from a signed-in browser
   spend.py               (Phase 4) caps, ledger, dry run
@@ -73,7 +103,9 @@ src/tone_signal/
   weekly.py              (Phase 8) the weekly update command
 tests/                   automated checks, including the "done" checks
 data/
-  products.csv           (Phase 1)
+  products.csv           one row per parent ASIN
+  products_excluded.csv  near-misses left out of the catalogue, with the reason
+  interim/               working files rebuilt by the scripts (git-ignored)
   reviews.csv            (Phases 2 and 3)
   scores.csv             (Phase 5)
   ledger.csv             (Phase 4) one row per Jev request

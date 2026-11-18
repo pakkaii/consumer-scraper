@@ -9,6 +9,8 @@ browser_profile/
 
 # Raw dataset downloads: many GB, re-downloadable, and not ours to redistribute
 data/raw/
+# Intermediate working files, rebuilt by the scripts
+data/interim/
 
 # Run logs and scraper progress checkpoints
 logs/

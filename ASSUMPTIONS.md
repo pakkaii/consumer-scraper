@@ -71,6 +71,13 @@ The dataset has no licence and Amazon's terms do not allow redistribution. `revi
 - **Third-party accessories** titled "for Logitech" or "Compatible with Logitech" are left out.
 - **Dataset categories:** Electronics, Video_Games, Office_Products, Cell_Phones_and_Accessories and Musical_Instruments, about 15 GB of downloads. PC peripherals sit in Electronics (there is no Computers file); the others cover gaming gear, office keyboards and mice, tablet and phone accessories, and microphones. Phase 1 reports how many Logitech products each one holds, so an empty one can be dropped.
 
+### A12b. How a product is recognised (Phase 1)
+- A dataset product is kept when its store name is one of the company's stores **and** its title names one of the company's brands. Where the title has no brand at all, it is kept if the brand field agrees with the store.
+- The brand shown in `products.csv` is the one in the title, because the store field is wrong on some old listings (for example Logitech mice filed under "Jaybird").
+- Saitek products listed under the "Mad Catz" store are kept, because Mad Catz owned Saitek before Logitech. Their reviews before 15 September 2016 are still left out by the ownership date.
+- Left out, and listed in `data/products_excluded.csv`: genuine products sold only under a reseller's store name (about 60 found by the audit, mostly retailer bundles), and loose spare parts resold by parts sellers.
+- An independent audit of all 3,733 first-draft rows and all 4,277 non-renewed exclusions led to these rules. The rules were not re-audited after the change.
+
 ### A13. Share prices and index
 Daily prices come from Yahoo Finance's chart service (no key; Yahoo data is for personal use). The market index is the S&P 500. There is no automatic fallback: Stooq now blocks scripts, Nasdaq Data Link needs a key, and the free FRED service has only one year of S&P 500 history. If Yahoo stops working, the run stops and says so.
 
