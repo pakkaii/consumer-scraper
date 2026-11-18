@@ -1,8 +1,8 @@
 """The scoring rubric: the three questions Jev is asked about every review.
 
-DRAFT for Phase 4. The reason tags are the four starting tags from
-BUILD_PROMPT.md; Phase 5 proposes more after reading 200 reviews. Any change to
-the wording below changes RUBRIC_VERSION, so old and new scores are never mixed.
+The reason tags are the four starting tags from BUILD_PROMPT.md plus four added
+in Phase 5 after reading 200 reviews (approved 2026-11-19). Any change to the
+wording below changes RUBRIC_VERSION, so old and new scores are never mixed.
 
 Jev facts that shaped this (Vercel and TypeSafe docs, read 2026-11-19):
 - a Score question takes 2 to 10 levels, so tone uses nine worded levels;
@@ -36,17 +36,25 @@ TONE_LEVELS = [
 ]
 
 REASON_TAGS = [
-    ("defect", "The main point is that this unit is faulty: it arrived broken, stopped working, or a part or function fails. No comparison with earlier units or models."),
-    ("quality decline", "The main point is a comparison with the past: the product or brand is worse than an earlier purchase, an earlier model or how it used to be, even if the complaint is a failure."),
-    ("price", "The main point is the price or value for money, whether good or bad."),
-    ("other", "Anything else, including general praise, features, comfort, ease of use, or no clear reason."),
+    ("defect", "The main point is a fault in this unit, with no sign it worked properly first: it arrived broken, dead or incomplete, or a part or function does not work. Not a connection or software problem."),
+    ("durability", "The main point is how well the product holds up: it worked at first and then failed, broke, wore out or stopped holding a charge, or it is fragile or sturdy, or it has lasted for years. Not how long one battery charge lasts, and not a complaint that an earlier unit lasted longer."),
+    ("software or connectivity", "The main point is drivers, apps, firmware, setup, pairing or the connection: input that lags, freezes or disconnects, or whether it works with a particular device or system, even if the reviewer calls it faulty."),
+    ("design or comfort", "The main point is how the product is designed, not how well it works or holds up: size, weight, shape, fit, comfort, looks, layout, feel in the hand, click or key noise, or a feature it has or lacks."),
+    ("performance", "The main point is how well a named function performs on a working unit: sound, picture or microphone quality, tracking accuracy, responsiveness, range, or how long a battery charge lasts. Not a bare 'works great'."),
+    ("quality decline", "The main point is that the product or brand has got worse: worse than the same product bought before, its earlier version or how the brand used to be, even if the complaint is a failure. Not a comparison with another brand."),
+    ("price", "The main point is price or value for money, good or bad. Not a review that mainly describes a specific quality or fault and mentions price in passing."),
+    ("other", "None of the above: praise or a complaint with no specific reason, such as 'love it', 'works great' or 'terrible', or a review mainly about the seller, delivery or a wrong item."),
 ]
 
 TONE_INSTRUCTIONS = (
     "How does the reviewer feel about the product itself, judging only by what the review says? "
     "Ignore feelings about the seller, delivery or packaging." + UNTRUSTED
 )
-REASON_INSTRUCTIONS = "What is the main reason for the reviewer's opinion of the product?" + UNTRUSTED
+REASON_INSTRUCTIONS = (
+    "What is the main reason the reviewer gives for liking or disliking the product? "
+    "The choices cover praise and complaints alike. "
+    "If there are several reasons, pick the one in the title, or else the one given the most words." + UNTRUSTED
+)
 SELLER_INSTRUCTIONS = (
     "Is this review only about the seller, shipping, delivery, packaging or receiving the wrong item? "
     "Answer yes only if it says nothing about how the product itself looks, works or lasts. "
@@ -76,7 +84,7 @@ def questions() -> list[dict]:
 
 def _version() -> str:
     digest = hashlib.sha256(json.dumps(questions(), sort_keys=True).encode()).hexdigest()[:8]
-    return f"draft2-{digest}"
+    return f"v1-{digest}"   # keep this prefix: changing it makes every scored review look unscored
 
 
 RUBRIC_VERSION = _version()
@@ -93,7 +101,7 @@ def as_markdown() -> str:
     lines = [
         "# Scoring rubric",
         "",
-        f"Version `{RUBRIC_VERSION}`. **Draft**: the reason tags are the four starting tags; more may be added in Phase 5.",
+        f"Version `{RUBRIC_VERSION}`. Eight reason tags: the four starting tags plus four added in Phase 5 after reading 200 reviews.",
         "",
         "Written by `uv run python -m tone_signal.rubric` from `src/tone_signal/rubric.py`. Edit that file, not this one.",
         "",

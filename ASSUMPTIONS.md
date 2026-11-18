@@ -30,6 +30,12 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - **Left out for now:** FY2024Q1 (4,247 reviews, thin) and FY2024Q2 (1,078, partial). The test does not use them.
 - **Vercel's figure for the 10-review test:** the usage page showed US$0 (you, 2026-11-19); ours is US$0.000474. The amount is too small for the page to display, so the two cannot be compared as a ratio yet. Vercel's per-request cost figures in the replies matched ours exactly. The estimate is left unadjusted (ratio 1.0) until a stage is large enough to show on the page.
 
+### A2d. Reason tags (decided)
+- **Decided by you 2026-11-19:** add durability, software or connectivity, design or comfort, and performance to the four starting tags. "Defect" now means a fault with no sign the unit worked properly first.
+- **Wording:** the eight descriptions were checked against the first 200 sample reviews before any paid request. The checks found pairs of tags that both fitted the same review (for example lag: defect or connectivity; "lasts": lifespan or battery charge; "great for the price"). Each description now says what it leaves to its neighbour. None of this has been measured on Jev yet; the 200-review stage and the comparison with Claude are the test.
+- **Rubric version:** `v1-` plus a hash of the question wording. The 10 Phase 4 test rows in `data/scores.csv` carry the old version `draft2-3ba2bcc6`.
+- **Rule for anything that reads `scores.csv`:** it is append-only and can hold several rows per review (one per rubric version). Use only rows whose model and rubric version match the current ones, one row per review key.
+
 ### A3. Scraping Amazon while signed in is against Amazon's site terms
 - **Found:** Amazon's Conditions of Use (version dated 14 August 2026, read from an archive.org copy saved 3 November 2026 because the live page blocks automated reading) exclude "any use of data mining, robots, or similar data gathering and extraction tools". Amazon also shows a block page to automated agents.
 - **Risk:** Phase 3 runs in a browser signed in to your personal account, so a restriction or closure would fall on that account.

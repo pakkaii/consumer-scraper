@@ -192,7 +192,8 @@ def test_guard_check_raises_before_anything_is_sent(tmp_path):
 def test_rubric_has_nine_tone_levels_within_jevs_limit_and_maps_to_minus5_plus5():
     questions = {q["name"]: q for q in rubric.questions()}
     assert len(questions["tone"]["levels"]) == 9 <= 10
-    assert [c["value"] for c in questions["reason"]["choices"]] == ["defect", "quality decline", "price", "other"]
+    assert [c["value"] for c in questions["reason"]["choices"]] == [
+        "defect", "durability", "software or connectivity", "design or comfort", "performance", "quality decline", "price", "other"]
     assert questions["seller_or_shipping_only"]["type"] == "predicate"
     assert (rubric.position_to_tone(0), rubric.position_to_tone(4), rubric.position_to_tone(8)) == (-5.0, 0.0, 5.0)
     assert rubric.position_to_tone(6.4) == 3.0

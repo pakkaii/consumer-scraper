@@ -283,7 +283,7 @@ def run(reviews: list[dict], config: dict, key: str, calibration: dict, show_raw
 
 
 def print_table(summary: dict) -> None:
-    print(f"\n{'stars':>5} {'chars':>6} {'tone':>6} {'conf':>5}  {'reason':<16} {'conf':>5} {'seller?':<10} {'tokens':>6} {'cost $':>11}  excerpt")
+    print(f"\n{'stars':>5} {'chars':>6} {'tone':>6} {'conf':>5}  {'reason':<24} {'conf':>5} {'seller?':<10} {'tokens':>6} {'cost $':>11}  excerpt")
     total_tokens, total_cost = 0, Decimal(0)
 
     def two(value) -> str:
@@ -294,11 +294,11 @@ def print_table(summary: dict) -> None:
         excerpt = " ".join((review["title"] + ": " + review["text"]).split())[:60]
         seller = row["seller_or_shipping_only"] + ("" if row["seller_probability"] is None else f" {row['seller_probability']:.2f}")
         tone = "refused" if row["tone"] is None else f"{row['tone']:+.2f}"
-        print(f"{review['rating']:>5} {result['chars']:>6} {tone:>6} {two(row['tone_confidence']):>5}  {str(row['reason']):<16} "
+        print(f"{review['rating']:>5} {result['chars']:>6} {tone:>6} {two(row['tone_confidence']):>5}  {str(row['reason']):<24} "
               f"{two(row['reason_confidence']):>5} {seller:<10} {row['input_tokens']:>6} {row['cost_usd']:>11}  {excerpt}")
         total_tokens += row["input_tokens"]
         total_cost += Decimal(row["cost_usd"])
-    print(f"{'TOTAL':>5} {'':>6} {'':>6} {'':>5}  {'':<16} {'':>5} {'':<10} {total_tokens:>6} {total_cost:>11.9f}")
+    print(f"{'TOTAL':>5} {'':>6} {'':>6} {'':>5}  {'':<24} {'':>5} {'':<10} {total_tokens:>6} {total_cost:>11.9f}")
 
 
 def main(argv: list[str] | None = None) -> int:

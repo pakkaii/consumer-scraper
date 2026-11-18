@@ -6,7 +6,7 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
-- Phase 4 (Jev walkthrough and 10-review test) is done. Phase 5 (scoring) has started: an even sample of 72,000 reviews is planned, and the reason tags are being settled.
+- Phase 4 (Jev walkthrough and 10-review test) is done. Phase 5 (scoring) has started: an even sample of 72,000 reviews is planned, the rubric has eight reason tags, and the first stage (10 reviews) is scored. The 200, 1,000 and remaining stages each wait for the owner's go-ahead.
 - Phases 6 and 7 are not started.
 
 ## Setup
@@ -167,6 +167,7 @@ report.md                (Phase 7)
 | Catalogue build | under 1 minute | US$0 |
 | Historical reviews build | about 1 minute | US$0 |
 | Jev 10-review test (10 requests, 11,289 tokens) | about 1 second a request | US$0.000474 (Vercel's usage page shows US$0) |
+| Scoring stage 1: 10 reviews, eight-tag rubric (12,868 tokens) | about 1 second a request | US$0.000540 (projected US$0.000544) |
 
 Later phases add their measured figures here.
 
