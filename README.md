@@ -6,7 +6,8 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
-- Phases 4 to 7 are not started.
+- Phase 4 (Jev walkthrough and 10-review test) is done. Phase 5 (scoring) has started: an even sample of 72,000 reviews is planned, and the reason tags are being settled.
+- Phases 6 and 7 are not started.
 
 ## Setup
 
@@ -88,7 +89,15 @@ Every Jev request goes through the spend controls in `src/tone_signal/spend.py`.
 uv run python -m tone_signal.score --sample ten --dry-run
 ```
 
-The real runs are `--sample one --show-raw` (one review, raw request and reply), `--sample ten` (the 10-review test) and `--limit 200` (the next 200 unscored reviews). Until one request has succeeded, a real run also needs `--owner-confirmed-settings`, which you add only after checking that Auto-reload is off and the key budget is set in Vercel. Spend is recorded in `data/ledger.csv`, scores in `data/scores.csv`, and the questions asked are in [rubric.md](rubric.md).
+The real runs are `--sample one --show-raw` (one review, raw request and reply), `--sample ten` (the 10-review test) and `--limit 200` (the next 200 unscored reviews in the sample plan).
+
+The sample plan is the list of reviews to score: 2,000 from each full fiscal quarter, 72,000 in all (ASSUMPTIONS.md A2c). Build it once with:
+
+```powershell
+uv run python -m tone_signal.sample
+```
+
+Raising `per_quarter` under `[sample]` in `config.toml` and running that command again adds more reviews without changing the ones already picked. Until one request has succeeded, a real run also needs `--owner-confirmed-settings`, which you add only after checking that Auto-reload is off and the key budget is set in Vercel. Spend is recorded in `data/ledger.csv`, scores in `data/scores.csv`, and the questions asked are in [rubric.md](rubric.md).
 
 ## Folder layout
 
@@ -118,6 +127,7 @@ src/tone_signal/
   fiscal.py              turns a date into a fiscal quarter
   historical.py          (Phase 2) dataset reviews into reviews.csv
   scrape.py              (Phase 3, on hold) recent reviews
+  sample.py              (Phase 5) picks the reviews to score, evenly by quarter
   spend.py               (Phase 4) caps, ledger, dry run
   jev.py                 (Phase 4) one Jev request and its response
   score.py               (Phase 5) scoring runs
@@ -156,6 +166,7 @@ report.md                (Phase 7)
 | Review scan (85 million reviews) | about 10 minutes | US$0 |
 | Catalogue build | under 1 minute | US$0 |
 | Historical reviews build | about 1 minute | US$0 |
+| Jev 10-review test (10 requests, 11,289 tokens) | about 1 second a request | US$0.000474 (Vercel's usage page shows US$0) |
 
 Later phases add their measured figures here.
 

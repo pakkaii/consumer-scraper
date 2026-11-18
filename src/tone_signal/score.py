@@ -30,6 +30,7 @@ from pathlib import Path
 
 from tone_signal import jev, rubric
 from tone_signal.historical import REVIEWS_PATH
+from tone_signal.sample import read_plan
 from tone_signal.settings import ROOT, SetupError, get_gateway_key, load_config
 from tone_signal.spend import CapReached, RunLock, SpendGuard, cost_usd, has_paid_request
 
@@ -108,10 +109,19 @@ def pick_sample(kind: str, reviews) -> list[dict]:
     return [best[slot] for slot in plan if slot in best]
 
 
-def pick_next(limit: int | None, reviews, already: set[str]) -> list[dict]:
-    """The next unscored reviews, in review-key order (keys are hashes, so this is an even spread over time)."""
-    waiting = {review["review_key"]: review for review in reviews if review["review_key"] not in already}
-    ordered = [waiting[key] for key in sorted(waiting)]
+def pick_next(limit: int | None, reviews, already: set[str], plan: list[str] | None = None) -> list[dict]:
+    """The next unscored reviews, in sample-plan order (see sample.py). Without a plan: review-key order."""
+    if plan is None:
+        waiting = {review["review_key"]: review for review in reviews if review["review_key"] not in already}
+        wanted = sorted(waiting)
+    else:
+        wanted = [key for key in dict.fromkeys(plan) if key not in already]
+        if limit is not None:
+            wanted = wanted[:limit]
+        needed = set(wanted)
+        waiting = {review["review_key"]: review for review in reviews if review["review_key"] in needed}
+        wanted = [key for key in wanted if key in waiting]
+    ordered = [waiting[key] for key in wanted]
     return ordered if limit is None else ordered[:limit]
 
 
@@ -295,8 +305,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Score reviews with Jev under the spend controls.")
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--sample", choices=["one", "ten"], help="the fixed test reviews")
-    group.add_argument("--limit", type=int, help="score the next N unscored reviews")
-    group.add_argument("--all", action="store_true", help="score every unscored review (still stops at the caps)")
+    group.add_argument("--limit", type=int, help="score the next N unscored reviews in the sample plan")
+    group.add_argument("--all", action="store_true", help="score every unscored review in the sample plan (still stops at the caps)")
     parser.add_argument("--dry-run", action="store_true", help="print counts and estimated cost; send nothing")
     parser.add_argument("--show-raw", action="store_true", help="print the raw request and reply for each review")
     parser.add_argument("--owner-confirmed-settings", action="store_true",
@@ -316,8 +326,9 @@ def main(argv: list[str] | None = None) -> int:
             reviews = [review for review in chosen if review["review_key"] not in already]
             skipped = len(chosen) - len(reviews)
         else:
-            reviews = pick_next(None if args.all else args.limit, iter_reviews(), already)
-            skipped = len(already)
+            plan = read_plan()
+            reviews = pick_next(None if args.all else args.limit, iter_reviews(), already, plan)
+            skipped = len(already & set(plan))
         dry_run(reviews, config, calibration, skipped)
         if args.dry_run or not reviews:
             return 0

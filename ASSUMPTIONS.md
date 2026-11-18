@@ -23,6 +23,13 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - **Effect:** the US$5 key budget is the tightest limit. The script's own cap, `max_usd_project = 10.00`, is above it, so Vercel would refuse requests (error 402) before the script's project cap is reached. Raise the key budget or lower the cap if you want them to match; only you change either.
 - I will ask you to confirm both settings again before the first paid request in Phase 4.
 
+### A2c. How many reviews to score (decided)
+- **Found in Phase 4:** scoring all 509,848 reviews would cost about US$20 to US$22, more than the US$5 key budget, the US$10 project cap and the US$20 balance.
+- **Decided by you 2026-11-19:** score an even sample of 72,000 first (2,000 from each of the 36 full quarters, FY2015Q1 to FY2023Q4, about US$3), then the rest later in batches.
+- **How:** `[sample]` in `config.toml` and `src/tone_signal/sample.py`. Raising `per_quarter` only adds reviews, so nothing already scored is wasted.
+- **Left out for now:** FY2024Q1 (4,247 reviews, thin) and FY2024Q2 (1,078, partial). The test does not use them.
+- **Vercel's figure for the 10-review test:** the usage page showed US$0 (you, 2026-11-19); ours is US$0.000474. The amount is too small for the page to display, so the two cannot be compared as a ratio yet. Vercel's per-request cost figures in the replies matched ours exactly. The estimate is left unadjusted (ratio 1.0) until a stage is large enough to show on the page.
+
 ### A3. Scraping Amazon while signed in is against Amazon's site terms
 - **Found:** Amazon's Conditions of Use (version dated 14 August 2026, read from an archive.org copy saved 3 November 2026 because the live page blocks automated reading) exclude "any use of data mining, robots, or similar data gathering and extraction tools". Amazon also shows a block page to automated agents.
 - **Risk:** Phase 3 runs in a browser signed in to your personal account, so a restriction or closure would fall on that account.

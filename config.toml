@@ -149,6 +149,13 @@ stages = [10, 200, 1000]        # then "the rest"; each stage waits for a go-ahe
 max_estimate_gap = 0.20         # stop if Vercel's figure and ours differ by more than 20%
 weekly_new_review_cap = 1000    # proposed; the weekly command scores at most this many new reviews
 
+[sample]
+# Which reviews get scored. Approved 2026-11-19: 2,000 from each full quarter (72,000),
+# with the rest to follow in batches. Raising per_quarter only adds reviews.
+per_quarter = 2000
+first_quarter = "FY2015Q1"
+last_quarter = "FY2023Q4"       # FY2024Q1 and Q2 are thin or partial and are not used in the test
+
 [signal]
 sparse_quarter_threshold = 100  # quarters with fewer scored reviews are flagged
 baseline_quarters = 4           # signal = quarter mean tone minus mean of the previous four
