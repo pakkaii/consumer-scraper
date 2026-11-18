@@ -80,6 +80,16 @@ uv run python -m tone_signal.historical
 
 It writes `data/reviews.csv` (about 250 MB, kept out of git) and the counts by fiscal quarter in [docs/phase2_reviews.md](docs/phase2_reviews.md).
 
+## Phase 4: scoring with Jev
+
+Every Jev request goes through the spend controls in `src/tone_signal/spend.py`. Always look at the dry run first; it sends nothing.
+
+```powershell
+uv run python -m tone_signal.score --sample ten --dry-run
+```
+
+The real runs are `--sample one --show-raw` (one review, raw request and reply), `--sample ten` (the 10-review test) and `--limit 200` (the next 200 unscored reviews). Until one request has succeeded, a real run also needs `--owner-confirmed-settings`, which you add only after checking that Auto-reload is off and the key budget is set in Vercel. Spend is recorded in `data/ledger.csv`, scores in `data/scores.csv`, and the questions asked are in [rubric.md](rubric.md).
+
 ## Folder layout
 
 Items marked with a phase number do not exist yet.
