@@ -23,7 +23,7 @@ currency = "USD"
 # if the review counts justify it (see ASSUMPTIONS.md A10).
 reviews_start = "2014-04-01"
 dataset_end = "2023-09-13"      # last review timestamp found in the Electronics file
-scrape_start = "2023-07-01"     # Phase 3 stops paging at reviews older than this
+scrape_start = "2023-07-01"     # Phase 3 (on hold, ASSUMPTIONS.md A3) would stop at reviews older than this
 # No end date: the weekly update always runs up to "today".
 
 [fiscal_calendar]
@@ -47,8 +47,9 @@ FY2026 = ["2025-06-27", "2025-09-26", "2025-12-26", "2026-03-31"]
 FY2027 = ["2026-06-26", "2026-09-25"]                              # Q3 and Q4 not yet reported
 
 [catalogue]
-# Amazon blocks automated readers, so these storefront links come from search
-# results only and are NOT yet confirmed by opening the page. See ASSUMPTIONS.md A2.
+# Storefront addresses. The first two groups were opened by hand by the project
+# owner; "other" ones come from search results only. Amazon refused the automated
+# collector, so none of them has been read by a program (ASSUMPTIONS.md A2, A3).
 storefront_confirmed = true     # main Logitech store, confirmed by the project owner on 2026-11-18
 storefront_url = "https://www.amazon.com/stores/Logitech/page/01EFDE77-7D1A-41D7-9EEA-7C2FA22AB12F"
 # Opened by the project owner in a normal browser on 2026-11-18:

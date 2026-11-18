@@ -2,6 +2,14 @@
 
 Written by `uv run python -m tone_signal.catalogue`. Re-run it to refresh this file.
 
+## How to read the files
+
+- A **parent ASIN** is Amazon's ID for a product; a **variant ASIN** is the ID of one colour or size of it. Variants listed are only those seen in the dataset's reviews, so a blank cell means none was seen.
+- **found_in** says which source listed the product. **brand** is the brand named in the title and can differ from **store**, which is wrong on some old listings.
+- **dataset_reviews** and the first and last review dates cover the whole dataset back to 1999, before the study window is applied.
+- The **url** is built from the parent ASIN and has not been opened.
+- A **near-miss** is a listing that mentions the company but was left out, for example a third-party case.
+
 ## Counts
 
 - Products in `data/products.csv`: **3,659** (one row per parent ASIN, no repeats)
@@ -34,8 +42,8 @@ Written by `uv run python -m tone_signal.catalogue`. Re-run it to refresh this f
 
 ### Products found in only one source
 
-- **The live storefront has not been collected yet.** Every product is currently "dataset only".
-  Run `uv run python -m tone_signal.storefront`, then re-run the catalogue.
+- **The live storefront could not be collected.** Amazon refused the browser the collector uses (ASSUMPTIONS.md A3), so every product is "dataset only".
+- Missing as a result: products launched after about September 2023, and products the dataset never saw a review for.
 
 ### Lookalike and near-miss products left out
 

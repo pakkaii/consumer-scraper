@@ -9,6 +9,9 @@ browser_profile/
 
 # Raw dataset downloads: many GB, re-downloadable, and not ours to redistribute
 data/raw/
+# Full review text: too large for GitHub (100 MB file limit) and not ours to share
+data/reviews.csv
+data/*.part
 # Intermediate working files, rebuilt by the scripts
 data/interim/
 

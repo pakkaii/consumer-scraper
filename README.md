@@ -1,8 +1,12 @@
-# Amazon review tone signal
+﻿# Amazon review tone signal
 
 Turns one company's Amazon US customer reviews into a quarterly tone signal and tests whether that signal leads the company's reported revenue. First company: Logitech (LOGI). The full brief is in `BUILD_PROMPT.md`.
 
-**Status:** Phase 0 (setup) is built and the key check passes with a real key. Phases 1 to 8 are not started.
+**Status:**
+
+- Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
+- Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
+- Phases 4 to 7 are not started.
 
 ## Setup
 
@@ -14,7 +18,7 @@ You need Python 3.12 or later, git, and [uv](https://docs.astral.sh/uv/getting-s
    uv sync
    ```
 
-2. Create a Vercel account, buy US$5 of AI Gateway credits, switch auto top-up off and create a key with a US$5 budget. The click-by-click steps are in [docs/phase0_setup.md](docs/phase0_setup.md), section 4.
+2. Create a Vercel account, buy AI Gateway credits (the smallest purchase offered was US$20), switch auto top-up off and create a key with a US$5 budget. The click-by-click steps are in [docs/phase0_setup.md](docs/phase0_setup.md), section 4.
 
 3. Copy the key placeholder file, then paste your key into it after `AI_GATEWAY_API_KEY=`:
 
@@ -59,14 +63,22 @@ uv run python -m tone_signal.review_scan
 ```
 
 ```powershell
-uv run python -m tone_signal.storefront
-```
-
-```powershell
 uv run python -m tone_signal.catalogue
 ```
 
-The storefront step opens a browser window on your screen and browses Amazon's store pages slowly. It stops by itself if Amazon shows a CAPTCHA or block page. The results and the list of gaps are in [docs/phase1_catalogue.md](docs/phase1_catalogue.md).
+The results and the list of gaps are in [docs/phase1_catalogue.md](docs/phase1_catalogue.md).
+
+**Do not run `tone_signal.storefront`.** It was meant to list products on the live Amazon stores. Amazon refused it, and a signed-in test ended with a temporary account lock (ASSUMPTIONS.md A3). The file is kept only as a record.
+
+## Phase 2: historical reviews
+
+Needs the Phase 1 commands to have run first.
+
+```powershell
+uv run python -m tone_signal.historical
+```
+
+It writes `data/reviews.csv` (about 250 MB, kept out of git) and the counts by fiscal quarter in [docs/phase2_reviews.md](docs/phase2_reviews.md).
 
 ## Folder layout
 
@@ -91,22 +103,24 @@ src/tone_signal/
   download.py            downloads the dataset files into data/raw/
   catalogue_scan.py      (Phase 1) wide net: possibly-Logitech products in the dataset
   review_scan.py         (Phase 1) pulls those products' reviews out of the big files
-  storefront.py          (Phase 1) lists products on the live Amazon storefronts; you run it
+  storefront.py          (Phase 1) live storefront collector; blocked by Amazon, do not run
   catalogue.py           (Phase 1) keep/leave-out rules; writes products.csv and the gap report
+  fiscal.py              turns a date into a fiscal quarter
   historical.py          (Phase 2) dataset reviews into reviews.csv
-  scrape.py              (Phase 3) recent reviews from a signed-in browser
+  scrape.py              (Phase 3, on hold) recent reviews
   spend.py               (Phase 4) caps, ledger, dry run
   jev.py                 (Phase 4) one Jev request and its response
   score.py               (Phase 5) scoring runs
   signal.py              (Phase 6) quarterly signal and charts
   backtest.py            (Phase 7) prediction rule and held-out test
-  weekly.py              (Phase 8) the weekly update command
+  weekly.py              (Phase 8, on hold) the weekly update command
 tests/                   automated checks, including the "done" checks
 data/
   products.csv           one row per parent ASIN
   products_excluded.csv  near-misses left out of the catalogue, with the reason
   interim/               working files rebuilt by the scripts (git-ignored)
-  reviews.csv            (Phases 2 and 3)
+  reviews.csv            every review, 250 MB (git-ignored)
+  review_counts_by_quarter.csv  reviews per fiscal quarter
   scores.csv             (Phase 5)
   ledger.csv             (Phase 4) one row per Jev request
   check_set.csv          (Phase 5) the 50 reviews re-scored every week
@@ -126,6 +140,12 @@ report.md                (Phase 7)
 |---|---|---|
 | Phase 0 key check, public catalogue part | under 1 second | US$0 (no key used) |
 | Phase 0 key check, with a key | about 2.5 seconds | US$0 (balance US$20 before and after) |
+
+| Dataset download (10 files, 15 GB) | about 20 minutes at 15 MB a second | US$0 |
+| Metadata scan (4 million products) | about 4 minutes | US$0 |
+| Review scan (85 million reviews) | about 10 minutes | US$0 |
+| Catalogue build | under 1 minute | US$0 |
+| Historical reviews build | about 1 minute | US$0 |
 
 Later phases add their measured figures here.
 

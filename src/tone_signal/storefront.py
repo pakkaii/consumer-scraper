@@ -209,10 +209,42 @@ def crawl_store(page, store_url: str, done: set[str], max_pages: int) -> int:
     return new_rows
 
 
+def signin_test(page, store_url: str) -> int:
+    """One-page test: does Amazon serve a store page to this window once you are signed in?
+
+    The window opens on a blank page. You type Amazon's address and sign in
+    yourself; this script never sees, types or stores your password. After you
+    press Enter in the terminal it opens exactly one store page and reports the
+    result. It saves nothing to the catalogue files.
+    """
+    print()
+    print("A browser window is open. In that window:")
+    print("  1. Type  amazon.com  in the address bar and press Enter.")
+    print("  2. Sign in to your Amazon account by hand, as you normally would.")
+    print("  3. If Amazon shows an error or a puzzle instead, do nothing more in the window.")
+    print()
+    input("When you are signed in (or stuck), come back here and press Enter... ")
+    try:
+        links = visit(page, clean_store_url(store_url))
+    except Blocked as stop:
+        log(f"SIGN-IN TEST FAILED: {stop}. Page title: '{page.title()[:80]}'. Address: {page.url[:120]}")
+        return 3
+    products = extract_products(links)
+    sub_pages = extract_store_pages(links, store_url)
+    log(f"SIGN-IN TEST PASSED: store page loaded with {len(products)} products and {len(sub_pages)} sub-page links.")
+    for asin, title in list(products.items())[:5]:
+        print(f"    {asin}  {title[:70]}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="List products on the live Amazon storefronts in config.toml.")
     parser.add_argument("--max-pages", type=int, default=MAX_PAGES_PER_STORE, help="sub-pages to visit per store")
     parser.add_argument("--first-store-only", action="store_true", help="test run: only the main store")
+    parser.add_argument(
+        "--signin-test", action="store_true",
+        help="wait while you sign in by hand, then try ONE store page and report what Amazon answers",
+    )
     args = parser.parse_args(argv)
 
     try:
@@ -245,6 +277,11 @@ def main(argv: list[str] | None = None) -> int:
             print("STOP: could not open Chrome or Edge.")
             return 2
         page = context.pages[0] if context.pages else context.new_page()
+        if args.signin_test:
+            try:
+                return signin_test(page, stores[0])
+            finally:
+                context.close()
         try:
             for store_url in stores:
                 log(f"store: {store_url}")

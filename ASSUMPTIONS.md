@@ -29,6 +29,9 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - **Assumed:** you still want Phase 3 as written. The scraper will stop at any CAPTCHA, sign-in challenge or block page and will never try to get past one.
 - **Needed by:** Phase 3. Say so earlier if you would rather use a separate Amazon account or drop the recent-review collection.
 
+- **Outcome 2026-11-18:** the storefront collector got error 429 on its first page, signed out. A one-page signed-in test then ended with amazon.com temporarily locking your account at sign-in. The program-driven browser route is closed. I will not build Phase 3 on it or try to disguise the browser.
+- **Decided by you 2026-11-18:** run the study on historical data only (Phases 2, 4, 5, 6, 7). If the signal works, look for a source of recent reviews afterwards and apply the findings to it. Phases 3 and 8 are on hold, and the storefront half of Phase 1 is a recorded gap.
+
 ### A4. The dataset is thin from April 2023, three months before the scraper starts
 - **Found:** the dataset's monthly Electronics count falls from about 420,000 in early 2023 to 257,000 in April and 3,800 in September. BUILD_PROMPT.md starts the scraper at July 2023.
 - **Effect:** April to June 2023 would rest on a shrinking sample, and the July to September overlap used to measure scraper coverage is small.
@@ -60,8 +63,12 @@ Revenue is reported for the period ending on the Friday (generally 13 weeks), so
 ### A10. The study starts at Q1 FY2015 (April 2014)
 FY2015 is the earliest year researched so far; FY2016 is the first with every quarter end quoted in a filing. Earlier years can be added after Phase 2 shows the review counts.
 
+**Phase 2 result:** 136,404 reviews fall before April 2014 (43,057 in 2013, 20,972 in 2012, 16,673 in 2011). Adding FY2012 to FY2014 would give 12 more quarters. It needs those years' quarter-end dates from the 10-K filings. Not done; say if you want it before Phase 7.
+
 ### A11. Dataset terms: keep the repository private
-The dataset has no licence and Amazon's terms do not allow redistribution. `reviews.csv` is committed to the local repository as BUILD_PROMPT.md asks, but the repository should never be pushed to a public host. The review key is a hash (a scrambled fingerprint that cannot be turned back into the original) of user ID, ASIN and timestamp, so raw reviewer IDs are not stored. The raw files repeat some rows with the same three values; those collapse into one review, and Phase 2 reports how many.
+The dataset has no licence and Amazon's terms do not allow redistribution, so the repository should never be made public.
+
+**`data/reviews.csv` is not stored in git.** This departs from BUILD_PROMPT.md, which lists the CSV files in the repository. The file is 250 MB and GitHub refuses files over 100 MB; it also holds the full review text. It stays on this computer only. `data/review_counts_by_quarter.csv` is the committed summary. To rebuild the file on another computer, run the Phase 1 commands in the README and then `uv run python -m tone_signal.historical`. The review key is a hash (a scrambled fingerprint that cannot be turned back into the original) of user ID, ASIN and timestamp, so raw reviewer IDs are not stored. The raw files repeat some rows with the same three values; those collapse into one review, and Phase 2 reports how many.
 
 ### A12. Catalogue rules, for approval in Phase 1
 - **Brands:** `config.toml` lists ten brand names with the date each joined Logitech. Reviews of a brand before that date are left out, because the revenue was not Logitech's. The Ultimate Ears date (1 September 2008) is assumed; only the announcement date was found.
@@ -77,6 +84,18 @@ The dataset has no licence and Amazon's terms do not allow redistribution. `revi
 - Saitek products listed under the "Mad Catz" store are kept, because Mad Catz owned Saitek before Logitech. Their reviews before 15 September 2016 are still left out by the ownership date.
 - Left out, and listed in `data/products_excluded.csv`: genuine products sold only under a reseller's store name (about 60 found by the audit, mostly retailer bundles), and loose spare parts resold by parts sellers.
 - An independent audit of all 3,733 first-draft rows and all 4,277 non-renewed exclusions led to these rules. The rules were not re-audited after the change.
+
+### A12c. Conventions in products.csv and reviews.csv (Phases 1 and 2)
+- **Extra columns.** `products.csv` adds brand, store, dataset_file and dataset_reviews to the columns in BUILD_PROMPT.md. `reviews.csv` adds fiscal_quarter and brand.
+- **Product URL** is built as `https://www.amazon.com/dp/<parent ASIN>` and has not been opened.
+- **Variant ASINs** are only those seen in the dataset's reviews. A blank cell means none was seen, not that the product has no variants.
+- **Counts and dates in products.csv** cover the whole dataset back to 1999, before the study window and ownership dates are applied.
+- **Review dates** are the UTC calendar date of the timestamp. A review posted on a US evening is dated the next day, which can move it across a quarter end.
+- **Source URL** is the dataset file the review came from. The dataset has no link to the individual review.
+- **Text cleaning.** HTML line breaks and codes are converted, and Amazon's video and product placeholders are removed. Nothing else is changed.
+- **Title-only reviews** (259) are kept; Jev will be sent title and text together.
+- **Not removed:** about 2,200 Spanish reviews (0.4%, rising to about 1% of reviews from 2021), and 52 reviews whose text repeats another review of the same product.
+- **Thin end of the dataset.** FY2024Q1 (4,247 reviews) and FY2024Q2 (1,078, partial) are flagged and will be left out of the test. The usable range is 36 quarters, FY2015Q1 to FY2023Q4.
 
 ### A13. Share prices and index
 Daily prices come from Yahoo Finance's chart service (no key; Yahoo data is for personal use). The market index is the S&P 500. There is no automatic fallback: Stooq now blocks scripts, Nasdaq Data Link needs a key, and the free FRED service has only one year of S&P 500 history. If Yahoo stops working, the run stops and says so.
