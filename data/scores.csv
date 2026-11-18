@@ -1,0 +1,11 @@
+review_key,model,rubric_version,scored_at_utc,tone_position,tone,tone_confidence,reason,reason_confidence,seller_probability,seller_or_shipping_only,seller_confidence,input_tokens,cost_usd,truncated,refused,answered_by,generation_id
+0000eb710ba6a0cc2290b04d,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T16:51:40Z,1.04,-3.7,0.94,defect,0.91,0.01,false,0.98,988,0.000041496,false,,typesafe-ai/jev-1.14.0,gen_01M7QS4GJHJ6S2G5MPQ6AJ6204
+000202ff99de9f1451cbc89d,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:41Z,0.06,-4.925,0.98,defect,0.99,0.02,false,0.96,922,0.000038724,false,,typesafe-ai/jev-1.14.0,gen_01M7QSN1MJMD23743XWM7EB8ZQ
+000acda0ab03b7d1147d248b,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:41Z,0.05,-4.938,0.99,defect,0.29,0.01,false,0.98,1117,0.000046914,false,,typesafe-ai/jev-1.14.0,gen_01M7QSN27DD2SVC92BEKF1VR63
+00092566bee1ecdf55b8b75f,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:42Z,2.9,-1.375,0.96,defect,0.87,0.01,false,0.98,934,0.000039228,false,,typesafe-ai/jev-1.14.0,gen_01M7QSN2QVTV3QH6DAEVJ37E2K
+000fc397abd5f94542fb98be,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:43Z,3.89,-0.137,0.6,price,0.77,0.02,false,0.96,1838,0.000077196,true,,typesafe-ai/jev-1.14.0,gen_01M7QSN3CB5934NM23XQAVCKX0
+000466fea62c051020a90a38,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:43Z,1.61,-2.987,0.73,defect,0.79,0.01,false,0.98,1010,0.000042420,false,,typesafe-ai/jev-1.14.0,gen_01M7QSN41BFXBHA8D078HX1SWD
+0000aa383d75463df8b3f26b,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:44Z,5.3,1.625,0.68,other,0.92,0.12,false,0.76,926,0.000038892,false,,typesafe-ai/jev-1.14.0,gen_01M7QSN4KR1M54A7Y3DS04E5PC
+00033f708ec69251f4266228,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:44Z,4.08,0.1,0.59,quality decline,0.48,0.01,false,0.98,1402,0.000058884,false,,typesafe-ai/jev-1.14.0,gen_01M7QSN54JFSQ1K3PF9WKBWDK1
+00005e2d0f4bd02fe7e0b9da,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:45Z,5.88,2.35,0.88,other,1.0,0.01,false,0.98,1012,0.000042504,false,,typesafe-ai/jev-1.14.0,gen_01M7QSN5P0VM1JD7G3QCWB28X7
+0002e79fc580c2fd62dfc474,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,2026-11-18T17:00:45Z,5.8,2.25,0.64,other,0.92,0.01,false,0.98,1140,0.000047880,false,,typesafe-ai/jev-1.14.0,gen_01M7QSN65PFGH7PFFD2509KB5F

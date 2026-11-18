@@ -1,0 +1,11 @@
+time_utc,review_key,model,rubric_version,attempt,status,input_tokens,output_tokens,cost_usd,gateway_cost_usd,cost_basis,generation_id,note
+2026-11-18T16:51:40Z,0000eb710ba6a0cc2290b04d,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,988,81,0.000041496,0.000041496,reported tokens,gen_01M7QS4GJHJ6S2G5MPQ6AJ6204,
+2026-11-18T17:00:41Z,000202ff99de9f1451cbc89d,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,922,81,0.000038724,0.000038724,reported tokens,gen_01M7QSN1MJMD23743XWM7EB8ZQ,
+2026-11-18T17:00:41Z,000acda0ab03b7d1147d248b,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,1117,81,0.000046914,0.000046914,reported tokens,gen_01M7QSN27DD2SVC92BEKF1VR63,
+2026-11-18T17:00:42Z,00092566bee1ecdf55b8b75f,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,934,81,0.000039228,0.000039228,reported tokens,gen_01M7QSN2QVTV3QH6DAEVJ37E2K,
+2026-11-18T17:00:43Z,000fc397abd5f94542fb98be,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,1838,80,0.000077196,0.000077196,reported tokens,gen_01M7QSN3CB5934NM23XQAVCKX0,
+2026-11-18T17:00:43Z,000466fea62c051020a90a38,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,1010,81,0.000042420,0.000042420,reported tokens,gen_01M7QSN41BFXBHA8D078HX1SWD,
+2026-11-18T17:00:44Z,0000aa383d75463df8b3f26b,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,926,80,0.000038892,0.000038892,reported tokens,gen_01M7QSN4KR1M54A7Y3DS04E5PC,
+2026-11-18T17:00:44Z,00033f708ec69251f4266228,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,1402,81,0.000058884,0.000058884,reported tokens,gen_01M7QSN54JFSQ1K3PF9WKBWDK1,
+2026-11-18T17:00:45Z,00005e2d0f4bd02fe7e0b9da,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,1012,80,0.000042504,0.000042504,reported tokens,gen_01M7QSN5P0VM1JD7G3QCWB28X7,
+2026-11-18T17:00:45Z,0002e79fc580c2fd62dfc474,typesafe-ai/jev-1.14.0,draft2-3ba2bcc6,1,ok,1140,80,0.000047880,0.000047880,reported tokens,gen_01M7QSN65PFGH7PFFD2509KB5F,
