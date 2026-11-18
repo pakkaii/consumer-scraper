@@ -1,0 +1,30 @@
+# Secrets: the AI Gateway key lives here and must never be committed
+# (the two patterns also catch copies such as ".env.bak" and ".env - Copy.env")
+.env*
+*.env
+!.env.example
+
+# Signed-in browser profile used by the Phase 3 scraper (holds Amazon session cookies)
+browser_profile/
+
+# Raw dataset downloads: many GB, re-downloadable, and not ours to redistribute
+data/raw/
+
+# Run logs and scraper progress checkpoints
+logs/
+*.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

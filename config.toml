@@ -1,0 +1,168 @@
+# Project configuration: one company, one marketplace, one date range.
+# Lines starting with "#" are comments. Sources for every fact are in
+# docs/phase0_setup.md.
+# Adding a second company later: the company-specific sections are [company],
+# [marketplace], [date_range], [fiscal_calendar], [catalogue], the category list
+# in [dataset] and the index in [financials]. How several companies share
+# config files is still open (ASSUMPTIONS.md A18).
+
+[company]
+name = "Logitech International S.A."
+ticker = "LOGI"                 # Nasdaq Global Select Market (also LOGN on SIX Swiss Exchange)
+sec_cik = "0001032975"          # SEC's ID for the company, used in EDGAR URLs
+fiscal_year_end = "03-31"       # fiscal year 2027 = 1 April 2026 to 31 March 2027
+
+[marketplace]
+name = "Amazon US"
+domain = "www.amazon.com"
+currency = "USD"
+
+[date_range]
+# FY2015 is the earliest fiscal year researched so far (FY2016 is the first with
+# every quarter end quoted in a filing). Earlier years can be added in Phase 2
+# if the review counts justify it (see ASSUMPTIONS.md A10).
+reviews_start = "2014-04-01"
+dataset_end = "2023-09-13"      # last review timestamp found in the Electronics file
+scrape_start = "2023-07-01"     # Phase 3 stops paging at reviews older than this
+# No end date: the weekly update always runs up to "today".
+
+[fiscal_calendar]
+# Logitech's interim quarters are generally 13-week periods ending on a Friday;
+# the fiscal year always ends 31 March. Reviews are bucketed by these real end dates.
+# Filings and SEC data label the same quarters 30 Jun / 30 Sep / 31 Dec.
+# Each list is [Q1 end, Q2 end, Q3 end, Q4 end].
+[fiscal_calendar.quarter_ends]
+FY2015 = ["2014-06-27", "2014-09-26", "2014-12-26", "2015-03-31"]  # Q1 and Q3 derived (13 weeks either side of Q2), Q2 quoted
+FY2016 = ["2015-06-26", "2015-09-25", "2015-12-25", "2016-03-31"]
+FY2017 = ["2016-07-01", "2016-09-30", "2016-12-30", "2017-03-31"]
+FY2018 = ["2017-06-30", "2017-09-29", "2017-12-29", "2018-03-31"]
+FY2019 = ["2018-06-29", "2018-09-28", "2018-12-28", "2019-03-31"]
+FY2020 = ["2019-06-28", "2019-09-27", "2019-12-27", "2020-03-31"]
+FY2021 = ["2020-06-26", "2020-09-25", "2020-12-25", "2021-03-31"]
+FY2022 = ["2021-07-02", "2021-10-01", "2021-12-31", "2022-03-31"]
+FY2023 = ["2022-07-01", "2022-09-30", "2022-12-30", "2023-03-31"]
+FY2024 = ["2023-06-30", "2023-09-29", "2023-12-29", "2024-03-31"]
+FY2025 = ["2024-06-28", "2024-09-27", "2024-12-27", "2025-03-31"]
+FY2026 = ["2025-06-27", "2025-09-26", "2025-12-26", "2026-03-31"]
+FY2027 = ["2026-06-26", "2026-09-25"]                              # Q3 and Q4 not yet reported
+
+[catalogue]
+# Amazon blocks automated readers, so these storefront links come from search
+# results only and are NOT yet confirmed by opening the page. See ASSUMPTIONS.md A2.
+storefront_confirmed = true     # main Logitech store, confirmed by the project owner on 2026-11-18
+storefront_url = "https://www.amazon.com/stores/Logitech/page/01EFDE77-7D1A-41D7-9EEA-7C2FA22AB12F"
+# Opened by the project owner in a normal browser on 2026-11-18:
+confirmed_storefront_urls = [
+    "https://www.amazon.com/stores/LogitechG/page/0F4BFDF6-CD4A-4A8C-83A2-3104165D740C",  # Logitech G, reached from product B00N1YPXW2
+    "https://www.amazon.com/stores/page/45EF8D61-7F9E-4098-B52C-3D5162F4A9E0",            # Ultimate Ears; shows in-ear monitors only
+]
+other_storefront_urls = [
+    "https://www.amazon.com/stores/LogitechforCreators/page/4FCCA640-68DD-4C0F-A38E-D746EB693E8F",
+    "https://www.amazon.com/stores/ASTROGaming/Homepage/page/28E3BA2A-66B6-4B57-B7B7-A268B6C2618A",
+    "https://www.amazon.com/stores/Loupedeck/page/6EE92301-AEF6-4A74-8FBB-1925F2580ED9",
+]
+
+# Brand names to match (ignoring upper/lower case) in the dataset's "store" and
+# details["Brand"] fields. "owned_from" is the date Logitech's reported revenue
+# starts to include the brand; reviews before it are left out. The whole list
+# is a proposal for approval in Phase 1 (ASSUMPTIONS.md A12).
+[[catalogue.brands]]
+name = "Logitech"
+owned_from = "1981-01-01"       # placeholder meaning "always": well before the study starts
+[[catalogue.brands]]
+name = "Logitech G"
+owned_from = "1981-01-01"       # placeholder meaning "always"
+[[catalogue.brands]]
+name = "Logitech for Creators"
+owned_from = "1981-01-01"       # placeholder meaning "always"
+[[catalogue.brands]]
+name = "Ultimate Ears"
+owned_from = "2008-09-01"       # assumed: deal announced 14 Aug 2008, closing date not found
+[[catalogue.brands]]
+name = "Jaybird"
+owned_from = "2016-04-20"
+# Logitech decided to discontinue Jaybird products in Q3 FY2022 (Oct-Dec 2021).
+# No date for the end of sales was found, so no cut-off is applied; Phase 1
+# will show Jaybird's review counts by quarter so one can be chosen.
+[[catalogue.brands]]
+name = "Saitek"
+owned_from = "2016-09-15"
+[[catalogue.brands]]
+name = "ASTRO Gaming"
+owned_from = "2017-08-11"
+[[catalogue.brands]]
+name = "Blue Microphones"
+owned_from = "2018-08-21"
+[[catalogue.brands]]
+name = "Mevo"
+owned_from = "2021-02-17"
+[[catalogue.brands]]
+name = "Loupedeck"
+owned_from = "2023-07-18"
+
+# Listings to leave out: refurbished units resold by others ("Renewed"),
+# third-party accessories, and unrelated companies with similar names.
+exclude_stores = ["Amazon Renewed", "StreamLabs®", "Logitec"]
+exclude_title_patterns = ["(Renewed)", "for Logitech", "Compatible with Logitech"]
+
+[dataset]
+name = "Amazon Reviews 2023 (McAuley Lab)"
+citation = "Hou et al. 2024, Bridging Language and Items for Retrieval and Recommendation, arXiv:2403.03952"
+review_url = "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/review_categories/{category}.jsonl.gz"
+meta_url = "https://mcauleylab.ucsd.edu/public_datasets/data/amazon_2023/raw/meta_categories/meta_{category}.jsonl.gz"
+# There is no "Computers" file: PC peripherals are inside Electronics.
+# Download sizes (reviews + metadata, compressed): Electronics 7.8 GB,
+# Cell_Phones_and_Accessories 3.4 GB, Office_Products 2.1 GB, Video_Games 0.9 GB,
+# Musical_Instruments 0.6 GB. Total about 14.8 GB.
+categories = [
+    "Electronics",
+    "Video_Games",
+    "Office_Products",
+    "Cell_Phones_and_Accessories",
+    "Musical_Instruments",
+]
+
+[jev]
+# Pinned version, so scores stay comparable from week to week.
+model = "typesafe-ai/jev-1.14.0"
+# Jev does not answer on the usual chat endpoint; decision models have their own.
+endpoint = "https://ai-gateway.vercel.sh/v1/decisions"
+# Price used to work out cost from the tokens Jev reports. Jev charges for
+# input tokens only.
+usd_per_million_input_tokens = 0.042
+usd_per_million_output_tokens = 0.0
+price_confirmed_on = "2026-11-18"
+price_source = "https://vercel.com/ai-gateway/models/jev-1.14.0"
+max_review_chars = 4000         # longer reviews are cut and marked
+max_score_levels = 10           # Jev rejects a Score question with more levels (ASSUMPTIONS.md A1)
+score_levels = 9                # approved 2026-11-18: nine worded levels, stretched to -5..+5 in code
+
+[spend]
+# Only the project owner changes these numbers.
+max_calls_per_run = 1000
+max_usd_per_run = 1.00
+max_usd_project = 10.00
+max_retries_per_request = 2
+max_consecutive_failures = 5
+stages = [10, 200, 1000]        # then "the rest"; each stage waits for a go-ahead
+max_estimate_gap = 0.20         # stop if Vercel's figure and ours differ by more than 20%
+weekly_new_review_cap = 1000    # proposed; the weekly command scores at most this many new reviews
+
+[signal]
+sparse_quarter_threshold = 100  # quarters with fewer scored reviews are flagged
+baseline_quarters = 4           # signal = quarter mean tone minus mean of the previous four
+check_set_size = 50
+check_set_drift_alarm = 0.3     # mean tone move that suggests the model changed
+
+[financials]
+revenue_source = "SEC EDGAR companyfacts (XBRL)"
+revenue_url = "https://data.sec.gov/api/xbrl/companyfacts/CIK{sec_cik}.json"   # {sec_cik} comes from [company]
+# XBRL is the machine-readable form of SEC filings; each figure has a label ("tag").
+# Revenue moved between three tags over the years; all three are needed.
+revenue_tags = ["SalesRevenueNet", "Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"]
+earnings_release_source = "SEC EDGAR 8-K Exhibit 99.1 (mirrored on ir.logitech.com)"
+price_source = "Yahoo Finance chart endpoint (no key needed; personal use)"
+market_index = "^GSPC"          # S&P 500
+# No automatic fallback. If Yahoo stops working the run stops and says so,
+# because the free alternatives carry a different index or too little history.
+holdout_quarters = 8

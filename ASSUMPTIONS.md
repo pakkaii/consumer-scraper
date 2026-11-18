@@ -1,0 +1,100 @@
+# Assumptions and open decisions
+
+Each entry says what is missing or undecided, what I will assume unless told otherwise, and when it needs an answer. Sources are in `docs/phase0_setup.md`.
+
+## Needs your decision
+
+### A1. Jev cannot take an eleven-level Score question
+- **Missing:** BUILD_PROMPT.md asks for tone on eleven levels from -5 to +5. Jev accepts at most 10 levels per Score question (TypeSafe's API definition and Vercel's docs agree). Not tested live, because no paid request has been sent.
+- **Also relevant:** Jev returns a fractional position between the levels (for example 6.4 on a 0 to 8 scale), and TypeSafe says levels must be described in words, not bare numbers.
+- **Assumed:** nine worded levels, from "extremely negative" through "neutral" to "extremely positive". The script converts the position to the -5 to +5 scale by stretching it evenly, and keeps the raw position beside it. All thresholds in BUILD_PROMPT.md (such as the 0.3 drift alarm) then apply as written.
+- **Alternative:** nine levels reported as -4 to +4, with the thresholds scaled down to match.
+- **Decided 2026-11-18:** you approved the nine-level scale, stretched to -5 to +5.
+
+### A2. The Amazon storefront address (resolved)
+- **Missing:** Amazon blocked automated access, so the storefront links come from search listings only.
+- **Assumed:** `https://www.amazon.com/stores/Logitech/page/01EFDE77-7D1A-41D7-9EEA-7C2FA22AB12F` is the main store.
+- **Update 2026-11-18:** you opened two stores by hand. The Logitech G store is confirmed at the address already in `config.toml` (reached from gaming product B00N1YPXW2). The Ultimate Ears store is `https://www.amazon.com/stores/page/45EF8D61-7F9E-4098-B52C-3D5162F4A9E0` and shows only in-ear monitors, no speakers.
+- **Resolved 2026-11-18:** you confirmed the assumed address above is the main Logitech store.
+
+### A2b. Vercel amounts differ from BUILD_PROMPT.md
+- **Found:** Vercel's smallest credit purchase was US$20, not US$5, so the balance is US$20.
+- **Confirmed by you 2026-11-18:** Auto-reload is off, and the key budget is US$5 with no refresh.
+- **Effect:** the US$5 key budget is the tightest limit. The script's own cap, `max_usd_project = 10.00`, is above it, so Vercel would refuse requests (error 402) before the script's project cap is reached. Raise the key budget or lower the cap if you want them to match; only you change either.
+- I will ask you to confirm both settings again before the first paid request in Phase 4.
+
+### A3. Scraping Amazon while signed in is against Amazon's site terms
+- **Found:** Amazon's Conditions of Use (version dated 14 August 2026, read from an archive.org copy saved 3 November 2026 because the live page blocks automated reading) exclude "any use of data mining, robots, or similar data gathering and extraction tools". Amazon also shows a block page to automated agents.
+- **Risk:** Phase 3 runs in a browser signed in to your personal account, so a restriction or closure would fall on that account.
+- **Assumed:** you still want Phase 3 as written. The scraper will stop at any CAPTCHA, sign-in challenge or block page and will never try to get past one.
+- **Needed by:** Phase 3. Say so earlier if you would rather use a separate Amazon account or drop the recent-review collection.
+
+### A4. The dataset is thin from April 2023, three months before the scraper starts
+- **Found:** the dataset's monthly Electronics count falls from about 420,000 in early 2023 to 257,000 in April and 3,800 in September. BUILD_PROMPT.md starts the scraper at July 2023.
+- **Effect:** April to June 2023 would rest on a shrinking sample, and the July to September overlap used to measure scraper coverage is small.
+- **Assumed:** keep July 2023 as written and report how many Logitech reviews the overlap contains.
+- **Alternative:** start the scraper at January 2023 for a larger overlap.
+- **Needed by:** Phase 3.
+
+### A5. SEC asks for a contact name and email in each request
+- **Missing:** a contact string. SEC returns an error to scripts that do not identify themselves.
+- **Assumed:** nothing yet. I will not send your email address anywhere without your say-so.
+- **Needed by:** Phase 7. Tell me the name and email to use, and I will store it in `.env`.
+
+## Assumed unless you object
+
+### A6. Phase 0's "one test request" is a free balance lookup
+The spend controls must exist before the first Jev request, and they are built in Phase 4. So the Phase 0 test checks the key against Vercel's balance and availability lookups, for which Vercel's docs list no charge. The first real Jev request is the single review in Phase 4. Before that request I will ask you again to confirm that auto top-up is off and the key budget is set.
+
+### A7. Pinned model and the Decision address
+Scoring uses `typesafe-ai/jev-1.14.0` at `https://ai-gateway.vercel.sh/v1/decisions`, the address Vercel recommends for new code. On that address the review is called `input` (your "state") and the yes/no question type is called `predicate` (TypeSafe's "Noul").
+
+The yes/no answer comes back as a probability of "yes", with no separate confidence. I will store that probability, and treat its distance from 50% as the confidence for the seller-or-shipping flag. Score and choice answers carry their own confidence when Jev returns one. To be checked against the first live response in Phase 4.
+
+### A8. The 50-review check set is kept even though the version is pinned
+BUILD_PROMPT.md requires it only if the gateway refuses a pinned version. It costs a fraction of a cent a week and Phase 8 lists it, so it stays.
+
+### A9. Reviews are bucketed by the real Friday quarter ends
+Revenue is reported for the period ending on the Friday (generally 13 weeks), so reviews use the same dates. Two FY2015 dates (27 June and 26 December 2014) are derived, not quoted.
+
+### A10. The study starts at Q1 FY2015 (April 2014)
+FY2015 is the earliest year researched so far; FY2016 is the first with every quarter end quoted in a filing. Earlier years can be added after Phase 2 shows the review counts.
+
+### A11. Dataset terms: keep the repository private
+The dataset has no licence and Amazon's terms do not allow redistribution. `reviews.csv` is committed to the local repository as BUILD_PROMPT.md asks, but the repository should never be pushed to a public host. The review key is a hash (a scrambled fingerprint that cannot be turned back into the original) of user ID, ASIN and timestamp, so raw reviewer IDs are not stored. The raw files repeat some rows with the same three values; those collapse into one review, and Phase 2 reports how many.
+
+### A12. Catalogue rules, for approval in Phase 1
+- **Brands:** `config.toml` lists ten brand names with the date each joined Logitech. Reviews of a brand before that date are left out, because the revenue was not Logitech's. The Ultimate Ears date (1 September 2008) is assumed; only the announcement date was found.
+- **Jaybird:** Logitech decided to discontinue it in late 2021, but no end-of-sales date was found, so no cut-off is applied yet.
+- **Streamlabs** is left out because it is software.
+- **Renewed listings** are left out. They are real Logitech products, but refurbished units resold by others add nothing to Logitech's revenue.
+- **Third-party accessories** titled "for Logitech" or "Compatible with Logitech" are left out.
+- **Dataset categories:** Electronics, Video_Games, Office_Products, Cell_Phones_and_Accessories and Musical_Instruments, about 15 GB of downloads. PC peripherals sit in Electronics (there is no Computers file); the others cover gaming gear, office keyboards and mice, tablet and phone accessories, and microphones. Phase 1 reports how many Logitech products each one holds, so an empty one can be dropped.
+
+### A13. Share prices and index
+Daily prices come from Yahoo Finance's chart service (no key; Yahoo data is for personal use). The market index is the S&P 500. There is no automatic fallback: Stooq now blocks scripts, Nasdaq Data Link needs a key, and the free FRED service has only one year of S&P 500 history. If Yahoo stops working, the run stops and says so.
+
+### A14. Guidance chart
+Logitech withdrew its full-year outlook on 10 April 2025 and has mostly given next-quarter outlooks since. The guidance chart will show full-year changes where they exist and next-quarter outlooks otherwise, labelled as such.
+
+### A15. Weekly cap
+`weekly_new_review_cap = 1000` in `config.toml` is my proposal. BUILD_PROMPT.md asks for a cap but gives no number.
+
+### A16. Claude Code command line
+The `claude` command is not installed on this computer's command path. It is only needed if Claude has to score more than the 200-review sample from a script. Nothing to do now.
+
+### A17. Vercel's free credit amount
+Vercel's pricing docs do not state the amount (a Vercel comparison page and a 2025 blog post say US$5 a month). It does not matter here, because Jev is excluded from the free credit.
+
+### A18. One config file per company
+BUILD_PROMPT.md asks for company, marketplace and date range in one config file. `config.toml` holds one company. My proposal for a second company is a second file of the same shape, chosen with a `--config` option on each command. That option does not exist yet; it will be added with the first Phase 1 command.
+
+### A19. Remote repository
+The repository is pushed to the private GitHub repository `pakkaii/consumer-scraper`. It must stay private (see A11).
+
+## Not confirmed
+
+- Whether the Vercel dashboard offers US$5 as a purchase amount (the purchase interface for scripts accepts whole dollars from 1).
+- Whether key budgets are available on the Hobby plan. The docs list no plan restriction.
+- Whether the balance lookup is free. The docs list no charge for it and bill only the reporting lookup, which this project does not use.
+- Which marketplace the dataset covers. It is never stated; prices in US dollars and amazon.com links point to Amazon US.
