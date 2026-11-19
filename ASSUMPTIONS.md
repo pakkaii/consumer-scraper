@@ -30,6 +30,9 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - **Left out for now:** FY2024Q1 (4,247 reviews, thin) and FY2024Q2 (1,078, partial). The test does not use them.
 - **Vercel's figure for the 10-review test:** the usage page showed US$0 (you, 2026-11-19); ours is US$0.000474. The amount is too small for the page to display, so the two cannot be compared as a ratio yet. Vercel's per-request cost figures in the replies matched ours exactly. The estimate is left unadjusted (ratio 1.0) until a stage is large enough to show on the page.
 
+- **Vercel's figure after the 1,000 stage:** the AI Gateway page showed 7 cents (you, 2026-11-19); the ledger says US$0.0676 over 1,220 requests. The page rounds to the cent, so the true gap is somewhere between 0% and about 11%, inside the 20% limit. The estimate stays unadjusted (ratio 1.0). The comparison will be much tighter after the full run, at about US$3.98.
+- **Run caps raised 2026-11-19 at your request:** `max_calls_per_run` 1,000 to 75,000 and `max_usd_per_run` US$1.00 to US$4.50, so the remaining 70,790 reviews can run in one go. `max_usd_project` stays US$10.00.
+
 ### A2d. Reason tags (decided)
 - **Decided by you 2026-11-19:** add durability, software or connectivity, design or comfort, and performance to the four starting tags. "Defect" now means a fault with no sign the unit worked properly first.
 - **Wording:** the eight descriptions were checked against the first 200 sample reviews before any paid request. The checks found pairs of tags that both fitted the same review (for example lag: defect or connectivity; "lasts": lifespan or battery charge; "great for the price"). Each description now says what it leaves to its neighbour. None of this has been measured on Jev yet; the 200-review stage and the comparison with Claude are the test.
