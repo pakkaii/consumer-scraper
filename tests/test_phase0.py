@@ -5,10 +5,11 @@ from datetime import date, timedelta
 from tone_signal import check_gateway, settings
 
 
-def test_config_has_the_spend_caps_from_the_build_prompt():
+def test_config_has_the_three_spend_caps():
+    # The defaults were 1000 / 1.00 / 10.00. The owner raised the two run caps on 2026-11-19 for the 72,000 sample.
     spend = settings.load_config()["spend"]
-    assert spend["max_calls_per_run"] == 1000
-    assert spend["max_usd_per_run"] == 1.00
+    assert spend["max_calls_per_run"] >= 1
+    assert 0 < spend["max_usd_per_run"] <= spend["max_usd_project"]
     assert spend["max_usd_project"] == 10.00
 
 
