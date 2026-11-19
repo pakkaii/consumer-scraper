@@ -6,7 +6,7 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
-- Phase 4 (Jev walkthrough and 10-review test) is done. Phase 5 (scoring) has started: an even sample of 72,000 reviews is planned, the rubric has eight reason tags, and the first two stages (10, then 200 reviews) are scored. Claude scored the same 200 as a check: see [docs/phase5_agreement.md](docs/phase5_agreement.md). The 1,000 and remaining stages each wait for the owner's go-ahead.
+- Phase 4 (Jev walkthrough and 10-review test) is done. Phase 5 (scoring) has started: an even sample of 72,000 reviews is planned, the rubric has eight reason tags, and the first three stages (10, 200 and 1,000 reviews) are scored. Claude scored the same 200 as a check: see [docs/phase5_agreement.md](docs/phase5_agreement.md). The remaining 70,790 wait for the owner's go-ahead and a change to the run caps.
 - Phases 6 and 7 are not started.
 
 ## Setup
@@ -170,6 +170,7 @@ report.md                (Phase 7)
 | Jev 10-review test (10 requests, 11,289 tokens) | about 1 second a request | US$0.000474 (Vercel's usage page shows US$0) |
 | Scoring stage 1: 10 reviews, eight-tag rubric (12,868 tokens) | about 1 second a request | US$0.000540 (projected US$0.000544) |
 | Scoring stage 2: 200 reviews (264,883 tokens) | 1 minute 56 seconds | US$0.011125 (projected US$0.011162) |
+| Scoring stage 3: 1,000 reviews (1,320,517 tokens) | 11 minutes 36 seconds (0.7 seconds a request) | US$0.055462 (projected US$0.055604) |
 | Claude check on the same 200, scored twice | about 1 minute | US$0 on the Jev side; about 510,000 tokens of Claude plan usage |
 
 Later phases add their measured figures here.

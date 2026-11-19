@@ -36,6 +36,11 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - **Rubric version:** `v1-` plus a hash of the question wording. The 10 Phase 4 test rows in `data/scores.csv` carry the old version `draft2-3ba2bcc6`.
 - **Rule for anything that reads `scores.csv`:** it is append-only and can hold several rows per review (one per rubric version). Use only rows whose model and rubric version match the current ones, one row per review key.
 
+### A2e. Where Jev and Claude disagree (decided)
+- **Found:** on the 200-review stage Jev and Claude gave the same reason tag on 81% and tone correlated 0.98 (`docs/phase5_agreement.md`).
+- **Decided by you 2026-11-19:** "stick with Claude's output for now" on the disagreements.
+- **How I have read that (say if you meant something else):** Claude's answer is the reference where the two differ, and the rubric stays as it is, with no rewording to chase the 19%. The quarterly signal still uses Jev's scores for every review, including these 200, so that all quarters are measured by the same instrument. Claude's answers are kept in `data/claude_scores.csv`.
+
 ### A3. Scraping Amazon while signed in is against Amazon's site terms
 - **Found:** Amazon's Conditions of Use (version dated 14 August 2026, read from an archive.org copy saved 3 November 2026 because the live page blocks automated reading) exclude "any use of data mining, robots, or similar data gathering and extraction tools". Amazon also shows a block page to automated agents.
 - **Risk:** Phase 3 runs in a browser signed in to your personal account, so a restriction or closure would fall on that account.

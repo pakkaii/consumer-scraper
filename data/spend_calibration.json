@@ -1,7 +1,7 @@
 {
-  "chars_per_token": 3.949,
-  "overhead_tokens": 1236,
+  "chars_per_token": 4.335,
+  "overhead_tokens": 1240,
   "vercel_ratio": 1.0,
-  "measured_on_reviews": 10,
-  "measured_at_utc": "2026-11-18T19:23:16Z"
+  "measured_on_reviews": 1000,
+  "measured_at_utc": "2026-11-19T06:02:01Z"
 }
