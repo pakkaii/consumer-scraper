@@ -6,7 +6,7 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
-- Phase 4 (Jev walkthrough and 10-review test) is done. Phase 5 (scoring) has started: an even sample of 72,000 reviews is planned, the rubric has eight reason tags, and the first stage (10 reviews) is scored. The 200, 1,000 and remaining stages each wait for the owner's go-ahead.
+- Phase 4 (Jev walkthrough and 10-review test) is done. Phase 5 (scoring) has started: an even sample of 72,000 reviews is planned, the rubric has eight reason tags, and the first two stages (10, then 200 reviews) are scored. Claude scored the same 200 as a check: see [docs/phase5_agreement.md](docs/phase5_agreement.md). The 1,000 and remaining stages each wait for the owner's go-ahead.
 - Phases 6 and 7 are not started.
 
 ## Setup
@@ -128,6 +128,7 @@ src/tone_signal/
   historical.py          (Phase 2) dataset reviews into reviews.csv
   scrape.py              (Phase 3, on hold) recent reviews
   sample.py              (Phase 5) picks the reviews to score, evenly by quarter
+  compare.py             (Phase 5) Jev against Claude on the same reviews
   spend.py               (Phase 4) caps, ledger, dry run
   jev.py                 (Phase 4) one Jev request and its response
   score.py               (Phase 5) scoring runs
@@ -168,6 +169,8 @@ report.md                (Phase 7)
 | Historical reviews build | about 1 minute | US$0 |
 | Jev 10-review test (10 requests, 11,289 tokens) | about 1 second a request | US$0.000474 (Vercel's usage page shows US$0) |
 | Scoring stage 1: 10 reviews, eight-tag rubric (12,868 tokens) | about 1 second a request | US$0.000540 (projected US$0.000544) |
+| Scoring stage 2: 200 reviews (264,883 tokens) | 1 minute 56 seconds | US$0.011125 (projected US$0.011162) |
+| Claude check on the same 200, scored twice | about 1 minute | US$0 on the Jev side; about 510,000 tokens of Claude plan usage |
 
 Later phases add their measured figures here.
 

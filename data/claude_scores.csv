@@ -1,0 +1,401 @@
+review_key,model,rubric_version,scored_on,pass,tone_level,tone,tone_confidence,reason,reason_confidence,seller_or_shipping_only
+00001b5c0f3d386151ce049a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,other,0.95,false
+00005e2d0f4bd02fe7e0b9da,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,design or comfort,0.75,false
+0000a800f5e057088dbc3bd6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,price,0.4,false
+0000aa383d75463df8b3f26b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.5,design or comfort,0.8,false
+00011c47b486938f6041b7e3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,other,0.6,false
+00012040c047ec59678e8169,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,durability,0.5,false
+000126a2b0c32e9003dd0094,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.8,design or comfort,0.65,false
+0001b9ad2b2335975f1127f2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.5,performance,0.7,false
+000201e6f59058edbeac0418,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.75,software or connectivity,0.55,false
+000202ff99de9f1451cbc89d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.8,software or connectivity,0.4,false
+00021e45c286c9e4d1b61673,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.45,durability,0.75,false
+000221b00767b756aab39280,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.45,other,0.95,false
+0002418e49ffc606c55c90b6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.55,price,0.45,false
+0002a50d6128db852b2c0cb0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,design or comfort,0.8,false
+0002ae0d94230e98b91d8cb6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,design or comfort,0.8,false
+0002cff5d5766710b723ca6b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.7,quality decline,0.5,false
+0002e79fc580c2fd62dfc474,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.4,design or comfort,0.7,false
+0002f1698ca826f1068b8061,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.4,design or comfort,0.85,false
+0003110c59abb577cbf2265d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.5,defect,0.85,false
+000332dfd1d5b7b127604857,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.5,design or comfort,0.8,false
+00033f708ec69251f4266228,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.4,design or comfort,0.4,false
+000398571cc02d98517d4b1c,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,other,0.9,false
+0004008c7d0d814a077385dd,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.6,design or comfort,0.75,false
+000404aa1e9a276445fe1a90,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.7,price,0.6,false
+000466fea62c051020a90a38,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.4,durability,0.9,false
+00046e6a659242ccf9002988,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.4,performance,0.7,false
+0004a2ec90a3579c5317782a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.45,software or connectivity,0.7,false
+0004a5410146a3ac85602c69,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,design or comfort,0.35,false
+0004b979b3b587c518dfc4e2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.4,design or comfort,0.8,false
+0004cc23b9d60ec09290e862,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,other,0.85,false
+000502dce8861b1981ccd1b9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.55,design or comfort,0.6,false
+00051611ac78632e7f5736b7,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.85,design or comfort,0.9,false
+000517f32985dec1c4418ca2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,performance,0.9,false
+000519f86d5d9801a315c1f3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,design or comfort,0.65,false
+00053ca22aa70a9c249858fb,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,performance,0.75,false
+000569a669ddf1174f257a4a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.65,durability,0.7,false
+0005823aeba9bba3a3874631,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.7,design or comfort,0.45,false
+0005947190dc625904752334,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,durability,0.65,false
+0005a6d1c7db4f7ba87f43d8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.65,durability,0.8,false
+0005afb509cb02995fc5ae37,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.6,other,0.9,false
+0005b6ba874feed42719d3b0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,design or comfort,0.5,false
+0005be688abbb2aa19f049f6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.7,other,0.9,false
+0005d62f23d8d253a95972d2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,other,0.7,false
+0005d9a42102f2342d1492c7,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.85,other,0.95,false
+00061f80f0a79a9ae4a272bd,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.85,other,0.97,false
+00067fef84fb137254593ab8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,performance,0.8,false
+00068fe22e070b5ec604a543,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,design or comfort,0.85,false
+00069a56030642cc782348a4,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,other,0.5,false
+00069f234ee6a0e71a141e09,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,1,-3.75,0.4,durability,0.6,false
+0006cf62ad148c5444b35869,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.4,quality decline,0.55,false
+0006d8b609b3681241967ea0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.45,software or connectivity,0.8,false
+0006de41a93efa46b79a535f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.6,other,0.95,false
+000784299ca11c29b399f2ce,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.45,defect,0.4,false
+00079e1742fc4da1a417eb3a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,software or connectivity,0.65,false
+0007a969f87e0e2a7ef4d391,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.55,price,0.6,false
+0007da409385c91ff4f40caa,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,performance,0.6,false
+0007dfef642e08418e375c44,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,other,0.85,false
+000803398850cd0c40d5b4b2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,price,0.75,false
+0008085171a6a5a4eb5602f8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.6,performance,0.5,false
+00082f5688c5802ae831d7af,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.75,design or comfort,0.8,false
+0008406770c0ac653756e1c7,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,other,0.95,false
+00085d348264067aae4c731f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.45,software or connectivity,0.95,false
+000871a3f96402e3e240b045,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.7,performance,0.9,false
+0008bfba47d753a2a098fed5,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.5,performance,0.8,false
+0008fd0d4a00a78136f3c908,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.6,defect,0.8,false
+000937fc89d4d1a1d095718f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.45,design or comfort,0.8,false
+00095b16f3a60e3fe6f5ef4e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.55,design or comfort,0.4,false
+0009640abba45b87bdd26a68,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.5,design or comfort,0.95,false
+000982427c9c7b74476e9daf,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,price,0.45,false
+0009aad3717f246e3e03a6bf,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,other,0.75,false
+0009c8baf7a99e406813d7a3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,other,0.85,false
+000a0fb0e423966d2ca2a0fc,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.7,price,0.75,false
+000a73d0e4e653e90b2e6fb5,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.75,design or comfort,0.5,false
+000acda0ab03b7d1147d248b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.85,durability,0.5,false
+000ad331de12a07611b62f72,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.55,performance,0.9,false
+000adf406108c8d5d2648e7c,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.5,design or comfort,0.95,false
+000b0ca94349622f72dfd9a2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.6,durability,0.5,false
+000b11924961bb9d59955b99,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.45,design or comfort,0.35,false
+000b328722e92706fb0aa1dc,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.6,price,0.85,false
+000b32f4c3e6237a7216e0c4,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.8,other,0.95,false
+000b42ba3546ef76695d31e9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.45,durability,0.85,false
+000b5ef3d74054cbcf978469,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.5,durability,0.7,false
+000bb60b0607ded1c39f2ff5,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.6,software or connectivity,0.85,false
+000bd1328010138af67ab57b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,design or comfort,0.45,false
+000c079d4c1c41d28a3be678,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.5,durability,0.85,false
+000c0b4274a09088d7aa28ca,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.5,software or connectivity,0.6,false
+000c29172534c152c976417e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.5,durability,0.5,false
+000ca629801b78170d72c67b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,price,0.55,false
+000d0d1f40fb39dd14d6098c,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.5,other,0.7,false
+000d1837c24860d220058a39,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.6,other,0.9,true
+000d205d522449e57b3be249,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.6,software or connectivity,0.75,false
+000d33d184f6b4427037f74a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.45,other,0.8,false
+000d4d75f09bb5eb6b026e18,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.45,durability,0.9,false
+000d5b85a1c8d187eb215b82,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.85,performance,0.7,false
+000d9a548f7c261236a99ca9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.45,design or comfort,0.95,false
+000dad862e8b198990d3919e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,performance,0.45,false
+000df48c8ff9202ab0535dce,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.55,design or comfort,0.7,false
+000e0c3a636e58a52caca846,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.5,design or comfort,0.85,false
+000e240620ee31152d2b0beb,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.45,software or connectivity,0.7,false
+000ead9166adde61ca906315,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.5,price,0.6,false
+000ee6771ef622d13c3518ae,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.4,durability,0.8,false
+000ee82baaedcc319d25d409,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,performance,0.9,false
+000f0cc221fff513d8b4f4ec,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,software or connectivity,0.65,false
+000f356107dcaabef9720288,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,design or comfort,0.45,false
+000f3fd60c5de3fd79bfd835,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,other,0.95,false
+000f43069f996e761c434004,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.4,design or comfort,0.45,false
+000fab6422a290e42ab3b297,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,design or comfort,0.9,false
+000fb11033c5dc67b318abc0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.7,performance,0.6,false
+000fc397abd5f94542fb98be,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.4,price,0.5,false
+000fd3ecaf0519834c361b6e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.5,durability,0.7,false
+000fd8dd9cf363cfcd16df72,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,durability,0.6,false
+0010065afe8c3cac6b020ac8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,software or connectivity,0.7,false
+00101ba187c2ae6f8daecf28,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,other,0.85,false
+00102237526e1d9bf9100325,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,software or connectivity,0.5,false
+0010365cd4908dc62abbc71e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.55,design or comfort,0.9,false
+001043d92cd92bb0fa39d61f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,other,0.4,false
+00105c07bbce8642feb05036,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.4,design or comfort,0.9,false
+001062185d03a83f1e09eca2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.7,design or comfort,0.55,false
+001073074dfacd49497e752b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.65,performance,0.45,false
+001073ba62adf73600c701e8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,software or connectivity,0.5,false
+001079ff61d2f552b2289a4d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.5,software or connectivity,0.6,false
+001089b39b1f678f4d059ec9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.6,design or comfort,0.95,false
+0010a98692f0c5c56b40a612,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.8,other,0.6,false
+0010b03970933b313bb78438,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,other,0.97,false
+0011292d7ec45209d2e73e3b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.7,other,0.9,false
+00113784f0146c75a3ebef02,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.5,design or comfort,0.5,false
+00113cd228068589ec3c03d9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.55,design or comfort,0.6,false
+0011c77f69c86bbdd91d35f4,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.75,design or comfort,0.9,false
+0011cbbc5ceb05a56c81d53a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.55,durability,0.5,false
+0011ea0fa730d6c9b8284f84,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,performance,0.9,false
+0011f98b7bf47522779cc569,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,performance,0.6,false
+001207f4966cbefeac1aca90,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.75,other,0.9,false
+00121a6791795d076ac8c144,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.5,defect,0.85,false
+0012b26eb4a4c5a2b5c8c2bb,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,other,0.3,false
+0012bcad66194ac3b011ba9e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.45,other,0.6,false
+0012c51538a4f3893c16ae44,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.7,design or comfort,0.7,false
+0012dfc5c8c7fa999e36a14b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,price,0.8,false
+0012f68b94dc0e5934cd6795,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,design or comfort,0.65,false
+0013435657649d79e539ec71,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.5,software or connectivity,0.4,false
+001368cb753d5cfd906e46ae,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.45,design or comfort,0.9,false
+00138a22786253c2de0c0042,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.5,quality decline,0.9,false
+00139d121cab353f2f99b6a6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,design or comfort,0.5,false
+00139fe062d9b42b6040f6a4,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.5,design or comfort,0.6,false
+0014088cf82b4d2f267ae1b0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.5,software or connectivity,0.95,false
+00144424f7c78ab80554f589,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,design or comfort,0.8,false
+0014830e4f7b68b6d39128df,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.7,durability,0.97,false
+0014b574b42688eaffa781e8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,price,0.5,false
+00152fc898a0baa4cd5c662b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.6,performance,0.6,false
+0015628ca74d94090701a008,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,durability,0.75,false
+00157ad8a7ecd8c0063136a7,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.6,design or comfort,0.5,false
+0015826049ad207eca5859f1,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.5,other,0.75,true
+0015c237635397870ab6e108,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.5,durability,0.9,false
+0015d2173d7ab0ca65d0e740,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,5,1.25,0.5,design or comfort,0.85,false
+001627724b3e3a550ba501b1,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,price,0.5,false
+00167c595a27d70de96f5d66,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.4,other,0.9,false
+0016abdee3b18a0c73a8fca2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.55,price,0.85,false
+0016cae88afc3440dd83b2d9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.5,other,0.95,false
+0016efdaa7b477fe2294cd3e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,other,0.9,false
+001725d2c14df49edb9a45f2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.35,design or comfort,0.6,false
+001754f8efba8fc47ec1436f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.5,design or comfort,0.85,false
+001782d50112a92c5cd082a1,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.5,other,0.97,false
+0017914f66f4ec75fdc83ced,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,other,0.85,false
+001825f245b662371c3e9462,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,performance,0.45,false
+00187de7628acce294947855,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,price,0.75,false
+0018e6cf467dc4d207a8f229,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.85,other,0.95,false
+00190aaa0f21fbf895c2562e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.5,software or connectivity,0.5,false
+00190ff3993acef5c7d616ea,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.5,performance,0.5,false
+001923db59cebce3ac35825a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,other,0.85,false
+001a4cd129ac8df895eb42bc,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.5,performance,0.9,false
+001a69600b3163b05a56403b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.45,software or connectivity,0.35,false
+001ab5dbf3f4442f31a87b64,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,design or comfort,0.7,false
+001abe42cb45043fa4b7b15d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,other,0.5,false
+001b1866213247f7fd61845d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,design or comfort,0.9,false
+001b1c015fcbb1ec7c6eab25,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.35,design or comfort,0.5,false
+001c52eb2348f74815a644fa,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,1,-3.75,0.5,durability,0.85,false
+001dbfbad581149b669ef339,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.4,price,0.8,false
+001e32180b8eb626f762ff6b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,performance,0.95,false
+001e523dbadfb42783679e7a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,0,-5.0,0.6,durability,0.6,false
+001ea5b2251fdd1514a5444a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,1,-3.75,0.45,software or connectivity,0.9,false
+001ebe875128e38a961493a3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.8,other,0.7,false
+001ed46dcd3490fea463f524,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.5,durability,0.4,false
+001efc9a99676ea99b799d33,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,8,5.0,0.5,software or connectivity,0.5,false
+0020b3c0f0a739c92d60dfea,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,design or comfort,0.75,false
+00216f27417dd9dcc7d49d59,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.45,software or connectivity,0.8,false
+00219935d7584b02573f85a0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,2,-2.5,0.6,durability,0.8,false
+002233b24d35ab88fa726f0c,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.85,design or comfort,0.7,false
+002241031c0405db69967aef,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.55,other,0.95,false
+0022436baa2911fa31fbaa89,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,3,-1.25,0.5,design or comfort,0.9,false
+00229716eb11f47dc2d5fb2e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.7,design or comfort,0.85,false
+0022b04c23d091783836418a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,1,-3.75,0.4,software or connectivity,0.85,false
+00236203eef1b0a029e555a9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.65,design or comfort,0.9,false
+00254aff913d1e9d6711cf2b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.65,performance,0.9,false
+0025d4ca15a240b0c52ed281,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.45,design or comfort,0.4,false
+0026cc5544171b38e1295235,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.55,design or comfort,0.8,false
+0026d39063297c12ce000dce,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.85,design or comfort,0.6,false
+0028ffd0b3994fd4b47996bb,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,4,0.0,0.4,durability,0.9,false
+002996cbae3330b0974f303e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.5,price,0.4,false
+002f35b5df7453396c33c5d3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,7,3.75,0.6,durability,0.45,false
+0035eef92eaf0c9974b7d201,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.55,design or comfort,0.9,false
+003c33bb468b3a85eec36452,claude-fable-5-2,v1-45b0bfc3,2026-11-19,1,6,2.5,0.7,design or comfort,0.45,false
+00001b5c0f3d386151ce049a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,other,0.95,false
+00005e2d0f4bd02fe7e0b9da,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,design or comfort,0.8,false
+0000a800f5e057088dbc3bd6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,price,0.45,false
+0000aa383d75463df8b3f26b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.45,design or comfort,0.8,false
+00011c47b486938f6041b7e3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.65,other,0.65,false
+00012040c047ec59678e8169,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,durability,0.5,false
+000126a2b0c32e9003dd0094,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.8,design or comfort,0.7,false
+0001b9ad2b2335975f1127f2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.6,performance,0.65,false
+000201e6f59058edbeac0418,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.8,software or connectivity,0.6,false
+000202ff99de9f1451cbc89d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,0,-5.0,0.85,software or connectivity,0.4,false
+00021e45c286c9e4d1b61673,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.5,durability,0.8,false
+000221b00767b756aab39280,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.5,other,0.95,false
+0002418e49ffc606c55c90b6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,0,-5.0,0.6,price,0.45,false
+0002a50d6128db852b2c0cb0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,design or comfort,0.8,false
+0002ae0d94230e98b91d8cb6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.65,design or comfort,0.85,false
+0002cff5d5766710b723ca6b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,0,-5.0,0.8,quality decline,0.45,false
+0002e79fc580c2fd62dfc474,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.4,design or comfort,0.75,false
+0002f1698ca826f1068b8061,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.45,design or comfort,0.9,false
+0003110c59abb577cbf2265d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,0,-5.0,0.5,defect,0.85,false
+000332dfd1d5b7b127604857,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.45,design or comfort,0.8,false
+00033f708ec69251f4266228,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.4,design or comfort,0.4,false
+000398571cc02d98517d4b1c,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,other,0.9,false
+0004008c7d0d814a077385dd,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.65,design or comfort,0.75,false
+000404aa1e9a276445fe1a90,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.7,price,0.6,false
+000466fea62c051020a90a38,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.4,durability,0.9,false
+00046e6a659242ccf9002988,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.4,performance,0.75,false
+0004a2ec90a3579c5317782a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.45,software or connectivity,0.7,false
+0004a5410146a3ac85602c69,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,design or comfort,0.4,false
+0004b979b3b587c518dfc4e2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,design or comfort,0.85,false
+0004cc23b9d60ec09290e862,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,other,0.85,false
+000502dce8861b1981ccd1b9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,design or comfort,0.55,false
+00051611ac78632e7f5736b7,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.85,design or comfort,0.9,false
+000517f32985dec1c4418ca2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,performance,0.9,false
+000519f86d5d9801a315c1f3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,design or comfort,0.7,false
+00053ca22aa70a9c249858fb,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,performance,0.7,false
+000569a669ddf1174f257a4a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.7,durability,0.75,false
+0005823aeba9bba3a3874631,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.7,design or comfort,0.45,false
+0005947190dc625904752334,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,durability,0.6,false
+0005a6d1c7db4f7ba87f43d8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.7,durability,0.75,false
+0005afb509cb02995fc5ae37,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.55,other,0.9,false
+0005b6ba874feed42719d3b0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,design or comfort,0.45,false
+0005be688abbb2aa19f049f6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.7,other,0.9,false
+0005d62f23d8d253a95972d2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,other,0.7,false
+0005d9a42102f2342d1492c7,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.85,other,0.95,false
+00061f80f0a79a9ae4a272bd,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.85,other,0.97,false
+00067fef84fb137254593ab8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,performance,0.75,false
+00068fe22e070b5ec604a543,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.55,design or comfort,0.9,false
+00069a56030642cc782348a4,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,other,0.5,false
+00069f234ee6a0e71a141e09,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.4,durability,0.6,false
+0006cf62ad148c5444b35869,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.45,quality decline,0.5,false
+0006d8b609b3681241967ea0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.5,software or connectivity,0.85,false
+0006de41a93efa46b79a535f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.6,other,0.95,false
+000784299ca11c29b399f2ce,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.5,defect,0.4,false
+00079e1742fc4da1a417eb3a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,software or connectivity,0.65,false
+0007a969f87e0e2a7ef4d391,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,price,0.6,false
+0007da409385c91ff4f40caa,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,performance,0.7,false
+0007dfef642e08418e375c44,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,other,0.85,false
+000803398850cd0c40d5b4b2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,price,0.75,false
+0008085171a6a5a4eb5602f8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.6,performance,0.5,false
+00082f5688c5802ae831d7af,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,design or comfort,0.85,false
+0008406770c0ac653756e1c7,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,other,0.95,false
+00085d348264067aae4c731f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.45,software or connectivity,0.95,false
+000871a3f96402e3e240b045,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.75,performance,0.9,false
+0008bfba47d753a2a098fed5,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.55,performance,0.8,false
+0008fd0d4a00a78136f3c908,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.6,defect,0.8,false
+000937fc89d4d1a1d095718f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.45,design or comfort,0.85,false
+00095b16f3a60e3fe6f5ef4e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.55,design or comfort,0.5,false
+0009640abba45b87bdd26a68,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.5,design or comfort,0.95,false
+000982427c9c7b74476e9daf,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,price,0.45,false
+0009aad3717f246e3e03a6bf,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,other,0.7,false
+0009c8baf7a99e406813d7a3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.55,other,0.85,false
+000a0fb0e423966d2ca2a0fc,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.7,price,0.8,false
+000a73d0e4e653e90b2e6fb5,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.75,design or comfort,0.55,false
+000acda0ab03b7d1147d248b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,0,-5.0,0.85,durability,0.5,false
+000ad331de12a07611b62f72,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.55,performance,0.9,false
+000adf406108c8d5d2648e7c,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.5,design or comfort,0.95,false
+000b0ca94349622f72dfd9a2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.65,durability,0.55,false
+000b11924961bb9d59955b99,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.45,defect,0.4,false
+000b328722e92706fb0aa1dc,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.6,price,0.85,false
+000b32f4c3e6237a7216e0c4,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.75,other,0.95,false
+000b42ba3546ef76695d31e9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.45,durability,0.85,false
+000b5ef3d74054cbcf978469,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.5,durability,0.75,false
+000bb60b0607ded1c39f2ff5,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.55,software or connectivity,0.9,false
+000bd1328010138af67ab57b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,design or comfort,0.45,false
+000c079d4c1c41d28a3be678,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.45,durability,0.85,false
+000c0b4274a09088d7aa28ca,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.5,software or connectivity,0.6,false
+000c29172534c152c976417e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.5,durability,0.5,false
+000ca629801b78170d72c67b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.45,price,0.6,false
+000d0d1f40fb39dd14d6098c,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.5,other,0.7,false
+000d1837c24860d220058a39,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.5,other,0.9,true
+000d205d522449e57b3be249,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.65,software or connectivity,0.75,false
+000d33d184f6b4427037f74a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,other,0.8,false
+000d4d75f09bb5eb6b026e18,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.5,durability,0.9,false
+000d5b85a1c8d187eb215b82,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.85,performance,0.7,false
+000d9a548f7c261236a99ca9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.45,design or comfort,0.95,false
+000dad862e8b198990d3919e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,performance,0.5,false
+000df48c8ff9202ab0535dce,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.55,design or comfort,0.7,false
+000e0c3a636e58a52caca846,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.45,design or comfort,0.85,false
+000e240620ee31152d2b0beb,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.45,software or connectivity,0.7,false
+000ead9166adde61ca906315,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.5,price,0.65,false
+000ee6771ef622d13c3518ae,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.4,durability,0.8,false
+000ee82baaedcc319d25d409,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,performance,0.9,false
+000f0cc221fff513d8b4f4ec,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.55,software or connectivity,0.7,false
+000f356107dcaabef9720288,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.55,design or comfort,0.45,false
+000f3fd60c5de3fd79bfd835,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,other,0.95,false
+000f43069f996e761c434004,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.4,design or comfort,0.45,false
+000fab6422a290e42ab3b297,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,design or comfort,0.9,false
+000fb11033c5dc67b318abc0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.7,performance,0.6,false
+000fc397abd5f94542fb98be,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.45,price,0.45,false
+000fd3ecaf0519834c361b6e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.45,durability,0.7,false
+000fd8dd9cf363cfcd16df72,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.55,durability,0.55,false
+0010065afe8c3cac6b020ac8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,software or connectivity,0.7,false
+00101ba187c2ae6f8daecf28,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,other,0.85,false
+00102237526e1d9bf9100325,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,software or connectivity,0.55,false
+0010365cd4908dc62abbc71e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.5,design or comfort,0.9,false
+001043d92cd92bb0fa39d61f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,other,0.45,false
+00105c07bbce8642feb05036,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.4,design or comfort,0.9,false
+001062185d03a83f1e09eca2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.75,design or comfort,0.55,false
+001073074dfacd49497e752b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.65,other,0.5,false
+001073ba62adf73600c701e8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,software or connectivity,0.5,false
+001079ff61d2f552b2289a4d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.55,software or connectivity,0.55,false
+001089b39b1f678f4d059ec9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.6,design or comfort,0.95,false
+0010a98692f0c5c56b40a612,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.8,other,0.5,false
+0010b03970933b313bb78438,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,other,0.95,false
+0011292d7ec45209d2e73e3b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.7,other,0.9,false
+00113784f0146c75a3ebef02,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,design or comfort,0.5,false
+00113cd228068589ec3c03d9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.6,design or comfort,0.45,false
+0011c77f69c86bbdd91d35f4,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,design or comfort,0.85,false
+0011cbbc5ceb05a56c81d53a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,durability,0.4,false
+0011ea0fa730d6c9b8284f84,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,performance,0.9,false
+0011f98b7bf47522779cc569,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.45,performance,0.55,false
+001207f4966cbefeac1aca90,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.75,other,0.9,false
+00121a6791795d076ac8c144,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.5,defect,0.8,false
+0012b26eb4a4c5a2b5c8c2bb,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.65,design or comfort,0.35,false
+0012bcad66194ac3b011ba9e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.45,other,0.5,false
+0012c51538a4f3893c16ae44,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.65,design or comfort,0.65,false
+0012dfc5c8c7fa999e36a14b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.45,price,0.75,true
+0012f68b94dc0e5934cd6795,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.7,design or comfort,0.6,false
+0013435657649d79e539ec71,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,other,0.5,false
+001368cb753d5cfd906e46ae,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.45,design or comfort,0.95,false
+00138a22786253c2de0c0042,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,0,-5.0,0.4,quality decline,0.85,false
+00139d121cab353f2f99b6a6,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,design or comfort,0.5,false
+00139fe062d9b42b6040f6a4,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.5,design or comfort,0.7,false
+0014088cf82b4d2f267ae1b0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.45,software or connectivity,0.95,false
+00144424f7c78ab80554f589,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,design or comfort,0.8,false
+0014830e4f7b68b6d39128df,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.7,durability,0.95,false
+0014b574b42688eaffa781e8,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.55,price,0.55,false
+00152fc898a0baa4cd5c662b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,performance,0.6,false
+0015628ca74d94090701a008,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.65,durability,0.8,false
+00157ad8a7ecd8c0063136a7,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.6,performance,0.55,false
+0015826049ad207eca5859f1,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.55,other,0.75,true
+0015c237635397870ab6e108,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.55,durability,0.85,false
+0015d2173d7ab0ca65d0e740,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,5,1.25,0.4,design or comfort,0.8,false
+001627724b3e3a550ba501b1,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,price,0.5,false
+00167c595a27d70de96f5d66,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.45,other,0.9,false
+0016abdee3b18a0c73a8fca2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,price,0.85,false
+0016cae88afc3440dd83b2d9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,other,0.95,false
+0016efdaa7b477fe2294cd3e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,other,0.9,false
+001725d2c14df49edb9a45f2,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.4,quality decline,0.5,false
+001754f8efba8fc47ec1436f,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.5,design or comfort,0.8,false
+001782d50112a92c5cd082a1,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,other,0.95,false
+0017914f66f4ec75fdc83ced,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,other,0.85,false
+001825f245b662371c3e9462,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.55,performance,0.35,false
+00187de7628acce294947855,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,price,0.6,false
+0018e6cf467dc4d207a8f229,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.85,other,0.95,false
+00190aaa0f21fbf895c2562e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,software or connectivity,0.5,false
+00190ff3993acef5c7d616ea,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,performance,0.45,false
+001923db59cebce3ac35825a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,other,0.85,false
+001a4cd129ac8df895eb42bc,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.5,performance,0.9,false
+001a69600b3163b05a56403b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,design or comfort,0.35,false
+001ab5dbf3f4442f31a87b64,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.75,design or comfort,0.6,false
+001abe42cb45043fa4b7b15d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,other,0.5,false
+001b1866213247f7fd61845d,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,design or comfort,0.9,false
+001b1c015fcbb1ec7c6eab25,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.4,design or comfort,0.45,false
+001c52eb2348f74815a644fa,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.5,durability,0.85,false
+001dbfbad581149b669ef339,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.45,price,0.8,false
+001e32180b8eb626f762ff6b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.65,performance,0.9,false
+001e523dbadfb42783679e7a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,0,-5.0,0.6,quality decline,0.5,false
+001ea5b2251fdd1514a5444a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.45,software or connectivity,0.9,false
+001ebe875128e38a961493a3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,other,0.75,false
+001ed46dcd3490fea463f524,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,durability,0.4,false
+001efc9a99676ea99b799d33,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,8,5.0,0.5,software or connectivity,0.5,false
+0020b3c0f0a739c92d60dfea,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.65,design or comfort,0.7,false
+00216f27417dd9dcc7d49d59,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,software or connectivity,0.8,false
+00219935d7584b02573f85a0,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,2,-2.5,0.6,durability,0.8,false
+002233b24d35ab88fa726f0c,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,design or comfort,0.7,false
+002241031c0405db69967aef,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,other,0.95,false
+0022436baa2911fa31fbaa89,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,3,-1.25,0.5,design or comfort,0.85,false
+00229716eb11f47dc2d5fb2e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.7,design or comfort,0.85,false
+0022b04c23d091783836418a,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,1,-3.75,0.45,software or connectivity,0.8,false
+00236203eef1b0a029e555a9,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.7,design or comfort,0.9,false
+00254aff913d1e9d6711cf2b,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.65,performance,0.85,false
+0025d4ca15a240b0c52ed281,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.45,design or comfort,0.45,false
+0026cc5544171b38e1295235,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.5,design or comfort,0.85,false
+0026d39063297c12ce000dce,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.8,design or comfort,0.5,false
+0028ffd0b3994fd4b47996bb,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,4,0.0,0.4,durability,0.9,false
+002996cbae3330b0974f303e,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.55,price,0.35,false
+002f35b5df7453396c33c5d3,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,7,3.75,0.6,durability,0.45,false
+0035eef92eaf0c9974b7d201,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.5,design or comfort,0.85,false
+003c33bb468b3a85eec36452,claude-fable-5-2,v1-45b0bfc3,2026-11-19,2,6,2.5,0.7,software or connectivity,0.45,false

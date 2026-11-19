@@ -313,6 +313,9 @@ def main(argv: list[str] | None = None) -> int:
                         help="required until the first request has succeeded: the owner has confirmed "
                              "Auto-reload is off and the key budget is set")
     args = parser.parse_args(argv)
+    if hasattr(sys.stdout, "reconfigure"):
+        # Reviews contain emoji; a Windows console or log file may not be able to print them.
+        sys.stdout.reconfigure(errors="replace")
     try:
         if args.limit is not None and args.limit < 1:
             raise SetupError("--limit must be 1 or more.")
