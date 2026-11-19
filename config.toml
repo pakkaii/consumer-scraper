@@ -140,8 +140,8 @@ score_levels = 9                # approved 2026-11-18: nine worded levels, stret
 
 [spend]
 # Only the project owner changes these numbers.
-max_calls_per_run = 1000
-max_usd_per_run = 1.00
+max_calls_per_run = 75000       # raised from 1000 on 2026-11-19 at the owner's request, for the 72,000 sample
+max_usd_per_run = 4.50          # raised from 1.00 on 2026-11-19 at the owner's request
 max_usd_project = 10.00
 max_retries_per_request = 2
 max_consecutive_failures = 5
