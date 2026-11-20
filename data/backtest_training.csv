@@ -1,0 +1,25 @@
+fiscal_quarter,signal,signal_se,revenue_growth,prediction,actual,hit,close_call,last_quarter_prediction,last_quarter_hit
+FY2016Q1,-0.095200,0.063800,-0.019192,above,not above,False,True,,
+FY2016Q2,-0.135300,0.063600,0.033151,not above,not above,True,True,not above,True
+FY2016Q3,-0.178900,0.066700,0.027729,not above,not above,True,True,not above,True
+FY2016Q4,0.055300,0.064300,-0.025870,above,not above,False,False,not above,True
+FY2017Q1,-0.197400,0.067100,0.071876,not above,not above,True,True,not above,True
+FY2017Q2,-0.161800,0.067400,0.088352,not above,not above,True,True,not above,True
+FY2017Q3,-0.196900,0.069900,0.073466,not above,not above,True,True,not above,True
+FY2017Q4,-0.067600,0.068600,0.185013,above,above,True,True,not above,False
+FY2018Q1,-0.086200,0.069700,0.104367,above,above,True,True,above,True
+FY2018Q2,-0.114500,0.070600,0.120797,not above,above,False,True,above,True
+FY2018Q3,-0.314800,0.074000,0.217958,not above,above,False,False,above,True
+FY2018Q4,-0.099500,0.073600,0.160364,not above,above,False,True,above,True
+FY2019Q1,-0.168800,0.073800,0.148192,not above,above,False,True,above,True
+FY2019Q2,-0.069000,0.075300,0.092773,above,above,True,True,above,True
+FY2019Q3,0.031600,0.075100,0.064490,above,not above,False,True,above,False
+FY2019Q4,0.136300,0.072500,0.053816,above,not above,False,False,not above,True
+FY2020Q1,0.112100,0.072700,0.058745,above,not above,False,False,not above,True
+FY2020Q2,0.138900,0.072200,0.041301,above,not above,False,False,not above,True
+FY2020Q3,-0.006800,0.072900,0.044308,above,not above,False,True,not above,True
+FY2020Q4,0.142900,0.071100,0.136055,above,above,True,False,not above,False
+FY2021Q1,-0.687700,0.077000,0.229220,not above,above,False,False,above,True
+FY2021Q2,-0.368500,0.076300,0.746802,not above,above,False,False,above,True
+FY2021Q3,-0.268300,0.076600,0.847043,not above,above,False,False,above,True
+FY2021Q4,0.262400,0.074500,1.165568,above,above,True,False,above,True

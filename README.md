@@ -7,7 +7,7 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
 - Phase 4 (Jev walkthrough and 10-review test) and Phase 5 (scoring) are done. An even sample of 72,000 reviews (2,000 from each full fiscal quarter) is scored with an eight-tag rubric: see [docs/phase5_scoring.md](docs/phase5_scoring.md). Claude scored 200 of them as a check ([docs/phase5_agreement.md](docs/phase5_agreement.md)) and the 100 reviews Jev was least sure of. The other 437,848 reviews are not scored.
-- Phase 6 (signal) is done: see [docs/phase6_signal.md](docs/phase6_signal.md) and the charts in `charts/`. Phase 7 (test) is not started.
+- Phase 6 (signal) is done: see [docs/phase6_signal.md](docs/phase6_signal.md) and the charts in `charts/`. Phase 7 (test) has started: training revenue is loaded from Quartr and the prediction rule in [rules.md](rules.md) was approved on 20 Nov 2026 and pre-registered (git tag `phase7-prereg`). A second score against two-year growth was added at the owner's request to soften the pandemic base effect. The eight held-out quarters (FY2022-FY2023) are not loaded.
 
 ## Setup
 
@@ -107,6 +107,12 @@ Phase 6 builds the quarterly signal, its report and the charts from the scores (
 uv run python -m tone_signal.signal
 ```
 
+Phase 7 scores the rule on the training quarters (free, offline). The `--holdout` run refuses to start until rules.md is approved, committed, tagged `phase7-prereg` and pushed:
+
+```powershell
+uv run python -m tone_signal.backtest
+```
+
 After the full run, this writes the summary, the list of lowest-confidence reviews and (once only) the check set:
 
 ```powershell
@@ -135,6 +141,7 @@ docs/
   phase5_agreement.md    Jev against Claude on the same 200 reviews
   phase5_scoring.md      summary of the full scoring run
   phase6_signal.md       the quarterly signal, quarter by quarter
+  phase7_training.md     the rule on the training quarters
 src/tone_signal/
   settings.py            loads config.toml and .env, guards Claude billing
   check_gateway.py       free key check
@@ -153,7 +160,7 @@ src/tone_signal/
   jev.py                 (Phase 4) one Jev request and its response
   score.py               (Phase 5) scoring runs
   signal.py              quarterly signal, its report and charts
-  backtest.py            (Phase 7) prediction rule and held-out test
+  backtest.py            prediction rule, its guards and the held-out test
   weekly.py              (Phase 8, on hold) the weekly update command
 tests/                   automated checks, including the "done" checks
 data/
@@ -169,13 +176,15 @@ data/
   ledger.csv             (Phase 4) one row per Jev request
   signal.csv             one row per fiscal quarter: mean tone, counts, tag shares, signal
   check_set.csv          the fixed 50 reviews re-scored every week, with their baseline scores
-  financials/            (Phase 7) revenue, guidance, prices
+  backtest_training.csv  the rule quarter by quarter on the training quarters
+  backtest_training_two_year.csv  the same for the second score (two-year growth)
+  financials/            revenue.csv (training quarters, from Quartr), quartr_standardized_revenue.csv (cross-check)
   raw/                   dataset downloads, about 15 GB (git-ignored)
 charts/                  signal.png, review_counts.png, reason_shares.png
 browser_profile/         (Phase 3) saved Amazon sign-in (git-ignored)
 logs/                    run logs and scraper checkpoints (git-ignored)
 rubric.md                the questions Jev is asked
-rules.md                 (Phase 7) committed before held-out results load
+rules.md                 the prediction rule, committed and tagged before held-out results load
 report.md                (Phase 7)
 ```
 
@@ -201,6 +210,10 @@ report.md                (Phase 7)
 | Claude check on the 100 reviews Jev was least sure of, scored twice, plus a review of the checks script | about 3 minutes | US$0 on the Jev side; about 425,000 tokens of Claude plan usage |
 | Summary, low-confidence list and check set (`tone_signal.checks`) | about 5 seconds | US$0 |
 | Phase 6 signal, report and three charts (`tone_signal.signal`) | about 5 seconds | US$0 |
+| Phase 7 training revenue: 16 earnings releases and 6 annual reports read twice from Quartr by Claude agents | about 3.5 minutes | US$0; about 1,960,000 tokens of Claude plan usage |
+| Phase 7 rule proposal: two rounds of independent review | about 8.5 minutes | US$0; about 500,000 tokens of Claude plan usage |
+| Phase 7 training run (`tone_signal.backtest`) | under 1 second | US$0 |
+| Phase 7 two-year check: computed, then rechecked by two independent Claude agents | about 2 minutes | US$0; about 137,000 tokens of Claude plan usage |
 
 Later phases add their measured figures here.
 

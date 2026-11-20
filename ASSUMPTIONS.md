@@ -48,7 +48,7 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - **Done 2026-11-20:** all 72,000 sample reviews are scored. 72,011 requests in all, one failed (a server error) and succeeded on retry. Ledger total US$3.981763, matching Vercel's per-request figures exactly. Vercel's usage-page figure after the full run is still to come from you.
 - **Found:** Claude scored the 100 reviews Jev was least sure of on tone (confidence 0.00 to 0.13), twice, without seeing Jev's answers or the stars. Jev and Claude were within one tone level on 25% of them (96% on ordinary reviews). Claude agreed with itself on 91%, and sat closer to the star ratings than Jev did. Jev pulls its uncertain tones towards the middle of the scale (`docs/phase5_scoring.md`).
 - **Size:** 1,225 of the 72,000 tones (1.7%) have confidence below 0.5, between 23 and 47 in each quarter, so the effect on a quarter's mean tone is small and roughly even across quarters.
-- **Assumed for Phase 6 unless you say otherwise:** every scored review counts equally in the quarter mean. The alternatives are to drop tones below a confidence cut-off, or to replace them with Claude's score. Either must be chosen before the held-out quarters are loaded in Phase 7.
+- **Assumed for Phase 6 unless you say otherwise:** every scored review counts equally in the quarter mean. The alternatives are to drop tones below a confidence cut-off, or to replace them with Claude's score. Either must be chosen before the held-out quarters are loaded in Phase 7. **Confirmed by you for Phase 6 ("Yes, start Phase 6"); binding for the test since you approved rules.md on 20 Nov 2026.**
 - **Not checked:** the lowest-confidence reason tags. Reason tags were checked on the 200 ordinary reviews only (81% agreement).
 
 ### A2g. The check set (done)
@@ -83,8 +83,9 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 
 ### A5. SEC asks for a contact name and email in each request
 - **Missing:** a contact string. SEC returns an error to scripts that do not identify themselves.
-- **Assumed:** nothing yet. I will not send your email address anywhere without your say-so.
-- **Needed by:** Phase 7. Tell me the name and email to use, and I will store it in `.env`.
+- **Decided (20 Nov 2026):** the owner asked to use their Quartr connection instead, so no SEC contact string is needed and no email is sent anywhere.
+- **What Quartr has for Logitech (checked with pre-holdout dates only):** standardized quarterly revenue from the FY2018 Q1 report (July 2017) on, each linked to its filing; before that only the FY2016 and FY2017 annual reports (10-K). Those annual reports carry a table of quarterly revenue for the year and the year before, which fills FY2015 Q1 to FY2017 Q4. Read and checked in Phase 7 (A20). Quartr's date filter works on the report date, so the training pull can stop before the first held-out report (FY2022 Q1, July 2021).
+- **Gaps:** no earnings releases, call transcripts or guidance before mid-2017, and no share prices. The unscored guidance and share-price charts would start at FY2018 unless another source fills in, and prices need a separate free source.
 
 ## Assumed unless you object
 
@@ -105,7 +106,9 @@ Revenue is reported for the period ending on the Friday (generally 13 weeks), so
 ### A10. The study starts at Q1 FY2015 (April 2014)
 FY2015 is the earliest year researched so far; FY2016 is the first with every quarter end quoted in a filing. Earlier years can be added after Phase 2 shows the review counts.
 
-**Phase 2 result:** 136,404 reviews fall before April 2014 (43,057 in 2013, 20,972 in 2012, 16,673 in 2011). Adding FY2012 to FY2014 would give 12 more quarters. It needs those years' quarter-end dates from the 10-K filings. Not done; say if you want it before Phase 7.
+**Phase 2 result:** 136,404 reviews fall before April 2014 (43,057 in 2013, 20,972 in 2012, 16,673 in 2011). Adding FY2012 to FY2014 would give 12 more quarters. It needs those years' quarter-end dates from the 10-K filings. Not done.
+
+**Phase 7 (settled 20 Nov 2026 when you approved rules.md): train on the 24 quarters FY2016 Q1 to FY2021 Q4.** Adding the reviews from before April 2014 would not add training quarters to the test. Quartr's earliest Logitech filing with quarterly revenue is the FY2016 10-K, which reaches back only to FY2015, so growth before FY2016 Q1 cannot be measured from Quartr. Using those quarters would need SEC EDGAR (A5).
 
 ### A11. Dataset terms: keep the repository private
 The dataset has no licence and Amazon's terms do not allow redistribution, so the repository should never be made public.
@@ -159,6 +162,14 @@ BUILD_PROMPT.md asks for company, marketplace and date range in one config file.
 
 ### A19. Remote repository
 The repository is pushed to the private GitHub repository `pakkaii/consumer-scraper`. It must stay private (see A11).
+
+### A20. Phase 7 choices (approved by you on 20 Nov 2026 with rules.md)
+- **Training revenue:** `data/financials/revenue.csv` holds FY2015 Q1 to FY2021 Q4. Each figure was read by two independent readers from the 10-K quarterly tables (FY2015 to FY2020) and the FY2021 earnings releases, and the readers agreed on every one. The figures also agree with each other across overlapping filings and with Quartr's standardized numbers (for FY2021 Q4 those cite the same release, so they are not an independent check). The one difference: the FY2018 Q2 release said 634,212 (preliminary), while the 10-Q and both 10-Ks say 632,470, the figure used.
+- **Training growth:** uses the latest filed figures. FY2015 was restated to leave out Lifesize, which was discontinued. The new revenue standard (ASC 606) started in FY2019 without restating FY2018, and changes FY2019 quarters by at most 1.3%.
+- **The rule:** see rules.md. The training quarters show no link between the signal and growth, so the rule is the project's starting idea tested as it stands. It is not a pattern found in the data.
+- **The test has almost no power.** The held-out predictions split six to two, so only one outcome (exactly six quarters above 9.056% and all eight right) can pass a 5% shuffle test.
+- **Second score (added 20 Nov 2026 at your request, before approval):** you raised the pandemic distortion of year-over-year growth. The same eight predictions are also scored against two-year growth (the same quarter two years earlier) above its training median of +22.13%, over FY2017 Q1 to FY2021 Q4. Training record: 8 of 20, against 16 of 19 for "same as last quarter". The two-years-earlier figures are FY2020 from `revenue.csv` (10-K tables) and FY2021 as printed in the FY2022 filings. The FY2021 figures stored in `revenue.csv` come from earnings releases, and FY2021 Q4 is the preliminary release figure, with no filing cross-check before the held-out load (Quartr's standardized row cites the same release). They serve only as a cross-check. The verdict rests on the main score alone. The second score never counts as a pass. A two-year change in tone was also tried (8 of 20) and dropped because of tone drift and the end of Amazon's automatic titles.
+- **No data after September 2023:** the review dataset ends then (A2c, A4), and the scraper route is closed (A3). A test on post-pandemic quarters (FY2024 on) would need a licensed review dataset.
 
 ## Not confirmed
 

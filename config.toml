@@ -163,13 +163,15 @@ check_set_size = 50
 check_set_drift_alarm = 0.3     # mean tone move that suggests the model changed
 
 [financials]
-revenue_source = "SEC EDGAR companyfacts (XBRL)"
-revenue_url = "https://data.sec.gov/api/xbrl/companyfacts/CIK{sec_cik}.json"   # {sec_cik} comes from [company]
-# XBRL is the machine-readable form of SEC filings; each figure has a label ("tag").
-# Revenue moved between three tags over the years; all three are needed.
-revenue_tags = ["SalesRevenueNet", "Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"]
-earnings_release_source = "SEC EDGAR 8-K Exhibit 99.1 (mirrored on ir.logitech.com)"
+revenue_source = "Quartr connector: Logitech's 10-Q and 10-K filings (owner's choice, ASSUMPTIONS.md A5)"
+quartr_company_id = 4333
+earnings_release_source = "Quartr connector: Logitech's 8-K earnings releases (from FY2018 Q1)"
+# Unused while Quartr is the source; kept in case SEC EDGAR is needed (it asks for a contact string, A5).
+# XBRL is the machine-readable form of SEC filings; revenue moved between three labels ("tags") over the years.
+edgar_revenue_url = "https://data.sec.gov/api/xbrl/companyfacts/CIK{sec_cik}.json"   # {sec_cik} comes from [company]
+edgar_revenue_tags = ["SalesRevenueNet", "Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"]
 price_source = "Yahoo Finance chart endpoint (no key needed; personal use)"
+price_url = "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"   # daily bars with adjusted closes
 market_index = "^GSPC"          # S&P 500
 # No automatic fallback. If Yahoo stops working the run stops and says so,
 # because the free alternatives carry a different index or too little history.

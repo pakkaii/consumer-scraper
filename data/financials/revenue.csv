@@ -1,0 +1,29 @@
+fiscal_quarter,net_sales_usd_thousands,source,quartr_document_id,page,note
+FY2015Q1,456446,FY2016 10-K quarterly table,2220786,117,Continuing operations: FY2015 restated in the FY2016 10-K to leave out Lifesize (discontinued).
+FY2015Q2,501857,FY2016 10-K quarterly table,2220786,117,
+FY2015Q3,604322,FY2016 10-K quarterly table,2220786,117,
+FY2015Q4,442283,FY2016 10-K quarterly table,2220786,117,
+FY2016Q1,447686,FY2017 10-K quarterly table,2220789,118,
+FY2016Q2,518494,FY2017 10-K quarterly table,2220789,118,
+FY2016Q3,621079,FY2017 10-K quarterly table,2220789,118,
+FY2016Q4,430841,FY2017 10-K quarterly table,2220789,118,
+FY2017Q1,479864,FY2018 10-K quarterly table,2220791,120,
+FY2017Q2,564304,FY2018 10-K quarterly table,2220791,120,
+FY2017Q3,666707,FY2018 10-K quarterly table,2220791,120,
+FY2017Q4,510552,FY2018 10-K quarterly table,2220791,120,
+FY2018Q1,529946,FY2019 10-K quarterly table,2220795,115,
+FY2018Q2,632470,FY2019 10-K quarterly table,2220795,115,"The earnings release said 634,212 (preliminary); the 10-Q and 10-Ks say 632,470."
+FY2018Q3,812021,FY2019 10-K quarterly table,2220795,115,
+FY2018Q4,592426,FY2019 10-K quarterly table,2220795,115,
+FY2019Q1,608480,FY2020 10-K quarterly table,2220798,127,First quarter under the new revenue standard (ASC 606); prior-year quarters were not restated. Effect on this quarter: -134.
+FY2019Q2,691146,FY2020 10-K quarterly table,2220798,127,"ASC 606 effect on this quarter: -4,944."
+FY2019Q3,864388,FY2020 10-K quarterly table,2220798,127,"ASC 606 effect on this quarter: +10,825."
+FY2019Q4,624308,FY2020 10-K quarterly table,2220798,127,"ASC 606 effect on this quarter: -2,061."
+FY2020Q1,644225,FY2020 10-K quarterly table,2220798,127,
+FY2020Q2,719691,FY2020 10-K quarterly table,2220798,127,
+FY2020Q3,902687,FY2020 10-K quarterly table,2220798,127,
+FY2020Q4,709248,FY2020 10-K quarterly table,2220798,127,
+FY2021Q1,791894,FY2021 Q1 earnings release (8-K),2154107,,
+FY2021Q2,1257158,FY2021 Q2 earnings release (8-K),2154105,,
+FY2021Q3,1667302,FY2021 Q3 earnings release (8-K),2154103,,
+FY2021Q4,1535925,FY2021 Q4 earnings release (8-K),2154101,,From the earnings release (preliminary); the FY2021 10-K has no quarterly table.
