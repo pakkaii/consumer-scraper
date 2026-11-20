@@ -1,0 +1,9 @@
+fiscal_quarter,signal,signal_se,revenue_growth,two_years_earlier_net_sales,prediction,actual,hit,close_call,last_quarter_prediction,last_quarter_hit,net_sales,stored_two_years_earlier_net_sales,always_above_hit
+FY2022Q1,0.306700,0.074900,1.036646,644225,above,above,True,False,above,True,1312058,644225,True
+FY2022Q2,-0.041000,0.075400,0.815039,719691,above,above,True,True,above,True,1306267,719691,True
+FY2022Q3,-0.047800,0.075100,0.808802,902687,above,above,True,True,above,True,1632782,902687,True
+FY2022Q4,-0.040100,0.075200,0.734223,709248,above,above,True,True,above,True,1229994,709248,True
+FY2023Q1,-0.264000,0.077000,0.464672,791894,not above,above,False,False,above,True,1159865,791894,True
+FY2023Q2,-0.347700,0.077800,-0.086073,1257158,not above,not above,True,False,above,False,1148951,1257158,False
+FY2023Q3,0.050300,0.076500,-0.238335,1667302,above,not above,False,True,not above,True,1269925,1667302,False
+FY2023Q4,0.034700,0.075700,-0.374919,1535925,above,not above,False,True,not above,True,960077,1535925,False

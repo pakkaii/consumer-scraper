@@ -7,7 +7,7 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
 - Phase 4 (Jev walkthrough and 10-review test) and Phase 5 (scoring) are done. An even sample of 72,000 reviews (2,000 from each full fiscal quarter) is scored with an eight-tag rubric: see [docs/phase5_scoring.md](docs/phase5_scoring.md). Claude scored 200 of them as a check ([docs/phase5_agreement.md](docs/phase5_agreement.md)) and the 100 reviews Jev was least sure of. The other 437,848 reviews are not scored.
-- Phase 6 (signal) is done: see [docs/phase6_signal.md](docs/phase6_signal.md) and the charts in `charts/`. Phase 7 (test) has started: training revenue is loaded from Quartr and the prediction rule in [rules.md](rules.md) was approved on 20 Nov 2026 and pre-registered (git tag `phase7-prereg`). A second score against two-year growth was added at the owner's request to soften the pandemic base effect. The eight held-out quarters (FY2022-FY2023) are not loaded.
+- Phase 6 (signal) is done: see [docs/phase6_signal.md](docs/phase6_signal.md) and the charts in `charts/`. Phase 7 (test) has started: training revenue is loaded from Quartr and the prediction rule in [rules.md](rules.md) was approved on 20 Nov 2026 and pre-registered (git tag `phase7-prereg`). The held-out test is done: see [docs/phase7_results.md](docs/phase7_results.md). The guidance and share-price charts and report.md are still to come. A second score against two-year growth was added at the owner's request to soften the pandemic base effect.
 
 ## Setup
 
@@ -214,6 +214,9 @@ report.md                (Phase 7)
 | Phase 7 rule proposal: two rounds of independent review | about 8.5 minutes | US$0; about 500,000 tokens of Claude plan usage |
 | Phase 7 training run (`tone_signal.backtest`) | under 1 second | US$0 |
 | Phase 7 two-year check: computed, then rechecked by two independent Claude agents | about 2 minutes | US$0; about 137,000 tokens of Claude plan usage |
+| Phase 7 second-score review: two rounds by independent Claude agents | about 6.5 minutes | US$0; about 433,000 tokens of Claude plan usage |
+| Phase 7 held-out revenue: 6 quarterly reports, 2 annual reports and 8 earnings releases read twice from Quartr | about 2.5 minutes | US$0; about 403,000 tokens of Claude plan usage |
+| Phase 7 held-out run (`tone_signal.backtest --holdout`) | under 1 second | US$0 |
 
 Later phases add their measured figures here.
 
