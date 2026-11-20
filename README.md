@@ -6,7 +6,7 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
-- Phase 4 (Jev walkthrough and 10-review test) is done. Phase 5 (scoring) has started: an even sample of 72,000 reviews is planned, the rubric has eight reason tags, and the first three stages (10, 200 and 1,000 reviews) are scored. Claude scored the same 200 as a check: see [docs/phase5_agreement.md](docs/phase5_agreement.md). The remaining 70,790 wait for the owner's go-ahead and a change to the run caps.
+- Phase 4 (Jev walkthrough and 10-review test) and Phase 5 (scoring) are done. An even sample of 72,000 reviews (2,000 from each full fiscal quarter) is scored with an eight-tag rubric: see [docs/phase5_scoring.md](docs/phase5_scoring.md). Claude scored 200 of them as a check ([docs/phase5_agreement.md](docs/phase5_agreement.md)) and the 100 reviews Jev was least sure of. The other 437,848 reviews are not scored.
 - Phases 6 and 7 are not started.
 
 ## Setup
@@ -99,6 +99,14 @@ uv run python -m tone_signal.sample
 
 Raising `per_quarter` under `[sample]` in `config.toml` and running that command again adds more reviews without changing the ones already picked. Until one request has succeeded, a real run also needs `--owner-confirmed-settings`, which you add only after checking that Auto-reload is off and the key budget is set in Vercel. Spend is recorded in `data/ledger.csv`, scores in `data/scores.csv`, and the questions asked are in [rubric.md](rubric.md).
 
+`--all` scores everything left in the sample plan. A run can be stopped at any time and the same command carries on where it stopped. If the computer crashed mid-run, delete `data/score.lock` first.
+
+After the full run, this writes the summary, the list of lowest-confidence reviews and (once only) the check set:
+
+```powershell
+uv run python -m tone_signal.checks
+```
+
 ## Folder layout
 
 Items marked with a phase number do not exist yet.
@@ -116,6 +124,10 @@ uv.lock                  exact dependency versions, written by uv
 .venv/                   private Python environment made by "uv sync" (git-ignored)
 docs/
   phase0_setup.md        confirmed facts with sources, Vercel walkthrough
+  phase1_catalogue.md    catalogue results and gaps
+  phase2_reviews.md      review counts by fiscal quarter
+  phase5_agreement.md    Jev against Claude on the same 200 reviews
+  phase5_scoring.md      summary of the full scoring run
 src/tone_signal/
   settings.py            loads config.toml and .env, guards Claude billing
   check_gateway.py       free key check
@@ -129,6 +141,7 @@ src/tone_signal/
   scrape.py              (Phase 3, on hold) recent reviews
   sample.py              (Phase 5) picks the reviews to score, evenly by quarter
   compare.py             (Phase 5) Jev against Claude on the same reviews
+  checks.py              (Phase 5) run summary, lowest-confidence reviews, the 50-review check set
   spend.py               (Phase 4) caps, ledger, dry run
   jev.py                 (Phase 4) one Jev request and its response
   score.py               (Phase 5) scoring runs
@@ -142,15 +155,18 @@ data/
   interim/               working files rebuilt by the scripts (git-ignored)
   reviews.csv            every review, 250 MB (git-ignored)
   review_counts_by_quarter.csv  reviews per fiscal quarter
-  scores.csv             (Phase 5)
+  scores.csv             one row per scored review (filter to the current model and rubric version)
+  sample_plan.csv        the 72,000 reviews chosen for scoring, in scoring order
+  claude_scores.csv      Claude's scores for the 200-review check
+  claude_low_confidence.csv  Claude's scores for the 100 reviews Jev was least sure of
   ledger.csv             (Phase 4) one row per Jev request
-  check_set.csv          (Phase 5) the 50 reviews re-scored every week
+  check_set.csv          the fixed 50 reviews re-scored every week, with their baseline scores
   financials/            (Phase 7) revenue, guidance, prices
   raw/                   dataset downloads, about 15 GB (git-ignored)
 charts/                  (Phase 6) PNG files
 browser_profile/         (Phase 3) saved Amazon sign-in (git-ignored)
 logs/                    run logs and scraper checkpoints (git-ignored)
-rubric.md                (Phase 5)
+rubric.md                the questions Jev is asked
 rules.md                 (Phase 7) committed before held-out results load
 report.md                (Phase 7)
 ```
@@ -171,7 +187,11 @@ report.md                (Phase 7)
 | Scoring stage 1: 10 reviews, eight-tag rubric (12,868 tokens) | about 1 second a request | US$0.000540 (projected US$0.000544) |
 | Scoring stage 2: 200 reviews (264,883 tokens) | 1 minute 56 seconds | US$0.011125 (projected US$0.011162) |
 | Scoring stage 3: 1,000 reviews (1,320,517 tokens) | 11 minutes 36 seconds (0.7 seconds a request) | US$0.055462 (projected US$0.055604) |
+| Scoring, the rest: 70,790 reviews in three sittings (93,194,331 tokens; one request failed and succeeded on retry) | 12 hours 37 minutes (0.64 seconds a request) | US$3.914163 (projected US$3.913714) |
+| Whole project so far: 72,011 Jev requests (94,803,888 tokens) | | US$3.981763 by the ledger, matching Vercel's per-request figures exactly |
 | Claude check on the same 200, scored twice | about 1 minute | US$0 on the Jev side; about 510,000 tokens of Claude plan usage |
+| Claude check on the 100 reviews Jev was least sure of, scored twice, plus a review of the checks script | about 3 minutes | US$0 on the Jev side; about 425,000 tokens of Claude plan usage |
+| Summary, low-confidence list and check set (`tone_signal.checks`) | about 5 seconds | US$0 |
 
 Later phases add their measured figures here.
 

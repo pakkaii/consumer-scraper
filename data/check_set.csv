@@ -1,0 +1,51 @@
+review_key,fiscal_quarter,rating,model,rubric_version,baseline_scored_at_utc,baseline_tone,baseline_reason,baseline_seller_or_shipping_only
+00001b5c0f3d386151ce049a,FY2019Q2,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:13Z,2.837,other,false
+00005e2d0f4bd02fe7e0b9da,FY2021Q1,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:17Z,2.325,design or comfort,false
+0000a800f5e057088dbc3bd6,FY2017Q4,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:09Z,2.438,performance,false
+0000aa383d75463df8b3f26b,FY2020Q3,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:16Z,1.6,design or comfort,false
+0000eb710ba6a0cc2290b04d,FY2015Q2,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-18T19:23:11Z,-3.738,software or connectivity,false
+00011c47b486938f6041b7e3,FY2019Q4,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:14Z,3.962,design or comfort,false
+00012040c047ec59678e8169,FY2021Q4,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:19Z,2.963,performance,false
+000126a2b0c32e9003dd0094,FY2021Q4,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:39Z,4.962,design or comfort,false
+0001b9ad2b2335975f1127f2,FY2022Q1,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:19Z,1.438,design or comfort,false
+000201e6f59058edbeac0418,FY2015Q2,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:25Z,2.512,software or connectivity,false
+000202ff99de9f1451cbc89d,FY2020Q4,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:16Z,-4.938,software or connectivity,false
+00021e45c286c9e4d1b61673,FY2019Q4,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:35Z,-0.85,durability,false
+000221b00767b756aab39280,FY2023Q3,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:23Z,0.975,other,false
+00022ea71b55c7b53576005b,FY2016Q4,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-18T19:23:15Z,4.962,design or comfort,false
+0002418e49ffc606c55c90b6,FY2018Q2,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:10Z,-4.337,performance,false
+0002a50d6128db852b2c0cb0,FY2021Q1,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:38Z,3.775,design or comfort,false
+0002ae0d94230e98b91d8cb6,FY2022Q3,5,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:20Z,3.962,design or comfort,false
+0002cff5d5766710b723ca6b,FY2023Q2,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:22Z,-4.737,defect,false
+0002f1698ca826f1068b8061,FY2018Q2,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:31Z,-0.4,design or comfort,false
+0003110c59abb577cbf2265d,FY2023Q3,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:43Z,-3.688,defect,false
+000332dfd1d5b7b127604857,FY2020Q2,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:15Z,0.437,design or comfort,false
+00033f708ec69251f4266228,FY2019Q2,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:34Z,0.2,software or connectivity,false
+0003584a4d189d8ba5444c1e,FY2015Q3,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-18T19:23:12Z,1.388,software or connectivity,false
+0003999fd262f9507f915bd3,FY2016Q3,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-18T19:23:14Z,1.95,software or connectivity,false
+0003ee4f076e45320b4b8e27,FY2015Q1,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-18T19:23:11Z,-3.25,performance,false
+000449cb7bcb31319902da8d,FY2017Q1,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-18T19:23:15Z,0.038,defect,false
+000466fea62c051020a90a38,FY2021Q3,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:18Z,-3.05,durability,false
+00046e6a659242ccf9002988,FY2018Q2,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:52Z,1.1,performance,false
+0004a2ec90a3579c5317782a,FY2022Q3,4,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:41Z,4.475,software or connectivity,false
+00069f234ee6a0e71a141e09,FY2019Q2,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:54Z,-2.612,performance,false
+0006cf62ad148c5444b35869,FY2023Q3,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:04Z,-3.137,durability,false
+000784299ca11c29b399f2ce,FY2020Q3,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:36Z,-1.5,design or comfort,false
+0008085171a6a5a4eb5602f8,FY2018Q2,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:13Z,1.325,performance,false
+00085d348264067aae4c731f,FY2021Q2,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:59Z,-2.925,software or connectivity,false
+000871a3f96402e3e240b045,FY2023Q1,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:03Z,-2.375,performance,false
+0008fd0d4a00a78136f3c908,FY2023Q2,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:03Z,-3.362,other,false
+000937fc89d4d1a1d095718f,FY2018Q3,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:32Z,-2.1,design or comfort,false
+0009640abba45b87bdd26a68,FY2016Q3,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:28Z,0.25,design or comfort,false
+000acda0ab03b7d1147d248b,FY2021Q2,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:21Z,-4.938,durability,false
+000adf406108c8d5d2648e7c,FY2022Q2,1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:01Z,-1.825,design or comfort,false
+000c0b4274a09088d7aa28ca,FY2016Q3,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:48Z,0.138,software or connectivity,false
+000c29172534c152c976417e,FY2019Q4,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:55Z,-3.475,defect,false
+000d0d1f40fb39dd14d6098c,FY2016Q3,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:09Z,1.188,other,false
+000d205d522449e57b3be249,FY2019Q3,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:07:55Z,-3.013,software or connectivity,false
+000d4d75f09bb5eb6b026e18,FY2019Q2,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:37Z,-3.325,durability,false
+000fe05cbe29c1b33e5c531b,FY2020Q2,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:50:41Z,-3.075,durability,false
+0010365cd4908dc62abbc71e,FY2021Q2,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:42Z,-2.338,design or comfort,false
+00105c07bbce8642feb05036,FY2020Q3,3,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:19Z,1.238,design or comfort,false
+00121a6791795d076ac8c144,FY2021Q1,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:08:20Z,-0.675,defect,false
+001354424486f2799d7c6ae4,FY2019Q4,2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-11-19T05:50:40Z,-2.638,software or connectivity,false

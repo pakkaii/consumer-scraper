@@ -44,6 +44,17 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - **Decided by you 2026-11-19:** "stick with Claude's output for now" on the disagreements.
 - **How I have read that (say if you meant something else):** Claude's answer is the reference where the two differ, and the rubric stays as it is, with no rewording to chase the 19%. The quarterly signal still uses Jev's scores for every review, including these 200, so that all quarters are measured by the same instrument. Claude's answers are kept in `data/claude_scores.csv`.
 
+### A2f. The full scoring run (done) and what the low-confidence check found
+- **Done 2026-11-20:** all 72,000 sample reviews are scored. 72,011 requests in all, one failed (a server error) and succeeded on retry. Ledger total US$3.981763, matching Vercel's per-request figures exactly. Vercel's usage-page figure after the full run is still to come from you.
+- **Found:** Claude scored the 100 reviews Jev was least sure of on tone (confidence 0.00 to 0.13), twice, without seeing Jev's answers or the stars. Jev and Claude were within one tone level on 25% of them (96% on ordinary reviews). Claude agreed with itself on 91%, and sat closer to the star ratings than Jev did. Jev pulls its uncertain tones towards the middle of the scale (`docs/phase5_scoring.md`).
+- **Size:** 1,225 of the 72,000 tones (1.7%) have confidence below 0.5, between 23 and 47 in each quarter, so the effect on a quarter's mean tone is small and roughly even across quarters.
+- **Assumed for Phase 6 unless you say otherwise:** every scored review counts equally in the quarter mean. The alternatives are to drop tones below a confidence cut-off, or to replace them with Claude's score. Either must be chosen before the held-out quarters are loaded in Phase 7.
+- **Not checked:** the lowest-confidence reason tags. Reason tags were checked on the 200 ordinary reviews only (81% agreement).
+
+### A2g. The check set (done)
+- `data/check_set.csv` holds 50 reviews, 10 from each star rating, lowest review keys first, with Jev's scores from the full run as the baseline. It is written once and never changed.
+- **Limit:** a move in its mean tone catches the model reading everything as happier or unhappier, but not the scale stretching or squeezing, because the two ends cancel in a star-balanced set. When the weekly update is built (Phase 8, on hold) it should also report the mean change per review, ignoring direction.
+
 ### A3. Scraping Amazon while signed in is against Amazon's site terms
 - **Found:** Amazon's Conditions of Use (version dated 14 August 2026, read from an archive.org copy saved 3 November 2026 because the live page blocks automated reading) exclude "any use of data mining, robots, or similar data gathering and extraction tools". Amazon also shows a block page to automated agents.
 - **Risk:** Phase 3 runs in a browser signed in to your personal account, so a restriction or closure would fall on that account.
