@@ -7,7 +7,7 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
 - Phase 4 (Jev walkthrough and 10-review test) and Phase 5 (scoring) are done. An even sample of 72,000 reviews (2,000 from each full fiscal quarter) is scored with an eight-tag rubric: see [docs/phase5_scoring.md](docs/phase5_scoring.md). Claude scored 200 of them as a check ([docs/phase5_agreement.md](docs/phase5_agreement.md)) and the 100 reviews Jev was least sure of. The other 437,848 reviews are not scored.
-- Phases 6 and 7 are not started.
+- Phase 6 (signal) is done: see [docs/phase6_signal.md](docs/phase6_signal.md) and the charts in `charts/`. Phase 7 (test) is not started.
 
 ## Setup
 
@@ -101,6 +101,12 @@ Raising `per_quarter` under `[sample]` in `config.toml` and running that command
 
 `--all` scores everything left in the sample plan. A run can be stopped at any time and the same command carries on where it stopped. If the computer crashed mid-run, delete `data/score.lock` first.
 
+Phase 6 builds the quarterly signal, its report and the charts from the scores (free, offline):
+
+```powershell
+uv run python -m tone_signal.signal
+```
+
 After the full run, this writes the summary, the list of lowest-confidence reviews and (once only) the check set:
 
 ```powershell
@@ -128,6 +134,7 @@ docs/
   phase2_reviews.md      review counts by fiscal quarter
   phase5_agreement.md    Jev against Claude on the same 200 reviews
   phase5_scoring.md      summary of the full scoring run
+  phase6_signal.md       the quarterly signal, quarter by quarter
 src/tone_signal/
   settings.py            loads config.toml and .env, guards Claude billing
   check_gateway.py       free key check
@@ -145,7 +152,7 @@ src/tone_signal/
   spend.py               (Phase 4) caps, ledger, dry run
   jev.py                 (Phase 4) one Jev request and its response
   score.py               (Phase 5) scoring runs
-  signal.py              (Phase 6) quarterly signal and charts
+  signal.py              quarterly signal, its report and charts
   backtest.py            (Phase 7) prediction rule and held-out test
   weekly.py              (Phase 8, on hold) the weekly update command
 tests/                   automated checks, including the "done" checks
@@ -160,10 +167,11 @@ data/
   claude_scores.csv      Claude's scores for the 200-review check
   claude_low_confidence.csv  Claude's scores for the 100 reviews Jev was least sure of
   ledger.csv             (Phase 4) one row per Jev request
+  signal.csv             one row per fiscal quarter: mean tone, counts, tag shares, signal
   check_set.csv          the fixed 50 reviews re-scored every week, with their baseline scores
   financials/            (Phase 7) revenue, guidance, prices
   raw/                   dataset downloads, about 15 GB (git-ignored)
-charts/                  (Phase 6) PNG files
+charts/                  signal.png, review_counts.png, reason_shares.png
 browser_profile/         (Phase 3) saved Amazon sign-in (git-ignored)
 logs/                    run logs and scraper checkpoints (git-ignored)
 rubric.md                the questions Jev is asked
@@ -192,6 +200,7 @@ report.md                (Phase 7)
 | Claude check on the same 200, scored twice | about 1 minute | US$0 on the Jev side; about 510,000 tokens of Claude plan usage |
 | Claude check on the 100 reviews Jev was least sure of, scored twice, plus a review of the checks script | about 3 minutes | US$0 on the Jev side; about 425,000 tokens of Claude plan usage |
 | Summary, low-confidence list and check set (`tone_signal.checks`) | about 5 seconds | US$0 |
+| Phase 6 signal, report and three charts (`tone_signal.signal`) | about 5 seconds | US$0 |
 
 Later phases add their measured figures here.
 

@@ -55,6 +55,16 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - `data/check_set.csv` holds 50 reviews, 10 from each star rating, lowest review keys first, with Jev's scores from the full run as the baseline. It is written once and never changed.
 - **Limit:** a move in its mean tone catches the model reading everything as happier or unhappier, but not the scale stretching or squeezing, because the two ends cancel in a star-balanced set. When the weekly update is built (Phase 8, on hold) it should also report the mean change per review, ignoring direction.
 
+### A2h. Amazon's automatic review titles change the mix of reviews (found in Phase 6)
+- **Found:** from about July 2014 to late 2018 Amazon titled a review "Five Stars" (or Four, Three...) when the reviewer left the title blank. About 25-30% of each quarter's sampled reviews from FY2015Q2 to FY2019Q1 carry such a title, and almost none after FY2019Q3. They are short, happier than the rest, and mostly tagged "other".
+- **Effect:** the "other" share steps up at FY2015Q2, and the end of the titles falls inside the period that will be used to build the Phase 7 rule (it can move the signals from about FY2019Q2 to FY2020Q2). The held-out quarters (FY2022, FY2023) come after it.
+- **Not changed:** the signal is computed as the brief defines it. `data/signal.csv` also carries each quarter's mean star rating and auto-titled share, so the Phase 7 proposal can show whether a tone move is matched by the stars. How to treat this period is a choice for the rules.md proposal.
+
+### A2i. Phase 6 details
+- Sparse means fewer than 100 scored reviews, as the brief says (seller-only reviews count). No quarter is sparse: all have 2,000.
+- Standard errors treat each quarter's 2,000 reviews as a sample from all the reviews customers could have written, so they leave out the correction for sampling a large share of a fixed set. That makes them slightly wider (5-11%) than a "redraw from this dataset" error would be.
+- No scraped reviews exist, so the counts chart marks where they would start (1 July 2023) instead of a real switch of source.
+
 ### A3. Scraping Amazon while signed in is against Amazon's site terms
 - **Found:** Amazon's Conditions of Use (version dated 14 August 2026, read from an archive.org copy saved 3 November 2026 because the live page blocks automated reading) exclude "any use of data mining, robots, or similar data gathering and extraction tools". Amazon also shows a block page to automated agents.
 - **Risk:** Phase 3 runs in a browser signed in to your personal account, so a restriction or closure would fall on that account.

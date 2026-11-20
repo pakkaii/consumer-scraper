@@ -5,6 +5,7 @@ description = "Turns a company's Amazon US reviews into a quarterly tone signal 
 requires-python = ">=3.12"
 # Dependencies are added phase by phase, so each one is here for a stated reason.
 dependencies = [
+    "matplotlib>=3.9",
     "playwright>=1.65.2",
     "requests>=2.32",   # HTTP calls: Vercel AI Gateway, SEC EDGAR, dataset downloads
 ]
