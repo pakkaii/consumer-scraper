@@ -1,0 +1,2 @@
+# Google Trends downloads are kept byte-for-byte unchanged (their SHA-256 is recorded in data/predictors/trends_manifest.csv)
+data/predictors/trends/** -text

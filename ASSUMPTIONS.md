@@ -181,6 +181,13 @@ These choices apply only to the guidance and share-price charts, which are not s
 - **Q4 releases:** shown as "new" for the coming year, as rules.md says, even when they change an outlook given earlier. FY2021 Q4 raised and FY2022 Q4 cut the coming year's outlook. The chart and report say so.
 - **Prices:** downloaded with your go-ahead on 20 Nov 2026 from Yahoo Finance's chart endpoint into `data/prices/`.
 
+### A22. Second test (rules2.md): approved 20 Nov 2026
+- **Question:** whether worldwide PC shipments (IDC first prints) or Google searches for Logitech tell whether Logitech's year-over-year revenue growth speeds up or slows down. Held out: FY2024 Q1 to FY2027 Q2 (14 quarters).
+- **Your choices:** Claude reads IDC's public releases in the browser pane (option b), and the forward test is included.
+- **What you need to do:** three Google Trends downloads on three different days, with the settings in rules2.md.
+- **Partly blind:** Claude knows roughly how the PC market and Logitech moved up to mid-2026, so only FY2027 Q1 and Q2 and the forward test are fully blind.
+- **Push times:** the GitHub CLI (`gh`) is not installed, so GitHub's event log cannot be read for the private repository. Installing and signing in to `gh` before scoring would give outside proof of when the tags were pushed.
+
 ## Not confirmed
 
 - Whether the Vercel dashboard offers US$5 as a purchase amount (the purchase interface for scripts accepts whole dollars from 1).
