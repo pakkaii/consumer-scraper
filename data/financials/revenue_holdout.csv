@@ -1,0 +1,9 @@
+fiscal_quarter,net_sales_usd_thousands,prior_year_net_sales_usd_thousands,source,quartr_document_ids,release_net_sales_usd_thousands,release_prior_year_net_sales_usd_thousands
+FY2022Q1,1312058,791894,"Q1 10-Q statement of operations, three months (page 4)",2185060,1312058,791894
+FY2022Q2,1306267,1257158,"Q2 10-Q statement of operations, three months (page 5)",2185068,1306267,1257158
+FY2022Q3,1632782,1667302,"Q3 10-Q statement of operations, three months (page 5)",2185072,1632782,1667302
+FY2022Q4,1229994,1535925,10-K full year (page 71) minus Q3 10-Q nine months (page 5),2220807;2185072,1229994,1535925
+FY2023Q1,1159865,1312058,"Q1 10-Q statement of operations, three months (page 5)",2185079,1159865,1312058
+FY2023Q2,1148951,1306267,"Q2 10-Q statement of operations, three months (page 5)",2185081,1148951,1306267
+FY2023Q3,1269925,1632782,"Q3 10-Q statement of operations, three months (page 5)",2185089,1269925,1632782
+FY2023Q4,960077,1229994,10-K full year (page 65) minus Q3 10-Q nine months (page 5),2220809;2185089,960077,1229994
