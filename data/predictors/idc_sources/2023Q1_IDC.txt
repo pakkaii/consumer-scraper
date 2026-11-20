@@ -1,0 +1,21 @@
+Source: https://www.businesswire.com/news/home/20230409005019/en/PC-Pain-Persists-in-Q1-2023-Due-to-Excess-Inventory-and-Poor-Demand-According-to-IDC-Tracker
+Read in the browser pane on 2026-11-20 (IDC's Business Wire copy). Main text up to the table notes; boilerplate after it left out.
+
+Apr 9, 2023 8:00 PM Eastern Daylight Time
+
+PC Pain Persists in Q1 2023 Due to Excess Inventory and Poor Demand, According to IDC Tracker
+
+NEEDHAM, Mass.--(BUSINESS WIRE)--Weak demand, excess inventory, and a worsening macroeconomic climate were all contributing factors for the precipitous drop in shipments of traditional PCs during the first quarter of 2023 (1Q23). Global shipments numbered 56.9 million, marking a contraction of 29.0% compared to the same quarter in 2022, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+
+Top 5 Traditional PC Companies, Worldwide Shipments, Market Share, and Year-Over-Year Growth, Q1 2023 (Preliminary results, shipments are in millions of units)
+Company | 1Q23 Shipments | 1Q23 Market Share | 1Q22 Shipments | 1Q22 Market Share | 1Q23/1Q22 Growth
+1. Lenovo | 12.7 | 22.4% | 18.3 | 22.8% | -30.3%
+2. HP Inc. | 12.0 | 21.1% | 15.8 | 19.7% | -24.2%
+3. Dell Technologies | 9.5 | 16.7% | 13.7 | 17.1% | -31.0%
+4. Apple | 4.1 | 7.2% | 6.9 | 8.6% | -40.5%
+5. ASUS | 3.9 | 6.8% | 5.6 | 6.9% | -30.3%
+Others | 14.7 | 25.9% | 19.9 | 24.8% | -26.0%
+Total | 56.9 | 100.0% | 80.2 | 100.0% | -29.0%
+Source: IDC Quarterly Personal Computing Device Tracker, April 9, 2023
+
+Notes: Some IDC estimates prior to financial earnings reports. Data for all companies are reported for calendar periods. Shipments include shipments to distribution channels or end users. Traditional PCs include Desktops, Notebooks, and Workstations and do not include Tablets or x86 Servers.

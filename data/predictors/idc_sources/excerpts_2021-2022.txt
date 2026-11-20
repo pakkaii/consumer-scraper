@@ -1,0 +1,50 @@
+Read in the browser pane on 2026-11-21 (IDC's Business Wire copies). For each release: URL, dateline time, opening sentence, the worldwide Total row of the quarterly table (current | share | year-earlier | share | growth) and the table's source line, copied verbatim.
+
+== 2021Q1 ==
+https://www.businesswire.com/news/home/20210409005459/en/PC-Shipments-Show-Continued-Strength-in-Q1-2021-Despite-Component-Shortages-and-Logistics-Issues-According-to-IDC
+Apr 9, 2021 4:37 PM Eastern Daylight Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--Global shipments of traditional PCs, including desktops, notebooks, and workstations, grew 55.2% year over year during the first quarter of 2021 (1Q21), according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "... Q1 2021 (Preliminary results, shipments are in thousands of units)": Total 83,981 100.0% 54,123 100.0% 55.2%
+Source: IDC Quarterly Personal Computing Device Tracker, April 9, 2021
+
+== 2021Q2 ==
+https://www.businesswire.com/news/home/20210712005235/en/PC-Demand-Remained-Strong-in-the-Second-Quarter-Amid-Early-Signs-That-Market-Conditions-May-Be-Cooling-According-to-IDC
+Jul 12, 2021 8:30 AM Eastern Daylight Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--... Worldwide shipments of Traditional PCs, inclusive of desktops, notebooks, and workstations, reached 83.6 million units in 2Q21, up 13.2% from the second quarter of 2020, according to preliminary results fr[om IDC]
+Table "... Q2 2021 (Preliminary results, shipments are in thousands of units)": Total 83,614 100.0% 73,879 100.0% 13.2%
+Source: IDC Quarterly Personal Computing Device Tracker, July 12, 2021
+
+== 2021Q4 ==
+https://www.businesswire.com/news/home/20220112005775/en/Growth-Streak-for-Traditional-PCs-Continues-During-Holiday-Quarter-of-2021-According-to-IDC
+Jan 12, 2022 11:23 AM Eastern Standard Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--Worldwide shipments of Traditional PCs (desktops, notebooks, and workstations) reached 92.7 million units during the fourth quarter of 2021 (4Q21), marking 1.0% growth over the same quarter in 2020, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "... Q4 2021 (Preliminary results, shipments are in thousands of units)": Total 92,653 100.0% 91,744 100.0% 1.0%
+Source: IDC Quarterly Personal Computing Device Tracker, January 12, 2022
+
+== 2022Q1 ==
+https://www.businesswire.com/news/home/20220411005321/en/PC-Shipments-Begin-to-Slow-Following-Two-Years-of-Strong-Growth-According-to-IDC
+Apr 11, 2022 8:30 AM Eastern Daylight Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--Global shipments of traditional PCs, including desktops, notebooks, and workstations, declined 5.1% in the first quarter of 2022 (1Q22) but exceeded earlier forecasts, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "... Q1 2022 (Preliminary results ...)": Total 80.5 100.0% 84.8 100.0% -5.1%
+Source: IDC Quarterly Personal Computing Device Tracker, April 11, 2022
+
+== 2022Q2 ==
+https://www.businesswire.com/news/home/20220711005265/en/Worldwide-PC-Shipments-Fall-15.3-in-the-Second-Quarter-of-2022-as-Supply-and-Demand-Both-Waver-According-to-IDC
+Jul 11, 2022 8:30 AM Eastern Daylight Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--Worldwide shipments of traditional PCs declined 15.3% year over year to 71.3 million units in the second quarter of 2022 (2Q22), according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "... Q2 2022 (Preliminary results ...)": Total 71.3 100.0% 84.2 100.0% -15.3%
+Source: IDC Quarterly Personal Computing Device Tracker, July 11, 2022
+
+== 2022Q3 ==
+https://www.businesswire.com/news/home/20221009005049/en/Worldwide-PC-Shipments-Decline-Another-15.0-in-the-Third-Quarter-of-2022-According-to-IDC-Tracker
+Oct 9, 2022 8:00 PM Eastern Daylight Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--Declines continued for the traditional PC market as global shipments totaled 74.3 million units during the third quarter of 2022 (3Q22), according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "... Q3 2022 (Preliminary results, shipments are in thousands of units)": Total 74,252 100.0% 87,319 100.0% -15.0%
+Source: IDC Quarterly Personal Computing Device Tracker, October 10, 2022
+
+== 2022Q4 ==
+https://www.businesswire.com/news/home/20230110006015/en/PC-Shipments-Continued-to-Slump-During-the-Holiday-Quarter-with-Recovery-Now-Looking-like-2024-According-to-IDC-Tracker
+Jan 10, 2023 6:00 PM Eastern Standard Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--Global shipments for traditional PCs fell below expectations in the fourth quarter of 2022 (4Q22) as 67.2 million PCs were shipped, down 28.1% from the prior year, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "... Q4 2022 (Preliminary results ...)": Total 67.2 100.0% 93.5 100.0% -28.1%
+Source: IDC Quarterly Personal Computing Device Tracker, January 10, 2023

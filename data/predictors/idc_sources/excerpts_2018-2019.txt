@@ -1,0 +1,36 @@
+Read in the browser pane on 2026-11-21 from Wayback Machine copies of IDC's Business Wire releases (the live Business Wire links now redirect to its newsroom). For each release: archive URL, dateline, opening sentence, the worldwide Total row of the quarterly table (current | share | year-earlier | share | growth) and the table's source line, copied verbatim.
+
+== 2018Q1 ==
+https://web.archive.org/web/20180415074839/https://www.businesswire.com/news/home/20180411006338/en/Traditional-PC-Market-Exceeds-Expectations-Flat-Year-on-Year
+April 11, 2018 04:00 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--Worldwide shipments of traditional PCs (desktop, notebook, and workstation) totaled 60.4 million units and recorded flat (0.0%) year-on-year growth in the first quarter of 2018 (1Q18), according to the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "Top Companies, Worldwide Traditional PC Shipments, Market Share, and Year-On-Year Growth, First Quarter of 2018 (Preliminary results) (Shipments are in thousands of units)": Total 60,383 100.0% 60,397 100.0% 0.0%
+Source: IDC Quarterly Personal Computing Device Tracker, April 11, 2018
+
+== 2018Q4 ==
+https://web.archive.org/web/20190111015046/https://www.businesswire.com/news/home/20190110005743/en/Inventory-Processor-Supply-Issues-Weigh-Holiday-PC
+January 10, 2019 04:31 PM Eastern Standard Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--Preliminary results for the fourth quarter of 2018 (4Q18) showed shipments of traditional PCs (desktop, notebook, and workstation) totaled just over 68.1 million units, marking a decline of 3.7% in year-on-year terms, according to the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "Top Companies, ... Fourth Quarter 2018 (Preliminary results, shipments are in thousands of units)": Total 68,134 100.0% 70,722 100.0% -3.7%
+Source: IDC Quarterly Personal Computing Device Tracke[r]
+
+== 2019Q1 ==
+https://web.archive.org/web/20190416161306/https://www.businesswire.com/news/home/20190410005814/en/Commercial-Segment-Bright-Spot-Traditional-PC-Market
+April 10, 2019 04:00 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--The worldwide market for traditional PCs, inclusive of desktops, notebooks, and workstations, declined 3.0% year over year in the first quarter of 2019 (1Q19), according to preliminary results from International Data Corporation's (IDC) Worldwide Quarterly Personal Computing Device Tracker. Global shipments were above expectations, reaching 58.5 million during t[he quarter]
+Table "Top Companies, ... Q1 2019 (Preliminary results, shipments are in thousands of units)": Total 58,484 100.0% 60,304 100.0% -3.0%
+Source: IDC Quarterly Personal Computing Device Tracker
+
+== 2019Q2 ==
+https://web.archive.org/web/20190721020957/https://www.businesswire.com/news/home/20190711005853/en/Personal-Computing-Device-Market-Rides-Trends-Produce
+July 11, 2019 05:39 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--Preliminary results for the global traditional PC market, inclusive of desktops, notebooks, and workstations, totaled 64.9 million units in the second quarter of 2019 (2Q19), according to International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker. Year-over-year growth during the quarter reached 4.7%, which was notably higher than expected ...
+Table "Top Companies, ... Second Quarter 2019 (Preliminary results, shipments are in thousands of units)": Total 64,858 100.0% 61,931 100.0% 4.7%
+Source: IDC Quarterly Personal Computing Device Tracker, July 11, 2019
+
+== 2019Q3 ==
+https://web.archive.org/web/20191023115737/https://www.businesswire.com/news/home/20191010005780/en/Traditional-PC-Market-Continues-Grow-Issues-Supply
+October 10, 2019 03:00 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--Worldwide shipments of traditional PCs, comprised of desktops, notebooks, and workstations, reached 70.4 million units in the third quarter of 2019 (3Q19), according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "Top Companies, ... Third Quarter 2019 (Preliminary results, shipments are in millions of units)": Total 70.4 100.0% 68.4 100.0% 3.0%
+Source: IDC Quarterly Personal Computing Device Tracker, October 10, 2019

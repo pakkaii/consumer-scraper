@@ -1,0 +1,35 @@
+Read in the browser pane on 2026-11-21 from Wayback Machine copies of IDC's Business Wire releases (the live links now redirect to Business Wire's newsroom). For each release: archive URL, dateline, opening sentence, the worldwide Total row (current | share | year-earlier | share | growth) and the source line, copied verbatim.
+
+== 2015Q2 ==
+https://web.archive.org/web/20150711230422/http://www.businesswire.com/news/home/20150709006274/en/PC-Market-Continues-Decline-Windows-10-Release
+July 09, 2015 04:49 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--Worldwide PC shipments totaled 66.1 million units in the second quarter of 2015 (2Q15), according to the International Data Corporation (IDC) Worldwide Quarterly PC Tracker. This represented a year-on-year decline of -11.8%, about one percent below projections for the quarter.
+Table "Top 5 Vendors, Worldwide PC Shipments, Market Share, and Year-Over-Year Growth for the Second Quarter of 2015 (Preliminary) (Shipments are in thousands of units)": Total 66,140 100.0% 74,998 100.0% -11.8%
+Source: IDC Worldwide Quarterly PC Tracker, July 9, 2015
+(Older tracker: "Worldwide Quarterly PC Tracker"; the 2015 definition excluded 2-in-1 detachables, per contemporary coverage.)
+
+== 2017Q2 ==
+https://web.archive.org/web/20190326074724/https://www.businesswire.com/news/home/20170712006233/en/Traditional-PC-Market-Fares-Slightly-Expectations-Component
+(nearest Wayback capture is from March 2019; the page is the July 12, 2017 release)
+July 12, 2017 04:00 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--Worldwide shipments of traditional PCs (desktop, notebook, workstation) totaled 60.5 million units in the second quarter of 2017 (2Q17), posting a year-on-year decline of 3.3%, according to the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "Top 5 Vendors, Worldwide Traditional PC Shipments, Second Quarter 2017 (Preliminary) (Shipments are in thousands of units)": Total 60,543 100.0% 62,607 100.0% -3.3%
+Source: IDC Worldwide Quarterly Personal Computing Device Tracker, July 12, 2017
+
+== 2017Q3 ==
+https://web.archive.org/web/20171023021038/http://www.businesswire.com/news/home/20171010006686/en/Traditional-PC-Market-Stabilizes-Top-Companies-Consolidate
+October 10, 2017 04:54 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--Worldwide shipments of traditional PCs (desktop, notebook, workstation) totaled 67.2 million units in the third quarter of 2017 (3Q17), which translates into a slight year-over-year decline of 0.5%, according to the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table total row: Total 67,185 100.0% 67,498 100.0% -0.5%
+Source: IDC Worldwide Quarterly Personal Computing Device Tracker, October 10, 2017
+
+== 2017Q4 ==
+https://web.archive.org/web/20180118051652/https://www.businesswire.com/news/home/20180111006104/en/PC-Market-Achieves-Positive-Holiday-Quarter-Shipment
+January 11, 2018 04:00 PM Eastern Standard Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--Worldwide shipments of traditional PCs (desktop, notebook, and workstation) totaled 70.6 million units in the fourth quarter of 2017 (4Q17), recording slightly positive (0.7%) year-on-year growth, according to the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table total row: Total 70,579 100.0% 70,089 100.0% 0.7%
+Source: IDC Quarterly Personal Computing Device Tracker, January 11, 2018
+
+== Not collected (training quarters only) ==
+2015Q3, 2015Q4, 2016Q1, 2016Q2, 2016Q3, 2016Q4, 2017Q1, 2018Q2, 2018Q3, 2021Q3.
+Searches of Business Wire and IDC did not turn up 2015Q3, 2016Q1, 2016Q2, 2018Q2, 2018Q3 or 2021Q3. For 2015Q4, 2016Q3, 2016Q4 and 2017Q1 the Business Wire addresses are known, but the live pages redirect and the matching Wayback addresses were not found in reasonable time. None of these quarters is needed by the held-out signals (calendar 2023Q1 to 2026Q3, all collected). Their training signals are left without a value and reported as gaps.

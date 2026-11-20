@@ -1,0 +1,36 @@
+Read in the browser pane on 2026-11-21 (IDC's Business Wire copies). For each release: URL, dateline time, opening sentence, the worldwide Total row of the quarterly table (current | share | year-earlier | share | growth) and the table's source line, copied verbatim.
+
+== 2019Q4 ==
+https://www.businesswire.com/news/home/20200113005898/en/Traditional-PC-Volumes-Close-Out-an-Impressive-2019-with-Fourth-Quarter-Growth-of-4.8-According-to-IDC
+Jan 13, 2020 4:00 PM Eastern Standard Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--The worldwide market for traditional PCs, inclusive of desktops, notebooks, and workstations, finished an impressive 2019 with fourth quarter growth of 4.8% year over year, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "Top Companies, Worldwide Traditional PC Shipments, Market Share, and Year-Over-Year Growth, Q4 2019 (Preliminary results, shipments are in thousands of units)": Total 71,780 100.0% 68,514 100.0% 4.8%
+Source: IDC Quarterly Personal Computing Device Tracker, January 13, 2020
+
+== 2020Q1 ==
+https://www.businesswire.com/news/home/20200413005417/en/Traditional-PC-Shipments-Saw-a-Sharp-Decline-in-Q1-2020-Despite-Increased-Demand-to-Meet-Remote-Work-and-School-Needs-According-to-IDC
+Apr 13, 2020 4:00 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--The global traditional PC market, comprised of desktops, notebooks, and workstations, declined 9.8% year over year in the first quarter of 2020 (1Q20), reaching a total of 53.2 million shipments according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "Top 5 Companies, ... Q1 2020 (Preliminary results, shipments are in thousands of units)": Total 53,238 100.0% 59,013 100.0% -9.8%
+Source: IDC Quarterly Personal Computing Device Tracker, April 13, 2020
+
+== 2020Q2 ==
+https://www.businesswire.com/news/home/20200709005963/en/Traditional-PC-Shipments-Continue-to-Grow-Amid-Global-Economic-Slowdown-According-to-IDC
+Jul 9, 2020 4:53 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--The second quarter of 2020 (2Q20) ended well for the Traditional PC market, comprised of desktops, notebooks, and workstations, with global shipments growing 11.2% year over year reaching a total of 72.3 million units, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "Top 5 Companies, ... Q2 2020 (Preliminary results, shipments are in thousands of units)": Total 72,261 100.0% 65,003 100.0% 11.2%
+Source: IDC Quarterly Personal Computing Device Tracker, July 9, 2020
+
+== 2020Q3 ==
+https://www.businesswire.com/news/home/20201012005711/en/Traditional-PC-Market-Delivers-Another-Quarter-of-Double-Digit-Growth-in-Q3-2020-According-to-IDC
+Oct 12, 2020 4:00 PM Eastern Daylight Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--... This led to double-digit growth in the traditional PC market, comprised of desktops, notebooks, and workstations, as global shipments [grew 14.6% year over year to 81.3 million units, per the search summary; the table is the binding figure]
+Table "Top 5 Companies, ... Q3 2020 (Preliminary results, shipments are in thousands of units)": Total 81,272 100.0 % 70,907 100.0 % 14.6 %
+Source: IDC Quarterly Personal Computing Device Tracker, October 12, 2020
+
+== 2020Q4 ==
+https://www.businesswire.com/news/home/20210111005300/en/PC-Sales-Remain-on-Fire-as-Fourth-Quarter-Shipments-Grow-26.1-Over-the-Previous-Year-According-to-IDC
+Jan 11, 2021 8:30 AM Eastern Standard Time
+FRAMINGHAM, Mass.--(BUSINESS WIRE)--... The fourth quarter of 2020 (4Q20) saw global shipments grow 26.1% year over year to 91.6 million units, according to preliminary results from the International Data Corporation
+Table "Top 5 Companies, ... Q4 2020 (Preliminary results, shipments are in thousands of units)": Total 91,590 100.0 % 72,622 100.0 % 26.1 %
+Source: IDC Quarterly Personal Computing Device Tracker, January 11, 2021

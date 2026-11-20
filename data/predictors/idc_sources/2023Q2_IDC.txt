@@ -1,0 +1,19 @@
+Source: https://www.businesswire.com/news/home/20230710932350/en/Global-PC-Shipments-Continue-to-Decline-in-the-Second-Quarter-of-2023-Due-to-Weak-Demand-and-Shifting-Budgetary-Priorities-According-to-IDC-Tracker
+Read in the browser pane on 2026-11-20 (IDC's Business Wire copy). Opening paragraph, table and notes.
+
+Jul 10, 2023 7:00 PM Eastern Daylight Time
+
+NEEDHAM, Mass.--(BUSINESS WIRE)--Global PC shipments declined 13.4% year over year during the second quarter of 2023 (2Q23), according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+
+Top 5 Companies, Worldwide Traditional PC Shipments, Market Share, and Year-Over-Year Growth, Q2 2023 (Preliminary results, shipments are in millions of units)
+Company | 2Q23 Shipments | 2Q23 Market Share | 2Q22 Shipments | 2Q22 Market Share | 2Q23/2Q22 Growth
+1. Lenovo | 14.2 | 23.1% | 17.4 | 24.5% | -18.4%
+2. HP Inc. | 13.4 | 21.8% | 13.5 | 19.1% | -0.8%
+3. Dell Technologies | 10.3 | 16.8% | 13.2 | 18.6% | -22.0%
+4. Apple | 5.3 | 8.6% | 4.8 | 6.8% | 10.3%
+5. Acer Group | 4.0 | 6.4% | 4.9 | 6.9% | -19.2%
+Others | 14.4 | 23.3% | 17.2 | 24.2% | -16.5%
+Total | 61.6 | 100.0% | 71.1 | 100.0% | -13.4%
+Source: IDC Quarterly Personal Computing Device Tracker, July 10, 2023.
+
+Notes: Traditional PCs include Desktops, Notebooks, and Workstations and do not include Tablets or x86 Servers.

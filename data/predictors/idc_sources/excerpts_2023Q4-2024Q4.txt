@@ -1,0 +1,29 @@
+Read in the browser pane on 2026-11-20 (IDC's Business Wire copies). For each release: URL, dateline, opening sentence, the worldwide Total row of the quarterly table (current units | share | year-earlier units | share | growth) and the table's source line, copied verbatim.
+
+== 2023Q4 ==
+https://www.businesswire.com/news/home/20240110830241/en/Worldwide-PC-Shipments-Declined-2.7-Year-Over-Year-in-the-Fourth-Quarter-of-2023-but-Visions-of-Growth-Lie-Ahead-According-to-IDC
+Jan 10, 2024 11:04 AM Eastern Standard Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--Global shipments of traditional PCs marginally surpassed expectations in the fourth quarter of 2023 (4Q23) with nearly 67.1 million PCs shipped, down 2.7% from the prior year, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "Top 5 Companies, Worldwide Traditional PC Shipments, Market Share, and Year-Over-Year Growth, Q4 2023 (Preliminary results ...)": Total | 67.1 | 100.0% | 68.9 | 100.0% | -2.7%
+Source: IDC Quarterly Personal Computing Device Tracker, January 10, 2024
+
+== 2024Q1 ==
+https://www.businesswire.com/news/home/20240408740509/en/Global-PC-Shipments-Return-to-Growth-and-Pre-Pandemic-Volumes-in-the-First-Quarter-of-2024-According-to-IDC-Tracker
+Apr 8, 2024 12:35 PM Eastern Daylight Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--After two years of decline, the worldwide traditional PC market returned to growth during the first quarter of 2024 (1Q24) with 59.8 million shipments, growing 1.5% year over year, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "... Q1 2024 (Preliminary results ...)": Total | 59.8 | 100.0% | 58.9 | 100.0% | 1.5%
+Source: IDC Quarterly Personal Computing Device Tracker, April 8, 2024
+
+== 2024Q2 ==
+https://www.businesswire.com/news/home/20240709421139/en/PC-Recovery-Continues-as-the-Market-Grows-3-in-the-Second-Quarter-According-to-IDC
+Jul 9, 2024 12:00 PM Eastern Daylight Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--... According to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker, worldwide shipments reached 64.9 million units in the second quarter of 2024 (2Q24), representing year-over-year growth of 3.0%.
+Table "... Q2 2024 (Preliminary results ...)": Total | 64.9 | 100.0% | 63.1 | 100.0% | 3.0%
+Source: IDC Worldwide Quarterly Personal Computing Device Tracker, July 9, 2024
+
+== 2024Q4 ==
+https://www.businesswire.com/news/home/20250108905115/en/The-PC-Market-Closed-out-2024-with-Slight-Growth-and-Mixed-Views-on-What-2025-Will-Bring-according-to-IDC
+Jan 8, 2025 8:19 PM Eastern Standard Time
+NEEDHAM, Mass.--(BUSINESS WIRE)--PC shipments during the fourth quarter of 2024 grew 1.8% from the prior year with global volumes reaching 68.9 million shipments, according to preliminary results from the International Data Corporation (IDC) Worldwide Quarterly Personal Computing Device Tracker.
+Table "... Q4 2024 (Preliminary results ...)": Total | 68.9 | 100.0% | 67.7 | 100.0% | 1.8%
+Source: IDC Quarterly Personal Computing Device Tracker, January 9, 2024 [sic: the release is dated January 8, 2025]
