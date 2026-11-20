@@ -7,7 +7,7 @@ Turns one company's Amazon US customer reviews into a quarterly tone signal and 
 - Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
 - Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
 - Phase 4 (Jev walkthrough and 10-review test) and Phase 5 (scoring) are done. An even sample of 72,000 reviews (2,000 from each full fiscal quarter) is scored with an eight-tag rubric: see [docs/phase5_scoring.md](docs/phase5_scoring.md). Claude scored 200 of them as a check ([docs/phase5_agreement.md](docs/phase5_agreement.md)) and the 100 reviews Jev was least sure of. The other 437,848 reviews are not scored.
-- Phase 6 (signal) is done: see [docs/phase6_signal.md](docs/phase6_signal.md) and the charts in `charts/`. Phase 7 (test) has started: training revenue is loaded from Quartr and the prediction rule in [rules.md](rules.md) was approved on 20 Nov 2026 and pre-registered (git tag `phase7-prereg`). The held-out test is done: see [docs/phase7_results.md](docs/phase7_results.md). The guidance and share-price charts and report.md are still to come. A second score against two-year growth was added at the owner's request to soften the pandemic base effect.
+- Phase 6 (signal) is done: see [docs/phase6_signal.md](docs/phase6_signal.md) and the charts in `charts/`. Phase 7 (test) is done: the findings are in [report.md](report.md). The prediction rule in [rules.md](rules.md) was approved on 20 Nov 2026 and pre-registered (git tag `phase7-prereg`). The held-out test is done: see [docs/phase7_results.md](docs/phase7_results.md). A second score against two-year growth was added at the owner's request to soften the pandemic base effect.
 
 ## Setup
 
@@ -113,6 +113,12 @@ Phase 7 scores the rule on the training quarters (free, offline). The `--holdout
 uv run python -m tone_signal.backtest
 ```
 
+The unscored guidance and share-price charts are built from the release files in `data/financials/` and the price files in `data/prices/` (free, offline once the prices are downloaded):
+
+```powershell
+uv run python -m tone_signal.events
+```
+
 After the full run, this writes the summary, the list of lowest-confidence reviews and (once only) the check set:
 
 ```powershell
@@ -142,6 +148,7 @@ docs/
   phase5_scoring.md      summary of the full scoring run
   phase6_signal.md       the quarterly signal, quarter by quarter
   phase7_training.md     the rule on the training quarters
+  phase7_results.md      the held-out test, all eight quarters
 src/tone_signal/
   settings.py            loads config.toml and .env, guards Claude billing
   check_gateway.py       free key check
@@ -161,6 +168,7 @@ src/tone_signal/
   score.py               (Phase 5) scoring runs
   signal.py              quarterly signal, its report and charts
   backtest.py            prediction rule, its guards and the held-out test
+  events.py              unscored guidance and share-price charts at each earnings release
   weekly.py              (Phase 8, on hold) the weekly update command
 tests/                   automated checks, including the "done" checks
 data/
@@ -178,14 +186,20 @@ data/
   check_set.csv          the fixed 50 reviews re-scored every week, with their baseline scores
   backtest_training.csv  the rule quarter by quarter on the training quarters
   backtest_training_two_year.csv  the same for the second score (two-year growth)
-  financials/            revenue.csv (training quarters, from Quartr), quartr_standardized_revenue.csv (cross-check)
+  backtest_results.csv   the held-out test quarter by quarter (backtest_results_two_year.csv: second score)
+  release_events.csv     each earnings release: price window, LOGI less S&P 500, outlook change
+  financials/            revenue.csv (training quarters), revenue_holdout.csv (held-out quarters, loaded after
+                         the tag), releases.csv and guidance.csv (earnings releases), quartr_standardized_revenue.csv
+                         (cross-check); all read from Quartr
+  prices/                LOGI.json and GSPC.json, daily prices from Yahoo Finance, July 2017 to June 2023
   raw/                   dataset downloads, about 15 GB (git-ignored)
-charts/                  signal.png, review_counts.png, reason_shares.png
+charts/                  signal.png, review_counts.png, reason_shares.png, phase7_results.png,
+                         phase7_guidance_and_price.png
 browser_profile/         (Phase 3) saved Amazon sign-in (git-ignored)
 logs/                    run logs and scraper checkpoints (git-ignored)
 rubric.md                the questions Jev is asked
 rules.md                 the prediction rule, committed and tagged before held-out results load
-report.md                (Phase 7)
+report.md                the findings, ending with what an expert would notice
 ```
 
 ## Measured run times and costs
@@ -194,7 +208,6 @@ report.md                (Phase 7)
 |---|---|---|
 | Phase 0 key check, public catalogue part | under 1 second | US$0 (no key used) |
 | Phase 0 key check, with a key | about 2.5 seconds | US$0 (balance US$20 before and after) |
-
 | Dataset download (10 files, 15 GB) | about 20 minutes at 15 MB a second | US$0 |
 | Metadata scan (4 million products) | about 4 minutes | US$0 |
 | Review scan (85 million reviews) | about 10 minutes | US$0 |
@@ -217,9 +230,14 @@ report.md                (Phase 7)
 | Phase 7 second-score review: two rounds by independent Claude agents | about 6.5 minutes | US$0; about 433,000 tokens of Claude plan usage |
 | Phase 7 held-out revenue: 6 quarterly reports, 2 annual reports and 8 earnings releases read twice from Quartr | about 2.5 minutes | US$0; about 403,000 tokens of Claude plan usage |
 | Phase 7 held-out run (`tone_signal.backtest --holdout`) | under 1 second | US$0 |
+| Price download: LOGI and S&P 500 daily prices from Yahoo Finance (322 KB) | about 2 seconds | US$0 |
+| Guidance and release times: 24 earnings releases read twice from Quartr | about 2.5 minutes | US$0; about 658,000 tokens of Claude plan usage |
+| Guidance and price charts (`tone_signal.events`) | about 3 seconds | US$0 |
 
 Later phases add their measured figures here.
 
 ## Data terms
 
 The review dataset (Amazon Reviews 2023, Hou et al. 2024, arXiv:2403.03952) has no licence and was released for research. Keep this repository private and do not publish review text. Details are in `docs/phase0_setup.md`, section 6.
+
+The share prices in `data/prices/` come from Yahoo Finance's chart endpoint for personal use. Keep them in the private repository and do not republish them. The filing and earnings-release figures in `data/financials/` were read through the owner's Quartr connection from Logitech's public SEC filings.

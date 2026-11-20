@@ -247,6 +247,7 @@ def test_rules_md_matches_the_training_data(tmp_path, monkeypatch):
     monkeypatch.setattr(backtest, "TRAINING_CSV", tmp_path / "training.csv")
     monkeypatch.setattr(backtest, "TRAINING_TWO_YEAR_CSV", tmp_path / "training_two_year.csv")
     monkeypatch.setattr(backtest, "TRAINING_REPORT", tmp_path / "training.md")
+    monkeypatch.setattr(backtest, "HOLDOUT_REVENUE_PATH", tmp_path / "not_loaded.csv")   # as before the tag
     monkeypatch.setattr(backtest, "ROOT", tmp_path.parent)
     assert backtest.main([]) == 0
     text = (tmp_path / "training.md").read_text(encoding="utf-8")

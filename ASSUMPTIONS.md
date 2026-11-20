@@ -171,6 +171,16 @@ The repository is pushed to the private GitHub repository `pakkaii/consumer-scra
 - **Second score (added 20 Nov 2026 at your request, before approval):** you raised the pandemic distortion of year-over-year growth. The same eight predictions are also scored against two-year growth (the same quarter two years earlier) above its training median of +22.13%, over FY2017 Q1 to FY2021 Q4. Training record: 8 of 20, against 16 of 19 for "same as last quarter". The two-years-earlier figures are FY2020 from `revenue.csv` (10-K tables) and FY2021 as printed in the FY2022 filings. The FY2021 figures stored in `revenue.csv` come from earnings releases, and FY2021 Q4 is the preliminary release figure, with no filing cross-check before the held-out load (Quartr's standardized row cites the same release). They serve only as a cross-check. The verdict rests on the main score alone. The second score never counts as a pass. A two-year change in tone was also tried (8 of 20) and dropped because of tone drift and the end of Amazon's automatic titles.
 - **No data after September 2023:** the review dataset ends then (A2c, A4), and the scraper route is closed (A3). A test on post-pandemic quarters (FY2024 on) would need a licensed review dataset.
 
+### A21. Unscored charts: choices made after the held-out results were loaded
+These choices apply only to the guidance and share-price charts, which are not scored.
+- **Words against numbers:** rules.md does not say what to do when one release gives constant-currency sales growth in words ("high single digits") and the next gives numbers. In that case the chart uses the next measure both releases give (non-GAAP operating income). This happens twice, FY2019 Q1 and FY2021 Q1, and both show as "raised", as the releases themselves say.
+- **First release:** FY2018 Q1 shows as "not comparable" because the release before it is not in Quartr.
+- **FY2023 Q4:** the release gives only a first-half FY2024 outlook, so FY2024 shows as "none".
+- **Timing:** no release prints its own time, so Quartr's event time is used, as rules.md says, which takes it to be the start of the call. For FY2021 Q4, Quartr's time (5:26 p.m.) falls nine hours after the 8:30 a.m. call printed in the release, so it cannot be the call start. The printed call time is used instead, which moves that window a day earlier and turns the move from +2.3% into −3.3%. This was decided after a review caught it.
+- **Release dates:** every release carries a US (Newark) date the day before the call and a Swiss (Lausanne) date, which is the call day for some. The US date is used throughout (`us_date` in releases.csv). The window assumes each release came out after the last close before the call.
+- **Q4 releases:** shown as "new" for the coming year, as rules.md says, even when they change an outlook given earlier. FY2021 Q4 raised and FY2022 Q4 cut the coming year's outlook. The chart and report say so.
+- **Prices:** downloaded with your go-ahead on 20 Nov 2026 from Yahoo Finance's chart endpoint into `data/prices/`.
+
 ## Not confirmed
 
 - Whether the Vercel dashboard offers US$5 as a purchase amount (the purchase interface for scripts accepts whole dollars from 1).

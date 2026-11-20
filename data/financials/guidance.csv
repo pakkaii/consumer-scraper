@@ -1,0 +1,50 @@
+release_quarter,fiscal_year,measure,form,low,high,unit,wording,quote,page
+FY2018Q1,FY2018,cc_sales_growth,range,10,12,percent,,Logitech raised its Fiscal Year 2018 outlook to 10 to 12 percent sales growth in constant currency,2
+FY2018Q1,FY2018,nongaap_operating_income,range,260,270,usd_millions,,and $260 to $270 million in non-GAAP operating income,2
+FY2018Q2,FY2018,cc_sales_growth,range,10,12,percent,,Logitech's outlook for Fiscal Year 2018 is 10 to 12 percent sales growth in constant currency,1
+FY2018Q2,FY2018,nongaap_operating_income,range,260,270,usd_millions,,and $260 to $270 million in non-GAAP operating income,1
+FY2018Q3,FY2018,cc_sales_growth,range,12,14,percent,,Logitech raised its Fiscal Year 2018 outlook to 12 to 14 percent sales growth in constant currency,1
+FY2018Q3,FY2018,nongaap_operating_income,range,270,280,usd_millions,,operating income outlook for Fiscal Year 2018 to a range of $270 million to $280 million,2
+FY2018Q4,FY2019,cc_sales_growth,wording,,,percent,high single-digit sales growth in constant currency,Logitech confirmed its Fiscal Year 2019 outlook of high single-digit sales growth in constant currency,2
+FY2018Q4,FY2019,nongaap_operating_income,range,310,320,usd_millions,,and $310 to $320 million in non-GAAP operating income,2
+FY2019Q1,FY2019,cc_sales_growth,range,9,11,percent,,Logitech raised its Fiscal Year 2019 outlook to 9 to 11 percent sales growth in constant currency,2
+FY2019Q1,FY2019,nongaap_operating_income,range,325,335,usd_millions,,operating income outlook for Fiscal Year 2019 to a range of $325 million to $335 million,2
+FY2019Q2,FY2019,cc_sales_growth,range,9,11,percent,,Logitech confirmed its Fiscal Year 2019 outlook of 9 to 11 percent sales growth in constant currency,2
+FY2019Q2,FY2019,nongaap_operating_income,range,325,335,usd_millions,,and $325 million to $335 million in non-GAAP operating income,2
+FY2019Q3,FY2019,nongaap_operating_income,range,340,345,usd_millions,,"Logitech raised its Fiscal Year 2019 profit outlook to between $340 million and $345 million in non-GAAP operating income, up from between $325 million and $335 million",1
+FY2019Q3,FY2019,cc_sales_growth,range,9,11,percent,,on an annual sales outlook of 9 to 11 percent growth in constant currency,2
+FY2019Q4,FY2020,cc_sales_growth,wording,,,percent,mid to high single-digit sales growth in constant currency,Logitech confirmed its Fiscal Year 2020 outlook of mid to high single-digit sales growth in constant currency,2
+FY2019Q4,FY2020,nongaap_operating_income,range,375,385,usd_millions,,and $375 million to $385 million in non-GAAP operating income,2
+FY2020Q1,FY2020,cc_sales_growth,wording,,,percent,mid to high single-digit sales growth in constant currency,Logitech confirmed its Fiscal Year 2020 outlook of mid to high single-digit sales growth in constant currency,1
+FY2020Q1,FY2020,nongaap_operating_income,range,375,385,usd_millions,,and $375 million to $385 million in non-GAAP operating income,1
+FY2020Q2,FY2020,cc_sales_growth,wording,,,percent,mid to high single-digit sales growth in constant currency,Logitech confirmed its Fiscal Year 2020 outlook of mid to high single-digit sales growth in constant currency,1
+FY2020Q2,FY2020,nongaap_operating_income,range,375,385,usd_millions,,and $375 million to $385 million in non-GAAP operating income,1
+FY2020Q3,FY2020,cc_sales_growth,wording,,,percent,mid to high single-digit sales growth in constant currency,Logitech confirmed its Fiscal Year 2020 outlook of mid to high single-digit sales growth in constant currency,1
+FY2020Q3,FY2020,nongaap_operating_income,range,375,385,usd_millions,,and $375 million to $385 million in non-GAAP operating income,1
+FY2020Q4,FY2021,cc_sales_growth,wording,,,percent,mid single-digit sales growth in constant currency,Logitech confirmed its Fiscal Year 2021 outlook of mid single-digit sales growth in constant currency,2
+FY2020Q4,FY2021,nongaap_operating_income,range,380,400,usd_millions,,and $380 million to $400 million in non-GAAP operating income,2
+FY2021Q1,FY2021,cc_sales_growth,range,10,13,percent,,"Logitech raised its Fiscal Year 2021 annual sales outlook from mid single-digit sales growth, to 10 to 13 percent growth in constant currency.",1
+FY2021Q1,FY2021,nongaap_operating_income,range,410,425,usd_millions,,"The Company also raised its annual outlook for non-GAAP operating income from a range of $380 million to $400 million, to a range of $410 million to $425 million.",1
+FY2021Q2,FY2021,cc_sales_growth,range,35,40,percent,,Logitech raised its Fiscal Year 2021 annual outlook to between 35 and 40 percent sales growth in constant currency,1
+FY2021Q2,FY2021,nongaap_operating_income,range,700,725,usd_millions,,and a range of $700 million to $725 million in non-GAAP operating income.,1
+FY2021Q3,FY2021,cc_sales_growth,range,57,60,percent,,Logitech raised its Fiscal Year 2021 annual outlook to between 57 and 60 percent sales growth in constant currency,1
+FY2021Q3,FY2021,nongaap_operating_income,point,1050,1050,usd_millions,,and approximately $1.05 billion in non-GAAP operating income.,1
+FY2021Q4,FY2022,nongaap_operating_income,range,800,850,usd_millions,,Logitech raised its Fiscal Year 2022 outlook for non-GAAP operating income to between $800 million and $850 million.,2
+FY2021Q4,FY2022,cc_sales_growth,range,-5,5,percent,,"The outlook for sales growth in constant currency is still expected to be approximately flat, plus or minus 5 percent.",2
+FY2022Q1,FY2022,cc_sales_growth,range,-5,5,percent,,"Logitech confirmed its Fiscal Year 2022 outlook of flat sales growth in constant currency, plus or minus five percent",1
+FY2022Q1,FY2022,nongaap_operating_income,range,800,850,usd_millions,,and $800 million to $850 million in non-GAAP operating income.,1
+FY2022Q2,FY2022,cc_sales_growth,range,-5,5,percent,,"Logitech confirmed its Fiscal Year 2022 outlook of flat sales growth in constant currency, plus or minus five percent",1
+FY2022Q2,FY2022,nongaap_operating_income,range,800,850,usd_millions,,and $800 million to $850 million in non-GAAP operating income.,1
+FY2022Q3,FY2022,cc_sales_growth,range,2,5,percent,,Logitech raised its Fiscal Year 2022 annual outlook to between 2 and 5 percent sales growth in constant currency,2
+FY2022Q3,FY2022,nongaap_operating_income,range,850,900,usd_millions,,and between $850 million and $900 million in non-GAAP operating income,2
+FY2022Q4,FY2023,cc_sales_growth,range,2,4,percent,,Sales growth in constant currency is now expected to be between 2 and 4 percent,7
+FY2022Q4,FY2023,nongaap_operating_income,range,875,925,usd_millions,,non-GAAP operating income is expected to be between $875 million and $925 million,7
+FY2023Q1,FY2023,cc_sales_growth,range,-8,-4,percent,,Logitech reduced its Fiscal Year 2023 outlook to between negative 8 percent and negative 4 percent sales growth in constant currency,2
+FY2023Q1,FY2023,nongaap_operating_income,range,650,750,usd_millions,,and between $650 million and $750 million in non-GAAP operating income,2
+FY2023Q2,FY2023,cc_sales_growth,range,-8,-4,percent,,Logitech reaffirmed its Fiscal Year 2023 outlook of between negative 8 percent and negative 4 percent sales growth in constant currency,2
+FY2023Q2,FY2023,nongaap_operating_income,range,650,750,usd_millions,,and between $650 million and $750 million in non-GAAP operating income,2
+FY2023Q3,FY2023,cc_sales_growth,range,-15,-13,percent,,Fiscal Year 2023 outlook has been adjusted to between negative 15 percent and negative 13 percent sales growth in constant currency,2
+FY2023Q3,FY2023,nongaap_operating_income,range,550,600,usd_millions,,and between $550 million and $600 million in non-GAAP operating income,2
+FY2023Q4,FY2024 H1,other,range,1800,1900,usd_millions,,H1 2024 outlook Sales $1.8 billion - $1.9 billion,2
+FY2023Q4,FY2024 H1,other,range,-22,-18,percent,,"Sales decline (in US dollars, year over year) 22% - 18%",2
+FY2023Q4,FY2024 H1,other,range,160,190,usd_millions,,Non-GAAP operating income $160 million - $190 million,2
