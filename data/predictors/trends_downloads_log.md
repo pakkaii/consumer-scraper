@@ -4,4 +4,4 @@ The owner downloads each file by hand (rules2.md). The first three successful do
 
 | File | Downloaded (owner's machine) | SHA-256 | Months | Kind | Notes shown by Google |
 |---|---|---|---|---|---|
-| pull_1.csv | 2026-11-21 12:14 (+08:00) | 4f4cc2fa3d1351607d60d60c151708ad23d00b75a10e25e2331bfa48c06063d1 | 2004-01 to 2026-10 (274) | to be confirmed by the owner (topic or term) | to be confirmed by the owner |
+| pull_1.csv | 2026-11-21 12:14 (+08:00) | 4f4cc2fa3d1351607d60d60c151708ad23d00b75a10e25e2331bfa48c06063d1 | 2004-01 to 2026-10 (274) | topic (confirmed by the owner) | none (confirmed by the owner) |
