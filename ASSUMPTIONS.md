@@ -71,7 +71,8 @@ Each entry says what is missing or undecided, what I will assume unless told oth
 - **Assumed:** you still want Phase 3 as written. The scraper will stop at any CAPTCHA, sign-in challenge or block page and will never try to get past one.
 - **Needed by:** Phase 3. Say so earlier if you would rather use a separate Amazon account or drop the recent-review collection.
 
-- **Outcome 2026-11-18:** the storefront collector got error 429 on its first page, signed out. A one-page signed-in test then ended with amazon.com temporarily locking your account at sign-in. The program-driven browser route is closed. I will not build Phase 3 on it or try to disguise the browser.
+- **Outcome 2026-11-18:** the storefront collector got error 429 on its first page, signed out. A one-page signed-in test then ended with amazon.com temporarily locking your account at sign-in. The program-driven browser route is closed. I will not build Phase 3 on it or try to disguise the browser.
+- **Outcome 2026-11-21:** you asked to try the browser pane with your personal account. Before any sign-in, the first review page (product B00N1YPXW2) returned Amazon's block page: "Access restricted. Continued access by an unauthorized AI agent violates Amazon's Conditions of Use". I stopped there and did not press Continue. Claude reading Amazon pages in a browser is closed as well; only pages you open and save yourself, or a paid data service, remain.
 - **Decided by you 2026-11-18:** run the study on historical data only (Phases 2, 4, 5, 6, 7). If the signal works, look for a source of recent reviews afterwards and apply the findings to it. Phases 3 and 8 are on hold, and the storefront half of Phase 1 is a recorded gap.
 
 ### A4. The dataset is thin from April 2023, three months before the scraper starts
