@@ -1,0 +1,10 @@
+{
+  "reviews": 50,
+  "mean_tone_moved_by": 0.0187,
+  "mean_move_ignoring_direction": 0.0506,
+  "alarm": 0.3,
+  "passed": true,
+  "model": "typesafe-ai/jev-1.14.0",
+  "rubric_version": "v1-45b0bfc3",
+  "checked_at_utc": "2026-12-16T14:00:39Z"
+}

@@ -1,0 +1,11 @@
+review_key,model,rubric_version,scored_at_utc,tone_position,tone,tone_confidence,reason,reason_confidence,seller_probability,seller_or_shipping_only,seller_confidence,input_tokens,cost_usd,truncated,refused,answered_by,generation_id
+000001360dd809c4939d24b8,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:48Z,6.51,3.137,0.77,design or comfort,0.94,0.02,false,0.96,1259,0.000052878,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFQJBMPJY08NNJ1CMCNFC
+00000f4b672da6decbe416e1,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:48Z,6.74,3.425,0.86,design or comfort,0.6,0.01,false,0.98,1311,0.000055062,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFRS969ZCBCG7CDMGVNA2
+0000165b5e3e7a3f22e175d2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:49Z,6.4,3.0,0.79,other,0.97,0.03,false,0.94,1249,0.000052458,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFSE40H8GCVFWVP3BWVKP
+00001a7055b166c7f996b660,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:50Z,6.97,3.712,0.94,price,0.87,0.02,false,0.96,1439,0.000060438,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFT54PFNH348X5WW8842K
+000020e1343e689b636a94b2,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:51Z,6.83,3.538,0.91,design or comfort,0.78,0.01,false,0.98,1293,0.000054306,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFVD7734GMGR3SXYG9327
+00003aef7707cd6c22e6c1ba,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:52Z,1.65,-2.938,0.71,performance,1.0,0.01,false,0.98,1323,0.000055566,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFWAB2E00NZQ3PRJN6G9V
+0000488f38c8b39846b2f9dc,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:53Z,6.97,3.712,0.91,performance,0.91,0.01,false,0.98,1283,0.000053886,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFWWPVBY62K9WDMHYCE9Z
+000048d99eb7c95ed9a2295e,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:53Z,2.91,-1.362,0.81,design or comfort,0.99,0.02,false,0.96,1296,0.000054432,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFXWAK0S3W4YPW5A35WT4
+00004a4028370fed0bab5a04,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:54Z,7.5,4.375,0.78,software or connectivity,0.71,0.02,false,0.96,1278,0.000053676,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFYHGAMRM91Y6Z2P4VJKA
+00004c3c4781c9371a2c4a90,typesafe-ai/jev-1.14.0,v1-45b0bfc3,2026-12-16T14:00:55Z,7.04,3.8,0.98,design or comfort,0.61,0.02,false,0.96,1267,0.000053214,false,,typesafe-ai/jev-1.14.0,gen_01M9ZJFZ6PY39Q3TC13H1DYDKJ
