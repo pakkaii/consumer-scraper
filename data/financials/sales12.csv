@@ -1,0 +1,361 @@
+company,quarter,currency,sales,sales_year_earlier,source,note
+Turtle Beach,2015Q1,USD,19689,38288,https://www.sec.gov/Archives/edgar/data/1493761/000119312515177145/d922091dex991.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2015Q2,USD,22612,22296,https://www.sec.gov/Archives/edgar/data/1493761/000119312515281312/d78969dex991.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2015Q3,USD,35887,33325,https://www.sec.gov/Archives/edgar/data/1493761/000149376115000014/ex991-hear2015930.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2015Q4,USD,84559,92267,https://www.sec.gov/Archives/edgar/data/1493761/000149376116000042/exhibit991-hear20151231.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2016Q1,USD,24028,19689,https://www.sec.gov/Archives/edgar/data/1493761/000149376116000063/exhibit991-hear2016510.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2016Q2,USD,29362,22612,https://www.sec.gov/Archives/edgar/data/1493761/000149376116000073/exhibit991-hear201689.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2016Q3,USD,38384,35887,https://www.sec.gov/Archives/edgar/data/1493761/000149376116000081/exhibit991-hear20161110.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2016Q4,USD,82204,84559,https://www.sec.gov/Archives/edgar/data/1493761/000149376117000009/exhibit991-hear20170308.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2017Q1,USD,14352,24028,https://www.sec.gov/Archives/edgar/data/1493761/000149376117000020/exhibit991-hear201795.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2017Q2,USD,19112,29362,https://www.sec.gov/Archives/edgar/data/1493761/000149376117000036/exhibit991-hear2017810.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2017Q3,USD,35975,38384,https://www.sec.gov/Archives/edgar/data/1493761/000149376117000040/exhibit991-hear2017112.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2017Q4,USD,79696,82204,https://www.sec.gov/Archives/edgar/data/1493761/000149376118000009/exhibit991-hear20180306.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2018Q1,USD,40886,14352,https://www.sec.gov/Archives/edgar/data/1493761/000149376118000024/exhibit991-hear20180509.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2018Q2,USD,60805,19112,https://www.sec.gov/Archives/edgar/data/1493761/000149376118000033/exhibit991-hear20180806.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2018Q3,USD,74427,35975,https://www.sec.gov/Archives/edgar/data/1493761/000149376118000042/exhibit991-hear20181106.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2018Q4,USD,111319,79696,https://www.sec.gov/Archives/edgar/data/1493761/000149376119000013/exhibit991-hear2019314.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Per note, release mentions warrant accounting restatement not affecting net revenue; earlier 2019-02-07 8-K not opened."
+Turtle Beach,2019Q1,USD,44846,40886,https://www.sec.gov/Archives/edgar/data/1493761/000149376119000037/exhibit991-hear201958.htm,USD thousands; printed; both readers agreed
+Turtle Beach,2019Q2,USD,41330,60805,https://www.sec.gov/Archives/edgar/data/1493761/000156459019030808/hear-ex991_6.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Read via WebFetch, which returns a model-extracted table rather than the raw text"
+Turtle Beach,2019Q3,USD,46723,74427,https://www.sec.gov/Archives/edgar/data/1493761/000156459019041803/hear-ex991_6.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Read via WebFetch, which returns a model-extracted table rather than the raw text"
+Turtle Beach,2019Q4,USD,101764,111319,https://www.sec.gov/Archives/edgar/data/1493761/000156459020009749/hear-ex991_6.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Read via WebFetch, which returns a model-extracted table rather than the raw text"
+Turtle Beach,2020Q1,USD,35007,44846,quartr:2547251,USD thousands; printed; both readers agreed
+Turtle Beach,2020Q2,USD,79680,41330,quartr:2547247,"USD thousands; printed; both readers agreed; flag checked against the document; Column headings in the Quartr text are split ('Three Months June 30, 2020', 'Ended June 30, 2019'). The order was confirmed with the six-month totals."
+Turtle Beach,2020Q3,USD,112494,46723,quartr:2547219,USD thousands; printed; both readers agreed
+Turtle Beach,2020Q4,USD,132912,101764,quartr:2547216,USD thousands; printed; both readers agreed
+Turtle Beach,2021Q1,USD,93053,35007,quartr:2547213,USD thousands; printed; both readers agreed; flag checked against the document; Labels and values are listed separately in the text extraction. The figures were matched to labels by the gross profit check.
+Turtle Beach,2021Q2,USD,78564,79680,quartr:187550,USD thousands; printed; both readers agreed; flag checked against the document; Column headings in the Quartr text are split. The order was confirmed with the six-month totals.
+Turtle Beach,2021Q3,USD,85307,112494,quartr:2547212,USD thousands; printed; both readers agreed; flag checked against the document; Labels and values are listed separately in the text extraction. The order was confirmed by the cumulative check.
+Turtle Beach,2021Q4,USD,109430,132912,quartr:1867388,USD thousands; printed; both readers agreed
+Turtle Beach,2022Q1,USD,46662,93053,quartr:2547211,USD thousands; printed; both readers agreed; flag checked against the document; Labels and values are listed separately in the text extraction
+Turtle Beach,2022Q2,USD,41300,78564,quartr:2547209,USD thousands; printed; both readers agreed; flag checked against the document; Column headings in the Quartr text are split. The order was confirmed with the six-month totals.
+Turtle Beach,2022Q3,USD,51304,85307,quartr:2547207,"USD thousands; printed; both readers agreed; flag checked against the document; Labels and values are listed separately in the text extraction. The release says GAAP net income is preliminary, but net revenue is not affected by that note."
+Turtle Beach,2022Q4,USD,100900,109430,quartr:1867711,USD thousands; printed; both readers agreed
+Turtle Beach,2023Q1,USD,51444,46662,quartr:161653,"USD thousands; printed; both readers agreed; flag checked against the document; The header row in the Quartr text is shifted ('March 31, 2023"
+GoPro,2015Q1,USD,180093,125166,https://www.sec.gov/Archives/edgar/data/1500435/000150043515000021/gpro2015-03x3110xq.htm,USD thousands; printed; both readers agreed
+GoPro,2015Q2,USD,212350,152710,https://www.sec.gov/Archives/edgar/data/1500435/000150043515000031/gpro2015-06x3010xq.htm,USD thousands; printed; both readers agreed
+GoPro,2015Q3,USD,190839,204893,https://www.sec.gov/Archives/edgar/data/1500435/000150043515000039/gpro2015-09x3010xq.htm,USD thousands; printed; both readers agreed
+GoPro,2015Q4,USD,285490,407583,quartr:218365 https://www.sec.gov/Archives/edgar/data/1500435/000150043515000039/gpro2015-09x3010xq.htm,USD thousands; subtracted; both readers agreed
+GoPro,2016Q1,USD,85305,180093,https://www.sec.gov/Archives/edgar/data/1500435/000150043516000090/gpro2016-03x3110xq.htm,USD thousands; printed; both readers agreed
+GoPro,2016Q2,USD,124570,212350,https://www.sec.gov/Archives/edgar/data/1500435/000150043516000116/gpro2016-06x3010xq.htm,USD thousands; printed; both readers agreed
+GoPro,2016Q3,USD,135895,190839,https://www.sec.gov/Archives/edgar/data/1500435/000150043516000126/gpro2016-09x3010xq.htm,USD thousands; printed; both readers agreed
+GoPro,2016Q4,USD,274014,285490,quartr:218364 https://www.sec.gov/Archives/edgar/data/1500435/000150043516000126/gpro2016-09x3010xq.htm,USD thousands; subtracted; both readers agreed
+GoPro,2017Q1,USD,95707,85305,https://www.sec.gov/Archives/edgar/data/1500435/000150043517000028/gpro2017-03x3110xq.htm,USD thousands; printed; both readers agreed
+GoPro,2017Q2,USD,157027,124570,https://www.sec.gov/Archives/edgar/data/1500435/000150043517000044/gpro2017-06x3010xq.htm,USD thousands; printed; both readers agreed
+GoPro,2017Q3,USD,163430,135895,https://www.sec.gov/Archives/edgar/data/1500435/000150043517000059/gpro2017-09x3010xq.htm,USD thousands; printed; both readers agreed
+GoPro,2017Q4,USD,175715,274014,quartr:218363 https://www.sec.gov/Archives/edgar/data/1500435/000150043517000059/gpro2017-09x3010xq.htm,USD thousands; subtracted; both readers agreed
+GoPro,2018Q1,USD,90472,95707,https://www.sec.gov/Archives/edgar/data/1500435/000150043518000023/gpro2018-03x3110xq.htm,USD thousands; printed; both readers agreed
+GoPro,2018Q2,USD,131580,157027,https://www.sec.gov/Archives/edgar/data/1500435/000150043518000038/gpro2018-06x3010xq.htm,USD thousands; printed; both readers agreed
+GoPro,2018Q3,USD,119524,163430,https://www.sec.gov/Archives/edgar/data/1500435/000150043518000049/gpro2018-09x3010xq.htm,USD thousands; printed; both readers agreed
+GoPro,2018Q4,USD,157057,175715,quartr:218362 https://www.sec.gov/Archives/edgar/data/1500435/000150043518000049/gpro2018-09x3010xq.htm,USD thousands; subtracted; both readers agreed
+GoPro,2019Q1,USD,111547,90472,https://www.sec.gov/Archives/edgar/data/1500435/000150043519000031/gpro2019-03x3110xq.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Per note, last quarter before the Q2 2019 geography method refinement; figures are on the old ship-to basis."
+GoPro,2019Q2,USD,142267,131259,https://www.sec.gov/Archives/edgar/data/1500435/000150043519000046/R55.htm https://www.sec.gov/Archives/edgar/data/1500435/000150043519000046/gpro2019-06x3010xq.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Read from SEC R55 rendering page of the same filing, as the note directs. Per the note, the prior-period amounts were reclassified when the geography method was refined."
+GoPro,2019Q3,USD,60409,120061,https://www.sec.gov/Archives/edgar/data/1500435/000150043519000059/R55.htm https://www.sec.gov/Archives/edgar/data/1500435/000150043519000059/gpro2019-09x3010xq.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Read from SEC R55 rendering page of the same filing, as the note directs. Per the note, the prior-period amounts were reclassified when the geography method was refined."
+GoPro,2019Q4,USD,212225,157686,quartr:218361 https://www.sec.gov/Archives/edgar/data/1500435/000150043519000059/R55.htm,USD thousands; subtracted; both readers agreed; flag checked against the document; Both filings are on the post-Q2-2019 refined geography basis. The 10-K table no longer mentions ship-to destinations.
+GoPro,2020Q1,USD,57247,109074,quartr:2338045,USD thousands; printed; both readers agreed
+GoPro,2020Q2,USD,82640,142267,quartr:2338048,USD thousands; printed; both readers agreed
+GoPro,2020Q3,USD,157720,60409,quartr:2338049,USD thousands; printed; both readers agreed
+GoPro,2020Q4,USD,185724,212225,quartr:218360 quartr:2338049,USD thousands; subtracted; both readers agreed
+GoPro,2021Q1,USD,106638,57247,quartr:435958,USD thousands; printed; both readers agreed
+GoPro,2021Q2,USD,146600,82640,quartr:435957,USD thousands; printed; both readers agreed
+GoPro,2021Q3,USD,160875,157720,quartr:435959,USD thousands; printed; both readers agreed
+GoPro,2021Q4,USD,193421,185724,quartr:218359 quartr:435959,USD thousands; subtracted; both readers agreed
+GoPro,2022Q1,USD,102583,106638,quartr:435955,USD thousands; printed; both readers agreed
+GoPro,2022Q2,USD,126377,146600,quartr:435956,USD thousands; printed; both readers agreed
+GoPro,2022Q3,USD,139419,160875,quartr:435954,USD thousands; printed; both readers agreed
+GoPro,2022Q4,USD,152891,193421,quartr:218358 quartr:435954,USD thousands; subtracted; both readers agreed
+GoPro,2023Q1,USD,89519,102583,quartr:435953,USD thousands; printed; both readers agreed
+Garmin,2015Q1,USD,130994,100288,quartr:245317,"USD thousands; printed; both readers agreed; flag checked against the document; No units line in the p.12 extract; thousands taken from the note, and it agrees with later releases that print the same figures '(In thousands)'."
+Garmin,2015Q2,USD,158649,150678,quartr:245315,USD thousands; printed; both readers agreed
+Garmin,2015Q3,USD,143216,116171,quartr:245312,USD thousands; printed; both readers agreed
+Garmin,2015Q4,USD,228740,201303,quartr:245310,USD thousands; printed; both readers agreed
+Garmin,2016Q1,USD,142418,130994,quartr:245308,"USD thousands; printed; both readers agreed; flag checked against the document; Footnote (3): the year-earlier Outdoor and Auto figures were recast for action cameras. Fitness was not recast (130,994 matches the original release)."
+Garmin,2016Q2,USD,212855,158649,quartr:245305,USD thousands; printed; both readers agreed; flag checked against the document; Footnote (4) recast covers Outdoor and Auto only. Fitness is unchanged from the original release.
+Garmin,2016Q3,USD,189161,143216,quartr:245302,USD thousands; printed; both readers agreed; flag checked against the document; Footnote (3) recast covers Outdoor and Auto only. Fitness is unchanged.
+Garmin,2016Q4,USD,274052,228740,quartr:245300,"USD thousands; printed; both readers agreed; flag checked against the document; Unequal lengths: the current quarter is 14 weeks and the year-earlier quarter 13 weeks. The year-earlier recast for action cameras covers Outdoor and Auto, not Fitness."
+Garmin,2017Q1,USD,137831,142418,quartr:245298,"USD thousands; printed; both readers agreed; flag checked against the document; Segment column order changes in this release (Fitness is the 4th column). The year-earlier 142,418 matches the Q1 2016 release."
+Garmin,2017Q2,USD,181022,212855,quartr:245294,USD thousands; printed; both readers agreed
+Garmin,2017Q3,USD,167147,189161,quartr:245292,USD thousands; printed; both readers agreed; flag checked against the document; Units are stated only on the geography table on the same page ('(In thousands)').
+Garmin,2017Q4,USD,276195,274052,quartr:245289,"USD thousands; printed; both readers agreed; flag checked against the document; The text extraction garbles the header, so the first block's label is missing; block order and the totals identify it. Unequal lengths: the current quarter is 13 weeks and the year-earlier quarter 14 weeks. Units are sta"
+Garmin,2018Q1,USD,166035,137831,quartr:245287,"USD thousands; printed; both readers agreed; flag checked against the document; Header garbled in the extraction. The year-earlier Auto and total are restated (641,510 vs 638,546 originally); Fitness 137,831 is unchanged."
+Garmin,2018Q2,USD,225095,181022,quartr:245284,"USD thousands; printed; both readers agreed; flag checked against the document; Header garbled. The year-earlier Auto and total are restated; Fitness 181,022 is unchanged from the original."
+Garmin,2018Q3,USD,190185,167147,quartr:245282,USD thousands; printed; both readers agreed; flag checked against the document; Header garbled. The year-earlier Auto and total are restated; Fitness is unchanged.
+Garmin,2018Q4,USD,277014,276195,quartr:245279,USD thousands; printed; both readers agreed; flag checked against the document; Header garbled. The year-earlier Auto and total are restated; Fitness is unchanged.
+Garmin,2019Q1,USD,180256,166035,quartr:245277,"USD thousands; printed; both readers agreed; flag checked against the document; The SG&A allocation method changed, which affects operating income only; net sales are not affected."
+Garmin,2019Q2,USD,251653,225095,quartr:2177623,USD thousands; printed; both readers agreed; flag checked against the document; Text extraction loses the grid; column order confirmed by summing the five segments to the printed total.
+Garmin,2019Q3,USD,243099,190185,quartr:2177622,USD thousands; printed; both readers agreed; flag checked against the document; Text extraction loses the grid; column order confirmed by totals and cumulative cross-check.
+Garmin,2019Q4,USD,372520,277014,quartr:2177615,USD thousands; printed; both readers agreed; flag checked against the document; No units line seen on the table pages; figures are on the same thousands scale as all other releases (and match the Q4 2020 release which states in thousands). Total column cut off in extraction.
+Garmin,2020Q1,USD,223601,180256,quartr:2177605,USD thousands; printed; both readers agreed; flag checked against the document; Text extraction loses the grid; order confirmed by totals (net sales and gross profit rows).
+Garmin,2020Q2,USD,294642,251653,quartr:2177604,USD thousands; printed; both readers agreed; flag checked against the document; Text extraction loses the grid; order confirmed by totals.
+Garmin,2020Q3,USD,328446,243099,quartr:2177602,USD thousands; printed; both readers agreed; flag checked against the document; Column order differs from prior quarter (Marine first); confirmed by totals.
+Garmin,2020Q4,USD,470811,372520,quartr:2177598,USD thousands; printed; both readers agreed
+Garmin,2021Q1,USD,308125,223601,quartr:2177589,USD thousands; printed; both readers agreed; flag checked against the document; Text extraction loses the grid; order confirmed by totals.
+Garmin,2021Q2,USD,413201,294642,quartr:110584,USD thousands; printed; both readers agreed
+Garmin,2021Q3,USD,342316,328446,quartr:113662,USD thousands; printed; both readers agreed
+Garmin,2021Q4,USD,470146,470811,quartr:118066,USD thousands; printed; both readers agreed
+Garmin,2022Q1,USD,220896,308125,quartr:120883,USD thousands; printed; both readers agreed
+Garmin,2022Q2,USD,272095,413201,quartr:133540,USD thousands; printed; both readers agreed
+Garmin,2022Q3,USD,279875,342316,quartr:133541,USD thousands; printed; both readers agreed
+Garmin,2022Q4,USD,336553,470146,quartr:108273,"USD thousands; printed; both readers agreed; flag checked against the document; ODD LENGTH: current quarter is 14 weeks, year-earlier 13 weeks."
+Garmin,2023Q1,USD,244721,220896,quartr:158693,"USD thousands; printed; both readers agreed; flag checked against the document; Year-earlier recast for consumer auto moving into Outdoor; Fitness unchanged (220,896 same as original)."
+Nintendo,2015Q1,JPY,58238,31252,https://www.nintendo.co.jp/ir/pdf/2015/150507e.pdf https://www.nintendo.co.jp/ir/pdf/2015/150128e.pdf,JPY millions; subtracted (full year minus nine months); both readers agreed; flag checked against the document; PDFs saved by WebFetch were read by local text extraction (pdfplumber) because page rendering was unavailable; the row totals match the Total column.
+Nintendo,2015Q2,JPY,39259,31383,https://www.nintendo.co.jp/ir/pdf/2015/150729e.pdf,JPY millions; printed; both readers agreed
+Nintendo,2015Q3,JPY,49149,38570,https://www.nintendo.co.jp/ir/pdf/2015/151028e.pdf https://www.nintendo.co.jp/ir/pdf/2015/150729e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2015Q4,JPY,97679,113455,https://www.nintendo.co.jp/ir/pdf/2016/160202e.pdf https://www.nintendo.co.jp/ir/pdf/2015/151028e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2016Q1,JPY,39750,58238,https://www.nintendo.co.jp/ir/pdf/2016/160427e.pdf https://www.nintendo.co.jp/ir/pdf/2016/160202e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2016Q2,JPY,26406,39259,https://www.nintendo.co.jp/ir/pdf/2016/160727e.pdf,JPY millions; printed; both readers agreed
+Nintendo,2016Q3,JPY,27982,49149,https://www.nintendo.co.jp/ir/pdf/2016/161026e.pdf https://www.nintendo.co.jp/ir/pdf/2016/160727e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2016Q4,JPY,67024,97679,https://www.nintendo.co.jp/ir/pdf/2017/170131e.pdf https://www.nintendo.co.jp/ir/pdf/2016/161026e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2017Q1,JPY,82542,39750,https://www.nintendo.co.jp/ir/pdf/2017/170427e.pdf https://www.nintendo.co.jp/ir/pdf/2017/170131e.pdf,"JPY millions; subtracted (full year minus nine months); both readers agreed; flag checked against the document; Layout change: the full-year figure is from the new Consolidated sales information Total row and the nine-month figure from the Geographical sales breakdown, as the note says. The FY2016 Total for the Americas (225,837) "
+Nintendo,2017Q2,JPY,65844,26406,https://www.nintendo.co.jp/ir/pdf/2017/170726e.pdf,JPY millions; printed; both readers agreed
+Nintendo,2017Q3,JPY,88331,27982,https://www.nintendo.co.jp/ir/pdf/2017/171030e.pdf https://www.nintendo.co.jp/ir/pdf/2017/170726e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2017Q4,JPY,204670,67024,https://www.nintendo.co.jp/ir/pdf/2018/180131e.pdf https://www.nintendo.co.jp/ir/pdf/2017/171030e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2018Q1,JPY,82365,82542,https://www.nintendo.co.jp/ir/pdf/2018/180426e.pdf https://www.nintendo.co.jp/ir/pdf/2018/180131e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2018Q2,JPY,72920,65844,https://www.nintendo.co.jp/ir/pdf/2018/180731e.pdf,JPY millions; printed; both readers agreed
+Nintendo,2018Q3,JPY,98172,88331,https://www.nintendo.co.jp/ir/pdf/2018/181030e.pdf https://www.nintendo.co.jp/ir/pdf/2018/180731e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2018Q4,JPY,267881,204670,https://www.nintendo.co.jp/ir/pdf/2019/190131e.pdf https://www.nintendo.co.jp/ir/pdf/2018/181030e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2019Q1,JPY,89922,82365,https://www.nintendo.co.jp/ir/pdf/2019/190425e.pdf https://www.nintendo.co.jp/ir/pdf/2019/190131e.pdf,JPY millions; subtracted; both readers agreed
+Nintendo,2019Q2,JPY,75800,72920,https://www.nintendo.co.jp/ir/pdf/2019/190730e.pdf,JPY millions; printed; both readers agreed; flag checked against the document; The PDF was read locally with pdfplumber text extraction because the Read PDF renderer was unavailable.
+Nintendo,2019Q3,JPY,117500,98172,https://www.nintendo.co.jp/ir/pdf/2019/191031e.pdf https://www.nintendo.co.jp/ir/pdf/2019/190730e.pdf,"JPY millions; subtracted; both readers agreed; flag checked against the document; Read the PDFs saved by WebFetch, using pdfplumber."
+Nintendo,2019Q4,JPY,246970,267881,https://www.nintendo.co.jp/ir/pdf/2020/200130e.pdf https://www.nintendo.co.jp/ir/pdf/2019/191031e.pdf,"JPY millions; subtracted; both readers agreed; flag checked against the document; Read the PDFs saved by WebFetch, using pdfplumber."
+Nintendo,2020Q1,JPY,124753,89922,quartr:199792 https://www.nintendo.co.jp/ir/pdf/2020/200130e.pdf,"JPY millions; subtracted; both readers agreed; flag checked against the document; As the note says, the nine-month figures come from the company PDF 200130e and not from Quartr."
+Nintendo,2020Q2,JPY,136455,75800,quartr:199788,"JPY millions; printed; both readers agreed; flag checked against the document; The Quartr text garbles the component rows, but the Total row reads in clean column order. Cross-check: 85048+136455+89331+47271=358105, against a printed 358,106."
+Nintendo,2020Q3,JPY,175387,117500,quartr:199787 quartr:199788,JPY millions; subtracted; both readers agreed
+Nintendo,2020Q4,JPY,265480,246970,quartr:199785 quartr:199787,JPY millions; subtracted; both readers agreed
+Nintendo,2021Q1,JPY,153846,124753,quartr:108658 quartr:199785,"JPY millions; subtracted; both readers agreed; flag checked against the document; In the Quartr text of 108658 the component rows are merged, but the Total row is in clean order (397,443"
+Nintendo,2021Q2,JPY,140428,136455,quartr:111364,JPY millions; printed; both readers agreed
+Nintendo,2021Q3,JPY,132547,175387,quartr:114466 quartr:111364,JPY millions; subtracted; both readers agreed
+Nintendo,2021Q4,JPY,292155,265480,quartr:116928 quartr:114466,JPY millions; subtracted; both readers agreed
+Nintendo,2022Q1,JPY,171707,153846,quartr:122800 quartr:116928,JPY millions; subtracted; both readers agreed
+Nintendo,2022Q2,JPY,134724,140428,quartr:1777008,JPY millions; printed; both readers agreed
+Nintendo,2022Q3,JPY,150887,132547,quartr:127665 quartr:1777008,"JPY millions; subtracted; both readers agreed; flag checked against the document; The Quartr text of 127665 merges each column into one cell, and Total is the last value. Cross-check: 272,857+11,939+814=285,610, which matches 285,611."
+Nintendo,2022Q4,JPY,269357,292155,quartr:1878159 quartr:127665,JPY millions; subtracted; both readers agreed
+Nintendo,2023Q1,JPY,145961,171707,quartr:168888 quartr:1878159,"JPY millions; subtracted; both readers agreed; flag checked against the document; In the Quartr text of 168888 the column headings are shifted one place to the right on the component rows. The PDF layout shows Total row order Japan 365,647, Americas 700,929, Europe 394,890, Other 140,210, Total 1,601,"
+Pilot,2015Q1,JPY,5194,4432,https://ssl4.eir-parts.net/doc/7846/tdnet/1237750/00.pdf,JPY millions; printed; both readers agreed; flag checked against the document; Segments changed from five to four this quarter; the prior year is shown on the new basis (Americas not affected).
+Pilot,2015Q2,JPY,7583,6229,https://ssl4.eir-parts.net/doc/7846/tdnet/1278376/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1237750/00.pdf,JPY millions; subtracted; both readers agreed
+Pilot,2015Q3,JPY,6769,6156,https://ssl4.eir-parts.net/doc/7846/tdnet/1301276/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1278376/00.pdf,"JPY millions; subtracted; both readers agreed; flag checked against the document; The Q3 file has no text layer, so I read it from the page image. The 9M 2015 figure of 19,546 matches the prior-year column of the 2016 Q3 summary."
+Pilot,2015Q4,JPY,5588,5489,https://ssl4.eir-parts.net/doc/7846/tdnet/1329575/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1301276/00.pdf,"JPY millions; subtracted; both readers agreed; flag checked against the document; The Q3 file has no text layer, so I read it from the page image."
+Pilot,2016Q1,JPY,5039,5194,https://ssl4.eir-parts.net/doc/7846/tdnet/1351014/00.pdf,"JPY millions; printed; both readers agreed; flag checked against the document; The file has no text layer, so I read it from the page image."
+Pilot,2016Q2,JPY,6923,7583,https://ssl4.eir-parts.net/doc/7846/tdnet/1392191/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1351014/00.pdf,"JPY millions; subtracted; both readers agreed; flag checked against the document; The Q1 file has no text layer, so I read it from the page image."
+Pilot,2016Q3,JPY,6037,6769,https://ssl4.eir-parts.net/doc/7846/tdnet/1415254/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1392191/00.pdf,JPY millions; subtracted; both readers agreed
+Pilot,2016Q4,JPY,5471,5588,https://ssl4.eir-parts.net/doc/7846/tdnet/1443113/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1415254/00.pdf,JPY millions; subtracted; both readers agreed
+Pilot,2017Q1,JPY,5295,5039,https://ssl4.eir-parts.net/doc/7846/yuho_pdf/S100A6E8/00.pdf,JPY millions; printed; both readers agreed
+Pilot,2017Q2,JPY,7485,6923,https://ssl4.eir-parts.net/doc/7846/tdnet/1506683/00.pdf https://ssl4.eir-parts.net/doc/7846/yuho_pdf/S100A6E8/00.pdf,JPY millions; subtracted; both readers agreed
+Pilot,2017Q3,JPY,7276,6037,https://ssl4.eir-parts.net/doc/7846/tdnet/1527717/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1506683/00.pdf,JPY millions; subtracted; both readers agreed
+Pilot,2017Q4,JPY,6110,5471,https://ssl4.eir-parts.net/doc/7846/tdnet/1556650/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1527717/00.pdf,JPY millions; subtracted; both readers agreed
+Pilot,2018Q1,JPY,5541,5295,https://ssl4.eir-parts.net/doc/7846/tdnet/1578777/00.pdf,JPY millions; printed; both readers agreed; flag checked against the document; The change column switched from growth rate to 前年同期比 ratio (104.6). It was not used.
+Pilot,2018Q2,JPY,8123,7485,https://ssl4.eir-parts.net/doc/7846/tdnet/1620307/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1578777/00.pdf,JPY millions; subtracted; both readers agreed
+Pilot,2018Q3,JPY,6986,7276,https://ssl4.eir-parts.net/doc/7846/tdnet/1642914/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1620307/00.pdf,"JPY millions; subtracted; both readers agreed; flag checked against the document; In this note the Americas 計 row (20,645) is printed below the external-sales figure (20,650); external-sales line used as printed."
+Pilot,2018Q4,JPY,6174,6110,https://ssl4.eir-parts.net/doc/7846/tdnet/1675452/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1642914/00.pdf,"JPY millions; subtracted; both readers agreed; flag checked against the document; Americas 計 for 2018 (26,819) is printed below external sales (26,824); external-sales line used."
+Pilot,2019Q1,JPY,5731,5541,https://ssl4.eir-parts.net/doc/7846/tdnet/1702539/00.pdf,JPY millions; printed; both readers agreed
+Pilot,2019Q2,JPY,8246,8123,https://ssl4.eir-parts.net/doc/7846/tdnet/1742203/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1702539/00.pdf,"JPY millions; subtracted (six months minus three months, both years); both readers agreed; flag checked against the document; WebFetch could not parse the PDFs, so I extracted the text from the saved PDF copy with pdfplumber. Columns confirmed in this order: 日本, 米州, 欧州, アジア."
+Pilot,2019Q3,JPY,7481,6986,https://ssl4.eir-parts.net/doc/7846/tdnet/1764206/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1742203/00.pdf,"JPY millions; subtracted (nine months minus six months, both years); both readers agreed; flag checked against the document; Text extracted with pdfplumber from WebFetch-saved PDF."
+Pilot,2019Q4,JPY,6520,6174,https://ssl4.eir-parts.net/doc/7846/tdnet/1795740/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1764206/00.pdf,"JPY millions; subtracted (full year minus nine months, both years); both readers agreed; flag checked against the document; Used the segment note on p17, not the sales-by-region table on p18."
+Pilot,2020Q1,JPY,5506,5731,https://ssl4.eir-parts.net/doc/7846/tdnet/1824224/00.pdf,JPY millions; printed (Q1 = year to date); both readers agreed; flag checked against the document; Text extracted with pdfplumber from WebFetch-saved PDF.
+Pilot,2020Q2,JPY,6687,8246,https://ssl4.eir-parts.net/doc/7846/tdnet/1870325/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1824224/00.pdf,"JPY millions; subtracted (six months minus three months, both years); both readers agreed; flag checked against the document; Text extracted with pdfplumber from WebFetch-saved PDF."
+Pilot,2020Q3,JPY,5046,7481,https://ssl4.eir-parts.net/doc/7846/tdnet/1898289/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1870325/00.pdf,"JPY millions; subtracted (nine months minus six months, both years); both readers agreed; flag checked against the document; Text extracted with pdfplumber from WebFetch-saved PDF."
+Pilot,2020Q4,JPY,5034,6520,https://ssl4.eir-parts.net/doc/7846/tdnet/1934585/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1898289/00.pdf,"JPY millions; subtracted (full year minus nine months, both years); both readers agreed; flag checked against the document; Used the segment note on p17, not the region table on p18."
+Pilot,2021Q1,JPY,5276,5506,https://ssl4.eir-parts.net/doc/7846/tdnet/1961871/00.pdf,JPY millions; printed (Q1 = year to date); both readers agreed; flag checked against the document; Text extracted with pdfplumber from WebFetch-saved PDF.
+Pilot,2021Q2,JPY,8244,6687,https://ssl4.eir-parts.net/doc/7846/tdnet/2013617/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/1961871/00.pdf,"JPY millions; subtracted (six months minus three months, both years); both readers agreed; flag checked against the document; Text extracted with pdfplumber from WebFetch-saved PDF."
+Pilot,2021Q3,JPY,7278,5046,https://ssl4.eir-parts.net/doc/7846/tdnet/2042938/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/2013617/00.pdf,"JPY millions; subtracted (nine months minus six months, both years); both readers agreed; flag checked against the document; Text extracted with pdfplumber from WebFetch-saved PDF."
+Pilot,2021Q4,JPY,6492,5034,https://ssl4.eir-parts.net/doc/7846/tdnet/2086285/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/2042938/00.pdf,"JPY millions; subtracted (full year minus nine months, both years); both readers agreed; flag checked against the document; Used the segment note on p17, not the region table on p18."
+Pilot,2022Q1,JPY,7258,5276,https://ssl4.eir-parts.net/doc/7846/tdnet/2115622/00.pdf,JPY millions; printed (Q1 = year to date); both readers agreed; flag checked against the document; The new revenue recognition standard was adopted this quarter. The note names only Japan as affected (Japan sales +57 mn).
+Pilot,2022Q2,JPY,8961,8244,https://ssl4.eir-parts.net/doc/7846/tdnet/2168254/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/2115622/00.pdf,"JPY millions; subtracted (six months minus three months, both years); both readers agreed; flag checked against the document; Revenue recognition standard note mentions Japan segment only. Text extracted with pdfplumber from WebFetch-saved PDF."
+Pilot,2022Q3,JPY,8277,7278,https://ssl4.eir-parts.net/doc/7846/tdnet/2198797/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/2168254/00.pdf,"JPY millions; subtracted (nine months minus six months, both years); both readers agreed; flag checked against the document; Revenue recognition standard note mentions Japan segment only. Text extracted with pdfplumber from WebFetch-saved PDF."
+Pilot,2022Q4,JPY,7594,6492,https://ssl4.eir-parts.net/doc/7846/tdnet/2237371/00.pdf https://ssl4.eir-parts.net/doc/7846/tdnet/2198797/00.pdf,"JPY millions; subtracted (full year minus nine months, both years); both readers agreed; flag checked against the document; Used the segment note on p18, not the region table on p19."
+Pilot,2023Q1,JPY,8070,7258,https://ssl4.eir-parts.net/doc/7846/tdnet/2272462/00.pdf,"JPY millions; printed (Q1 = year to date); both readers agreed; flag checked against the document; Segments were re-cut this quarter. The restated prior year changes only Europe and Asia; the Americas prior-year figure (7,258) is the same as the one first reported."
+Brother,2015Q1,JPY,514,433,https://download.brother.com/pub/com/investor/accounts/2015/fy2015/2014e_p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Footnote on page: some prior-year Japan figures reclassified to Asia and Others (does not affect Americas). WebFetch could not parse the PDF; the saved PDF was read with pdftotext/pdfplumber.
+Brother,2015Q2,JPY,492,430,https://download.brother.com/pub/com/investor/accounts/2016/fy2016q1/2015q1e_p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Unit not printed on page 6; page 11 of the same file uses 100 Millions of Yen and figures match the same scale as other decks.
+Brother,2015Q3,JPY,522,452,https://download.brother.com/pub/com/investor/accounts/2016/fy2016q2/2015q2e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2015Q4,JPY,529,536,https://download.brother.com/pub/com/investor/accounts/2016/fy2016q3/2015q3e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2016Q1,JPY,466,514,https://download.brother.com/pub/com/investor/accounts/2016/fy2016/2015e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2016Q2,JPY,381,405,https://download.brother.com/pub/com/investor/accounts/2017/fy2017q1/2016q1e_p.pdf,"JPY 100 millions; added; both readers agreed; flag checked against the document; IFRS / reorganised segments from FY2016; the year-earlier 15Q1 figures in this deck (348, 57) are on the restated basis and differ from the J-GAAP figures in the FY2015 Q1 deck (424, 68). Heading now Sales Revenue."
+Brother,2016Q3,JPY,355,423,https://download.brother.com/pub/com/investor/accounts/2017/fy2017q2/2016q2e_p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Year-earlier on IFRS restated basis (differs from J-GAAP 451+71 in the original FY2015 Q2 deck).
+Brother,2016Q4,JPY,374,427,https://download.brother.com/pub/com/investor/accounts/2017/fy2017q3/2016q3e_p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Year-earlier on IFRS restated basis. Americas CPE numbers sit slightly above the row label in the text layer; confirmed by position between CPE total and Europe rows and by regional sums.
+Brother,2017Q1,JPY,387,369,https://download.brother.com/pub/com/investor/accounts/2017/fy2017/2016e_p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Year-earlier on IFRS restated basis. Numbers offset slightly above labels in text layer; mapped by vertical order and regional sums.
+Brother,2017Q2,JPY,382,381,https://download.brother.com/pub/com/investor/accounts/2018/fy2018q1/2017q1e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2017Q3,JPY,391,355,https://download.brother.com/pub/com/investor/accounts/2018/fy2018q2/2017q2e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2017Q4,JPY,395,374,https://download.brother.com/pub/com/investor/accounts/2018/fy2018q3/2017q3e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2018Q1,JPY,380,387,https://download.brother.com/pub/com/investor/accounts/2018/fy2018/2017e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2018Q2,JPY,370,382,https://download.brother.com/pub/com/investor/accounts/2019/fy2019q1/2018q1e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2018Q3,JPY,391,391,https://download.brother.com/pub/com/investor/accounts/2019/fy2019q2/2018q2e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2018Q4,JPY,393,395,https://download.brother.com/pub/com/investor/accounts/2019/fy2019q3/2018q3e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2019Q1,JPY,371,380,https://download.brother.com/pub/com/investor/accounts/2019/fy2019/2018e_p.pdf,JPY 100 millions; added; both readers agreed
+Brother,2019Q2,JPY,378,370,https://download.brother.com/pub/com/investor/accounts/2020/fy2020q1/2019q1e-p.pdf,"JPY 100 millions; added; both readers agreed; flag checked against the document; Read could not render the PDF (pdftoppm missing), so the text was pulled from the PDF that WebFetch saved, using pdfplumber. Same method for all rows."
+Brother,2019Q3,JPY,363,391,https://download.brother.com/pub/com/investor/accounts/2020/fy2020q2/2019q2e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2019Q4,JPY,392,393,https://download.brother.com/pub/com/investor/accounts/2020/fy2020q3/2019q3e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2020Q1,JPY,350,371,https://download.brother.com/pub/com/investor/accounts/2020/fy2020/2019e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2020Q2,JPY,317,378,https://download.brother.com/pub/com/investor/accounts/2021/fy2021q1/2020q1e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2020Q3,JPY,348,363,https://download.brother.com/pub/com/investor/accounts/2021/fy2021q2/2020q2e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2020Q4,JPY,389,392,https://download.brother.com/pub/com/investor/accounts/2021/fy2021q3/2020q3e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2021Q1,JPY,366,350,https://download.brother.com/pub/com/investor/accounts/2021/fy2021/2020e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2021Q2,JPY,355,317,https://download.brother.com/pub/com/investor/accounts/2022/fy2022q1/2021q1e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2021Q3,JPY,399,348,https://download.brother.com/pub/com/investor/accounts/2022/fy2022q2/2021q2e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2021Q4,JPY,422,389,https://download.brother.com/pub/com/investor/accounts/2022/fy2022q3/2021q3e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2022Q1,JPY,389,366,https://download.brother.com/pub/com/investor/accounts/2022/fy2022/2021e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; Sum of two separately rounded printed lines.
+Brother,2022Q2,JPY,485,355,https://download.brother.com/pub/com/investor/accounts/2023/fy2023q1/2022q1e-sup.pdf,"JPY 100 millions; added; both readers agreed; flag checked against the document; The regional split for this quarter comes from a separate supplement published late, not from the August 2022 deck (as the note says). The second line is called Labeling here. The 21Q1 figures match the original 2021Q2 d"
+Brother,2022Q3,JPY,457,399,https://download.brother.com/pub/com/investor/accounts/2023/fy2023q2/2022q2e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; The second line is named Labeling (formerly Electronic Stationery).
+Brother,2022Q4,JPY,536,422,https://download.brother.com/pub/com/investor/accounts/2023/fy2023q3/2022q3e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; The second line is named Labeling. Sum of two separately rounded printed lines.
+Brother,2023Q1,JPY,495,389,https://download.brother.com/pub/com/investor/accounts/2023/fy2023/2022e-p.pdf,JPY 100 millions; added; both readers agreed; flag checked against the document; The second line is named Labeling. Sum of two separately rounded printed lines.
+Nikon,2015Q1,JPY,124997,132475,quartr:2140680 quartr:2140682,JPY millions; subtracted; both readers agreed
+Nikon,2015Q2,JPY,137115,134764,quartr:2140678,JPY millions; printed; both readers agreed
+Nikon,2015Q3,JPY,126534,142665,quartr:2140676 quartr:2140678,JPY millions; subtracted; both readers agreed
+Nikon,2015Q4,JPY,159360,183593,quartr:2140674 quartr:2140676,JPY millions; subtracted; both readers agreed
+Nikon,2016Q1,JPY,97475,124997,quartr:2140672 quartr:2140674,"JPY millions; subtracted; both readers agreed; flag checked against the document; In 2140672 p.27 the prior-year table heading says 'Fiscal year ended March 31, 2014' but the bracketed dates (April 1 2014 to March 31 2015) are correct; used as FY Mar 2015."
+Nikon,2016Q2,JPY,94454,137115,quartr:2140669,JPY millions; printed; both readers agreed
+Nikon,2016Q3,JPY,83869,126534,quartr:2140660 quartr:2140669,JPY millions; subtracted; both readers agreed
+Nikon,2016Q4,JPY,122494,159360,quartr:2140658 quartr:2140660,JPY millions; subtracted; both readers agreed; flag checked against the document; 2140658 notes a retrospective revenue-recognition change for Precision Equipment only; Imaging Products figures unaffected.
+Nikon,2017Q1,JPY,82205,97475,quartr:2140655 quartr:2140658,"JPY millions; subtracted; both readers agreed; flag checked against the document; In 2140655 p.26 the Quartr table header is shifted one column (row-label column headed 'Precision Equipment'); checked by order and by sum 178,888+520,484+77,242+18,311=794,925 vs total 794,926, so Imaging = 520,484."
+Nikon,2017Q2,JPY,90910,94455,quartr:2140646,"JPY millions; printed; both readers agreed; flag checked against the document; First IFRS year; year-earlier 94,455 is the IFRS figure printed in this document (Japanese GAAP original was 94,454)."
+Nikon,2017Q3,JPY,84307,83868,quartr:2140636 quartr:2140646,"JPY millions; subtracted; both readers agreed; flag checked against the document; Other segments regrouped (Healthcare, Industrial Metrology and Others) between the two reports; Imaging stays separate."
+Nikon,2017Q4,JPY,116004,122494,quartr:2140608 quartr:2140636,JPY millions; subtracted; both readers agreed
+Nikon,2018Q1,JPY,69482,82207,quartr:2140604 quartr:2140608,"JPY millions; subtracted; both readers agreed; flag checked against the document; Year-earlier FY figure 383,024 is IFRS (Japanese GAAP report had 383,022)."
+Nikon,2018Q2,JPY,79127,90910,quartr:2140601,"JPY millions; printed; both readers agreed; flag checked against the document; IFRS 15 adopted April 2018, prior year not restated; the two years are on different bases."
+Nikon,2018Q3,JPY,71827,84307,quartr:2140596 quartr:2140601,"JPY millions; subtracted; both readers agreed; flag checked against the document; IFRS 15 adopted April 2018, prior year not restated; different bases."
+Nikon,2018Q4,JPY,90506,116004,quartr:2140540 quartr:2140596,"JPY millions; subtracted; both readers agreed; flag checked against the document; IFRS 15 adopted April 2018, prior year not restated; different bases."
+Nikon,2019Q1,JPY,54709,69482,quartr:2140511 quartr:2140540,"JPY millions; subtracted; both readers agreed; flag checked against the document; IFRS 15 adopted April 2018, prior year not restated; different bases."
+Nikon,2019Q2,JPY,67308,79127,quartr:2140507,JPY millions; printed; both readers agreed
+Nikon,2019Q3,JPY,51746,71827,quartr:2140504 quartr:2140507,JPY millions; subtracted; both readers agreed
+Nikon,2019Q4,JPY,70008,90506,quartr:2140492 quartr:2140504,JPY millions; subtracted; both readers agreed
+Nikon,2020Q1,JPY,36832,54709,quartr:2140489 quartr:2140492,JPY millions; subtracted; both readers agreed
+Nikon,2020Q2,JPY,25123,67308,quartr:2140481,JPY millions; printed; both readers agreed
+Nikon,2020Q3,JPY,39277,51746,quartr:2140479 quartr:2140481,JPY millions; subtracted; both readers agreed
+Nikon,2020Q4,JPY,52370,70008,quartr:2140472 quartr:2140479,JPY millions; subtracted; both readers agreed
+Nikon,2021Q1,JPY,33448,36832,quartr:2140465 quartr:2140472,JPY millions; subtracted; both readers agreed
+Nikon,2021Q2,JPY,50085,25119,quartr:2140453,"JPY millions; printed; both readers agreed; flag checked against the document; Year-earlier figure re-presented on new segment basis (25,119 vs 25,123 originally reported in 2140481); used the figure printed in the same document as instructed."
+Nikon,2021Q3,JPY,39166,39275,quartr:2140442 quartr:2140453,"JPY millions; subtracted (six months minus three months); both readers agreed; flag checked against the document; Year-earlier columns are re-presented on the new segment basis in both documents (64,394 vs 64,400 originally)."
+Nikon,2021Q4,JPY,46771,52367,quartr:2140437 quartr:2140442,"JPY millions; subtracted (nine months minus six months); both readers agreed; flag checked against the document; Year-earlier columns re-presented on new segment basis (116,761 vs 116,770 originally)."
+Nikon,2022Q1,JPY,42212,33442,quartr:2140433 quartr:2140437,"JPY millions; subtracted (full year minus nine months); both readers agreed; flag checked against the document; Year-earlier columns re-presented on new segment basis (150,203 vs 150,218 originally)."
+Nikon,2022Q2,JPY,61269,50085,quartr:245678,JPY millions; printed; both readers agreed
+Nikon,2022Q3,JPY,53298,39166,quartr:245676 quartr:245678,JPY millions; subtracted; both readers agreed
+Nikon,2022Q4,JPY,69860,46771,quartr:245674 quartr:245676,JPY millions; subtracted; both readers agreed
+Nikon,2023Q1,JPY,42673,42212,quartr:245672 quartr:245674,JPY millions; subtracted; both readers agreed
+Spigen,2015Q1,KRW,29660856012,21881523863,https://kind.krx.co.kr/external/2015/05/27/000038/20150527000061/11013.htm,"KRW; printed; both readers agreed; flag checked against the document; Row label printed as 수익(매출액) without the Ⅰ. prefix. Separate (non-consolidated) statement shows 21,176,281,486, which was not used."
+Spigen,2015Q2,KRW,31678096877,24467422000,https://kind.krx.co.kr/external/2015/08/31/000354/20150831000814/11012.htm,KRW; printed; both readers agreed
+Spigen,2015Q3,KRW,37404275052,34774216531,https://kind.krx.co.kr/external/2015/11/30/000553/20151130001428/11013.htm,KRW; printed; both readers agreed
+Spigen,2015Q4,KRW,49367604287,60904852171,https://kind.krx.co.kr/external/2016/03/30/000898/20160330003376/11011.htm https://kind.krx.co.kr/external/2015/11/30/000553/20151130001428/11013.htm,KRW; subtracted; both readers agreed
+Spigen,2016Q1,KRW,41519908372,29660856012,https://kind.krx.co.kr/external/2016/05/30/000309/20160530000699/11013.htm,"KRW; printed; both readers agreed; flag checked against the document; Original filing used; the later [정정] version was not used, as the note says."
+Spigen,2016Q2,KRW,34699746766,31678096877,https://kind.krx.co.kr/external/2016/08/29/000341/20160829000925/11012.htm,KRW; printed; both readers agreed
+Spigen,2016Q3,KRW,48643993312,37404275052,https://kind.krx.co.kr/external/2016/11/25/000495/20161125001114/11013.htm,KRW; printed; both readers agreed
+Spigen,2016Q4,KRW,54396461677,49367604287,https://kind.krx.co.kr/external/2017/03/30/001014/20170330003628/11011.htm https://kind.krx.co.kr/external/2016/11/25/000495/20161125001114/11013.htm,KRW; subtracted; both readers agreed
+Spigen,2017Q1,KRW,36208220468,41519908372,https://kind.krx.co.kr/external/2017/05/15/001279/20170515002866/11013.htm,KRW; printed; both readers agreed
+Spigen,2017Q2,KRW,52607159654,34699746766,https://kind.krx.co.kr/external/2017/08/14/001470/20170814004393/11012.htm,KRW; printed; both readers agreed
+Spigen,2017Q3,KRW,54444124492,48643993312,https://kind.krx.co.kr/external/2017/11/14/002569/20171114005551/11013.htm,KRW; printed; both readers agreed
+Spigen,2017Q4,KRW,81734156566,54396461677,https://kind.krx.co.kr/external/2018/04/02/002554/20180402010130/11011.htm https://kind.krx.co.kr/external/2017/11/14/002569/20171114005551/11013.htm,KRW; subtracted; both readers agreed
+Spigen,2018Q1,KRW,59951367628,36208220468,https://kind.krx.co.kr/external/2018/05/15/001651/20180515003392/11013.htm,"KRW; printed; both readers agreed; flag checked against the document; Fetch tool returned the row in reformatted form rather than full verbatim table; figures reconcile with H1 2018 누적 (59,951,367,628+55,803,592,530=115,754,960,158) and the 2017Q1 figure matches the 2017Q1 report."
+Spigen,2018Q2,KRW,55803592530,52607159654,https://kind.krx.co.kr/external/2018/08/14/001471/20180814004196/11012.htm,KRW; printed; both readers agreed
+Spigen,2018Q3,KRW,66752120398,54444124492,https://kind.krx.co.kr/external/2018/11/14/002081/20181114004284/11013.htm,KRW; printed; both readers agreed
+Spigen,2018Q4,KRW,84358793180,81734156566,https://kind.krx.co.kr/external/2019/04/01/001527/20190401005715/11011.htm https://kind.krx.co.kr/external/2018/11/14/002081/20181114004284/11013.htm,KRW; subtracted; both readers agreed
+Spigen,2019Q1,KRW,68699618877,59951367628,https://kind.krx.co.kr/external/2019/05/14/000869/20190514001648/11013.htm,KRW; printed; both readers agreed
+Spigen,2019Q2,KRW,63922004964,55803592530,https://kind.krx.co.kr/external/2019/08/14/001799/20190814005516/11012.htm,KRW; printed; both readers agreed
+Spigen,2019Q3,KRW,83502540426,66752120398,https://kind.krx.co.kr/external/2019/11/14/001684/20191114003682/11013.htm,KRW; printed; both readers agreed
+Spigen,2019Q4,KRW,92433054675,84358793180,https://kind.krx.co.kr/external/2020/03/30/002642/20200330009647/11011.htm https://kind.krx.co.kr/external/2019/11/14/001684/20191114003682/11013.htm,KRW; subtracted; both readers agreed
+Spigen,2020Q1,KRW,74733286542,68699618877,https://kind.krx.co.kr/external/2020/05/15/001234/20200515002607/11013.htm,KRW; printed; both readers agreed
+Spigen,2020Q2,KRW,74801033315,63922004964,https://kind.krx.co.kr/external/2020/08/14/002488/20200814007512/11012.htm,KRW; printed; both readers agreed; flag checked against the document; Original filing used; the 2020-09-01 [정정] version was not opened.
+Spigen,2020Q3,KRW,144333707954,83502540426,https://kind.krx.co.kr/external/2020/11/16/001265/20201116002804/11013.htm,KRW; printed; both readers agreed
+Spigen,2020Q4,KRW,109450998436,92433054675,https://kind.krx.co.kr/external/2021/03/23/001037/20210323003816/11011.htm https://kind.krx.co.kr/external/2020/11/16/001265/20201116002804/11013.htm,KRW; subtracted; readers differed; settled against the document; Original annual report used; the 2021-04-01 corrected version was not opened.
+Spigen,2021Q1,KRW,85947200808,74733286542,https://kind.krx.co.kr/external/2021/05/14/000893/20210514001805/11013.htm,KRW; printed; both readers agreed
+Spigen,2021Q2,KRW,74643770730,74801033315,https://kind.krx.co.kr/external/2021/08/17/002258/20210817006941/11012.htm,KRW; printed; both readers agreed
+Spigen,2021Q3,KRW,94965342967,144333707954,https://kind.krx.co.kr/external/2021/11/15/001279/20211115002659/11013.htm,KRW; printed; both readers agreed
+Spigen,2021Q4,KRW,129787541137,109450998436,https://kind.krx.co.kr/external/2022/03/21/001140/20220321004960/11011.htm https://kind.krx.co.kr/external/2021/11/15/001279/20211115002659/11013.htm,KRW; subtracted; readers differed; settled against the document
+Spigen,2022Q1,KRW,100560301763,85947200808,https://kind.krx.co.kr/external/2022/05/13/000963/20220513001973/11013.htm,KRW; printed; both readers agreed
+Spigen,2022Q2,KRW,86720126959,74643770730,https://kind.krx.co.kr/external/2022/08/16/002571/20220816008024/11012.htm,KRW; printed; both readers agreed
+Spigen,2022Q3,KRW,119786642961,94965342967,https://kind.krx.co.kr/external/2022/11/14/001628/20221114003454/11013.htm,KRW; printed; both readers agreed
+Spigen,2022Q4,KRW,138829354618,130194896159,https://kind.krx.co.kr/external/2023/03/28/000735/20230328002256/11011.htm https://kind.krx.co.kr/external/2022/11/14/001628/20221114003454/11013.htm,"KRW; subtracted; both readers agreed; flag checked against the document; Year-earlier mixes bases: the FY2021 figure in the 2022 annual report is restated (385,751,210,664 vs 385,343,855,642 originally reported), while the 2021 nine-month figure from the 2022 Q3 report (255,556,314,505) is on"
+Spigen,2023Q1,KRW,108207839175,100560301763,https://kind.krx.co.kr/external/2023/05/12/000617/20230512001335/11013.htm,"KRW; printed; both readers agreed; flag checked against the document; The 2022Q1 comparative printed here equals the originally reported figure, so it does not appear to have been restated."
+Koss,2015Q1,USD,6001556,4300373,https://www.sec.gov/Archives/edgar/data/56701/000005670115000011/exhibit991fy15q3earningspr.htm,USD; printed; both readers agreed
+Koss,2015Q2,USD,5718865,6191955,https://www.sec.gov/Archives/edgar/data/56701/000005670115000027/exhibit991fy15earningspres.htm,"USD; printed; both readers agreed; flag checked against the document; 12M minus 9M (24,230,056 - 18,511,192) = 5,718,864, which is 1 dollar off the printed 5,718,865. Probably rounding. Printed figure reported."
+Koss,2015Q3,USD,5531262,5469486,https://www.sec.gov/Archives/edgar/data/56701/000005670115000045/exhibit991fy16earningspres.htm,USD; printed; both readers agreed
+Koss,2015Q4,USD,7229341,7040150,https://www.sec.gov/Archives/edgar/data/56701/000005670116000053/exhibit991fy16q2earningspr.htm,USD; printed; both readers agreed
+Koss,2016Q1,USD,6002059,6001556,https://www.sec.gov/Archives/edgar/data/56701/000005670116000061/exhibit991fy16q3earningspr.htm,USD; printed; both readers agreed
+Koss,2016Q2,USD,7238684,5718865,https://www.sec.gov/Archives/edgar/data/56701/000005670116000081/exhibit991fy16q4earningspr.htm,USD; printed; both readers agreed
+Koss,2016Q3,USD,6348706,5531262,https://www.sec.gov/Archives/edgar/data/56701/000005670116000089/exhibit991fy17q1earningspr.htm,USD; printed; both readers agreed
+Koss,2016Q4,USD,6687797,7229341,https://www.sec.gov/Archives/edgar/data/56701/000005670117000005/exhibit991fy17q2earningspr.htm,USD; printed; both readers agreed
+Koss,2017Q1,USD,4773915,6002059,https://www.sec.gov/Archives/edgar/data/56701/000005670117000013/exhibit991fy17q3earningspr.htm,USD; printed; both readers agreed
+Koss,2017Q2,USD,6243863,7238684,https://www.sec.gov/Archives/edgar/data/56701/000005670117000034/exhibit991fy17q4earningspr.htm,USD; printed; both readers agreed
+Koss,2017Q3,USD,6066630,6348706,https://www.sec.gov/Archives/edgar/data/56701/000005670117000042/exhibit991fy18q1earningspr.htm,"USD; printed; both readers agreed; flag checked against the document; The later FY2019 Q1 release prints this quarter as 6,084,055 with no note. The figure reported here is from the original document."
+Koss,2017Q4,USD,5883877,6687797,https://www.sec.gov/Archives/edgar/data/56701/000005670118000002/exhibit991fy18q2earningspr.htm,"USD; printed; both readers agreed; flag checked against the document; The later FY2019 Q2 release prints this quarter as 5,890,861 with no note. The figure reported here is from the original document."
+Koss,2018Q1,USD,4326674,4773915,https://www.sec.gov/Archives/edgar/data/56701/000005670118000008/exhibit991fy18q3earningspr.htm,"USD; printed; both readers agreed; flag checked against the document; The later FY2019 Q3 release prints this quarter as 4,390,454 with no note. The figure reported here is from the original document."
+Koss,2018Q2,USD,7238260,6243863,https://www.sec.gov/Archives/edgar/data/56701/000005670118000030/exhibit991fy18q4earningspr.htm,USD; printed; both readers agreed
+Koss,2018Q3,USD,5784839,6084055,https://www.sec.gov/Archives/edgar/data/56701/000005670118000042/exhibit991fy19q1earningspr.htm,"USD; printed; both readers agreed; flag checked against the document; Year-earlier figure printed here (6,084,055) differs from the 6,066,630 originally reported for that quarter in the FY18 Q1 release; the table carries no restatement label or footnote. Reported the figure printed in this"
+Koss,2018Q4,USD,5411227,5890861,https://www.sec.gov/Archives/edgar/data/56701/000005670119000004/exhibit991fy19q2earningspr.htm,"USD; printed; both readers agreed; flag checked against the document; Year-earlier figure printed here (5,890,861) differs from the 5,883,877 originally reported in the FY18 Q2 release. The year-earlier column appears to be revised; used the figure from this document."
+Koss,2019Q1,USD,4860247,4390454,https://www.sec.gov/Archives/edgar/data/56701/000005670119000015/exhibit991fy19q3earningspr.htm,"USD; printed; both readers agreed; flag checked against the document; Year-earlier figure printed here (4,390,454) differs from the 4,326,674 originally reported in the FY18 Q3 release. The year-earlier column appears to be revised; used the figure from this document."
+Koss,2019Q2,USD,5785784,7157261,https://www.sec.gov/Archives/edgar/data/56701/000143774919017304/ex_155860.htm,"USD; printed; both readers agreed; flag checked against the document; Read via WebFetch (table returned with headings, not a summary). 2019 three-month figure 5,785,784 matches the year-earlier column of the FY2020 Q4 release."
+Koss,2019Q3,USD,5410762,5784839,quartr:2596875,USD; printed; both readers agreed; flag checked against the document; Year-earlier column marked *As adjusted for change in accounting principle.
+Koss,2019Q4,USD,4162659,5411227,quartr:2596870,USD; printed; both readers agreed; flag checked against the document; Year-earlier column marked *As adjusted for change in accounting principle.
+Koss,2020Q1,USD,4789441,4860247,quartr:2596862,USD; printed; both readers agreed; flag checked against the document; Year-earlier column marked *As adjusted for change in accounting principle.
+Koss,2020Q2,USD,3948967,5785784,quartr:2596810,USD; printed; both readers agreed; flag checked against the document; Year-earlier column marked *As adjusted for change in accounting policy.
+Koss,2020Q3,USD,5208295,5410762,quartr:2596800,USD; printed; both readers agreed
+Koss,2020Q4,USD,4929789,4162659,quartr:2596786,USD; printed; both readers agreed
+Koss,2021Q1,USD,3987452,4789441,quartr:413015,USD; printed; both readers agreed; flag checked against the document; Year labels dropped in Quartr text; column order confirmed by tie-out to prior-year release.
+Koss,2021Q2,USD,5420471,3948968,quartr:413014,"USD; printed; both readers agreed; flag checked against the document; Year labels dropped in Quartr text. Year-earlier three-month figure printed here is 3,948,968, one dollar more than 3,948,967 in the FY2020 Q4 release; reported as printed in this document."
+Koss,2021Q3,USD,4365067,5208295,quartr:413013,USD; printed; both readers agreed
+Koss,2021Q4,USD,4415886,4929789,quartr:2596738,USD; printed; both readers agreed; flag checked against the document; Year labels dropped in Quartr text; column order confirmed by tie-out.
+Koss,2022Q1,USD,4634552,3987452,quartr:413012,USD; printed; both readers agreed; flag checked against the document; Year labels dropped in Quartr text; column order confirmed by tie-out.
+Koss,2022Q2,USD,4191761,5420471,quartr:413011,USD; printed; both readers agreed; flag checked against the document; Year labels dropped in Quartr text; column order confirmed by tie-out.
+Koss,2022Q3,USD,3354529,4365067,quartr:413009,USD; printed; both readers agreed
+Koss,2022Q4,USD,3271931,4415886,quartr:148772,USD; printed; both readers agreed
+Koss,2023Q1,USD,3369160,4634552,quartr:178262,USD; printed; both readers agreed
+Roku,2017Q3,USD,67254,64789,quartr:2157142,"USD thousands; printed; both readers agreed; flag checked against the document; Prior-year quarter ended October 1, 2016, not September 30 (as printed)."
+Roku,2017Q4,USD,102824,110024,quartr:2157141,USD thousands; printed; both readers agreed
+Roku,2018Q1,USD,61499,63678,quartr:2157138,USD thousands; printed; both readers agreed; flag checked against the document; Platform row printed above Player from this letter on; Player row read correctly.
+Roku,2018Q2,USD,66469,53651,quartr:2157136,USD thousands; printed; both readers agreed
+Roku,2018Q3,USD,73331,67254,quartr:2157134,USD thousands; printed; both readers agreed
+Roku,2018Q4,USD,124344,102824,quartr:2157133,USD thousands; printed; both readers agreed
+Roku,2019Q1,USD,72509,61499,quartr:2157132,USD thousands; printed; both readers agreed
+Roku,2019Q2,USD,82419,66469,quartr:2157131,USD thousands; printed; both readers agreed
+Roku,2019Q3,USD,81606,73331,quartr:2157129,USD thousands; printed; both readers agreed
+Roku,2019Q4,USD,151611,124344,quartr:2157127,USD thousands; printed; both readers agreed
+Roku,2020Q1,USD,88209,72509,quartr:2157126,"USD thousands; printed; both readers agreed; flag checked against the document; Quartr text breaks the column headings across rows; order (2020, 2019) confirmed by totals."
+Roku,2020Q2,USD,111296,82419,quartr:2157125,USD thousands; printed; both readers agreed
+Roku,2020Q3,USD,132432,81606,quartr:2157123,USD thousands; printed; both readers agreed; flag checked against the document; Column headings slightly garbled in Quartr text ('September
+Roku,2020Q4,USD,178707,151611,quartr:2157122,USD thousands; printed; both readers agreed
+Roku,2021Q1,USD,107657,88209,quartr:2157121,USD thousands; printed; both readers agreed
+Roku,2021Q2,USD,112816,111296,quartr:2157120,USD thousands; printed; both readers agreed; flag checked against the document; Column headings garbled in Quartr text; column order confirmed by six-month totals.
+Roku,2021Q3,USD,97439,132432,quartr:2157119,USD thousands; printed; both readers agreed
+Roku,2021Q4,USD,161747,178707,quartr:2157118,"USD thousands; printed; both readers agreed; flag checked against the document; The year header row is slightly garbled in Quartr text ('2020 2021'), but the column order (2021, 2020) is confirmed by totals."
+Roku,2022Q1,USD,86795,107657,quartr:2157117,USD thousands; printed; both readers agreed
+Roku,2022Q2,USD,91243,112816,quartr:124652,USD thousands; printed; both readers agreed
+Roku,2022Q3,USD,90972,97439,quartr:2157116,USD thousands; printed; both readers agreed
+Fitbit,2015Q2,USD,312666,88504,https://www.sec.gov/Archives/edgar/data/1447599/000144759915000004/exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2015Q3,USD,270814,117997,https://www.sec.gov/Archives/edgar/data/1447599/000144759915000011/q32015exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2015Q4,USD,532363,266220,https://www.sec.gov/Archives/edgar/data/1447599/000144759916000015/q42015exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2016Q1,USD,351685,265309,https://www.sec.gov/Archives/edgar/data/1447599/000144759916000029/q12016exhibit991.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Fiscal quarter ended April 2, 2016 vs prior-year quarter ended March 31, 2015 (4-4-5 calendar change, prior year not adjusted)."
+Fitbit,2016Q2,USD,445192,312666,https://www.sec.gov/Archives/edgar/data/1447599/000144759916000040/q22016exhibit991.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Fiscal quarter ended July 2, 2016 vs prior-year quarter ended June 30, 2015 (4-4-5 calendar change)."
+Fitbit,2016Q3,USD,361239,270814,https://www.sec.gov/Archives/edgar/data/1447599/000144759916000046/q32016exhibit991.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Fiscal quarter ended October 1, 2016 vs prior-year quarter ended September 30, 2015 (4-4-5 calendar change)."
+Fitbit,2016Q4,USD,381484,532363,https://www.sec.gov/Archives/edgar/data/1447599/000144759917000004/q42016exhibit991.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Q4 2016 runs Oct 2 to Dec 31, 2016 vs Oct 1 to Dec 31, 2015 (4-4-5 calendar change)."
+Fitbit,2017Q1,USD,170420,351685,https://www.sec.gov/Archives/edgar/data/1447599/000144759917000026/q12017exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2017Q2,USD,199201,445192,https://www.sec.gov/Archives/edgar/data/1447599/000144759917000058/q22017exhibit991_.htm,USD thousands; printed; both readers agreed
+Fitbit,2017Q3,USD,244204,361239,https://www.sec.gov/Archives/edgar/data/1447599/000162828017010512/q32017exhibit991_.htm,USD thousands; printed; both readers agreed
+Fitbit,2017Q4,USD,330227,381484,https://www.sec.gov/Archives/edgar/data/1447599/000162828018002236/q42017exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2018Q1,USD,139496,170420,https://www.sec.gov/Archives/edgar/data/1447599/000162828018005690/q12018exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2018Q2,USD,182451,199201,https://www.sec.gov/Archives/edgar/data/1447599/000162828018010195/exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2018Q3,USD,230171,244204,https://www.sec.gov/Archives/edgar/data/1447599/000162828018013178/exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2018Q4,USD,328416,330227,https://www.sec.gov/Archives/edgar/data/1447599/000162828019002123/q42018-exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2019Q1,USD,135091,139496,https://www.sec.gov/Archives/edgar/data/1447599/000144759919000015/q12019-exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2019Q2,USD,180862,182451,https://www.sec.gov/Archives/edgar/data/1447599/000144759919000027/q22019exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2019Q3,USD,206654,230171,https://www.sec.gov/Archives/edgar/data/1447599/000144759919000033/q32019exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2019Q4,USD,276409,328416,https://www.sec.gov/Archives/edgar/data/1447599/000144759920000004/q42019exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2020Q1,USD,102039,135091,https://www.sec.gov/Archives/edgar/data/1447599/000144759920000030/q12020exhibit991.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Fiscal Q1 2020 ended April 4, 2020 vs March 30, 2019, so the periods' end dates differ by several days."
+Fitbit,2020Q2,USD,164729,180862,https://www.sec.gov/Archives/edgar/data/1447599/000144759920000048/q22020exhibit991.htm,USD thousands; printed; both readers agreed
+Fitbit,2020Q3,USD,195001,206654,https://www.sec.gov/Archives/edgar/data/1447599/000144759920000062/q32020exhibit991.htm,USD thousands; printed; both readers agreed
+Arlo,2018Q2,USD,110948,79194,https://www.sec.gov/Archives/edgar/data/1736946/000173694618000004/arlo20180701-10q.htm,"USD thousands; printed; both readers agreed; flag checked against the document; Read through WebFetch, which returns a model-extracted table rather than a direct PDF view. The regional lines add up exactly to both totals."
+Arlo,2018Q3,USD,131174,104887,quartr:1869113,USD thousands; printed; both readers agreed
+Arlo,2018Q4,USD,129263,124774,quartr:1869102,"USD thousands; printed; both readers agreed; flag checked against the document; Figure from the first release (FY2018 total $472,023). The note says the 10-K later revised the full year. The Q4 2019 release restates Q4 2018 as $122,158."
+Arlo,2019Q1,USD,57880,100638,quartr:1869100,USD thousands; printed; both readers agreed
+Arlo,2019Q2,USD,83598,110948,quartr:1869090,USD thousands; printed; both readers agreed
+Arlo,2019Q3,USD,106116,131174,quartr:1869085,USD thousands; printed; both readers agreed
+Arlo,2019Q4,USD,122413,122158,quartr:1869075,"USD thousands; printed; both readers agreed; flag checked against the document; The year-earlier figure is the revised Q4 2018 ($122,158), not the first-released $129,263, as the note expects."
+Arlo,2020Q1,USD,65450,57880,quartr:1869073,USD thousands; printed; both readers agreed
+Arlo,2020Q2,USD,66632,83598,quartr:1869070,USD thousands; printed; both readers agreed
+Arlo,2020Q3,USD,110236,106116,quartr:1869064,USD thousands; printed; both readers agreed
+Arlo,2020Q4,USD,114836,122413,quartr:1869052,USD thousands; printed; both readers agreed
+Arlo,2021Q1,USD,82556,65450,quartr:1869053,USD thousands; printed; both readers agreed
+Arlo,2021Q2,USD,98571,66632,quartr:1869051,USD thousands; printed; both readers agreed
+Arlo,2021Q3,USD,111149,110236,quartr:1869046,USD thousands; printed; both readers agreed
+Arlo,2021Q4,USD,142861,114836,quartr:1869005,USD thousands; printed; both readers agreed
+Arlo,2022Q1,USD,124751,82556,quartr:1869015,USD thousands; printed; both readers agreed
+Arlo,2022Q2,USD,118979,98571,quartr:461129,USD thousands; printed; both readers agreed
+Arlo,2022Q3,USD,128157,111149,quartr:461120,"USD thousands; printed; both readers agreed; flag checked against the document; First line of this table in Quartr text is labelled 'United States (U.S.)' but its values (71,040; 74,511) match the Americas totals elsewhere; this does not affect the Total revenue row."
+Arlo,2022Q4,USD,118527,142861,quartr:1866318,USD thousands; printed; both readers agreed
+Arlo,2023Q1,USD,111004,124751,quartr:461119,"USD thousands; printed; both readers agreed; flag checked against the document; This 10-Q labels the row 'Total', not 'Total revenue', and switches to a by-country breakdown (US, Spain, Ireland, Other); the year-earlier regions were recast. The total for the year-earlier quarter matches the original"
