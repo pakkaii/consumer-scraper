@@ -1,243 +1,170 @@
-﻿# Amazon review tone signal
+# Do Amazon reviews predict sales?
 
-Turns one company's Amazon US customer reviews into a quarterly tone signal and tests whether that signal leads the company's reported revenue. First company: Logitech (LOGI). The full brief is in `BUILD_PROMPT.md`.
+**A pre-registered test of whether the mood of Amazon customer reviews tells you how a company's next quarter will go.**
+171,000 reviews scored by a language model · 13 companies · 3 locked-in tests · 200 follow-up explorations · $9.41 in model costs.
 
-**Status:**
+![Python 3.12](https://img.shields.io/badge/python-3.12-257de0)
+![tests](https://img.shields.io/badge/tests-186%20passing-257de0)
+![pre-registered](https://img.shields.io/badge/tests%20pre--registered-3-257de0)
+![result](https://img.shields.io/badge/result-no%20signal-f47230)
 
-- Phase 0 (setup), Phase 1 (catalogue, dataset half) and Phase 2 (historical reviews) are built.
-- Phase 3 (recent reviews) and Phase 8 (weekly update) are on hold. Amazon refused the automated browser and temporarily locked the account used to test it (ASSUMPTIONS.md A3). The study runs on historical data only for now.
-- Phase 4 (Jev walkthrough and 10-review test) and Phase 5 (scoring) are done. An even sample of 72,000 reviews (2,000 from each full fiscal quarter) is scored with an eight-tag rubric: see [docs/phase5_scoring.md](docs/phase5_scoring.md). Claude scored 200 of them as a check ([docs/phase5_agreement.md](docs/phase5_agreement.md)) and the 100 reviews Jev was least sure of. The other 437,848 reviews are not scored.
-- Phase 6 (signal) is done: see [docs/phase6_signal.md](docs/phase6_signal.md) and the charts in `charts/`. Phase 7 (test) is done: the findings are in [report.md](report.md). The prediction rule in [rules.md](rules.md) was approved on 20 Nov 2026 and pre-registered (git tag `phase7-prereg`). The held-out test is done: see [docs/phase7_results.md](docs/phase7_results.md). A second score against two-year growth was added at the owner's request to soften the pandemic base effect. A second test with free market data ([rules2.md](rules2.md)) was approved on 20 Nov 2026 and is collecting its predictors.
+![Scoreboard: no test beat chance](docs/figures/01_scoreboard.png)
 
-## Setup
+## The answer in four lines
 
-You need Python 3.12 or later, git, and [uv](https://docs.astral.sh/uv/getting-started/installation/) (a tool that creates the project's private Python environment and runs commands inside it). All three are already installed on the computer this was built on.
+- **No.** Across three formal tests, no review signal predicted sales better than chance, not for Logitech on its own and not across 12 other consumer-product companies.
+- **Star ratings fared no better than the language model's reading of the text.** Using every review instead of a sample did not help either.
+- **200 more ways of looking** (other delays, streaks, share prices) found nothing that survives the correction for trying so many versions (120 against sales, 80 against share prices).
+- **The one steady pattern runs backwards:** when a company's sales boom, its reviews get slightly *worse*. Reviews seem to react to sales, not foretell them.
 
-1. Open a terminal in this folder (in File Explorer, right-click the folder and choose "Open in Terminal") and install the project's dependencies:
+The one lead worth keeping is not about reviews at all: worldwide PC shipments called whether Logitech's growth would speed up or slow down in 11 of 14 held-out quarters, which is suggestive but not proof (a 9.5% chance of luck against a 2.5% bar).
 
-   ```powershell
-   uv sync
-   ```
+---
 
-2. Create a Vercel account, buy AI Gateway credits (the smallest purchase offered was US$20), switch auto top-up off and create a key with a US$5 budget. The click-by-click steps are in [docs/phase0_setup.md](docs/phase0_setup.md), section 4.
+## Contents
 
-3. Copy the key placeholder file, then paste your key into it after `AI_GATEWAY_API_KEY=`:
+1. [The question](#the-question)
+2. [The data](#the-data)
+3. [The method](#the-method)
+4. [Test 1: Logitech](#test-1--logitech-review-tone-vs-revenue-growth)
+5. [Test 2: free market data](#test-2--pc-shipments-and-google-searches)
+6. [Test 3: twelve companies](#test-3--twelve-companies-ranked-against-each-other)
+7. [Explorations](#explorations-200-more-ways-to-look)
+8. [What we learned](#what-we-learned)
+9. [How the tests were kept honest](#how-the-tests-were-kept-honest)
+10. [Reproduce it](#reproduce-it)
+11. [Repository map](#repository-map)
 
-   ```powershell
-   Copy-Item .env.example .env
-   ```
+The full write-up, with every number and caveat, is in **[docs/REPORT.md](docs/REPORT.md)**.
 
-   ```powershell
-   notepad .env
-   ```
+## The question
 
-   `.env` is git-ignored, so the key never enters the repository.
+Investors sometimes treat online reviews as a window into a company before it reports: if customers sound happier this quarter, perhaps sales are doing better than people think. This project turns that idea into a number and tests it the strict way, by writing the rule down and locking it on GitHub *before* looking at the sales figures it is meant to predict.
 
-4. Check the key. This sends no scoring request, and Vercel's docs list no charge for the lookups it makes:
+## The data
 
-   ```powershell
-   uv run python -m tone_signal.check_gateway
-   ```
+| | |
+|---|---|
+| **Reviews** | [Amazon Reviews 2023](https://huggingface.co/datasets/McAuley-Lab/Amazon-Reviews-2023) (McAuley Lab, Hou et al. 2024): about 85 million reviews scanned in five categories, Amazon US, to September 2023 |
+| **Logitech** | 509,848 reviews of 3,659 products, April 2014 to September 2023 |
+| **12 more companies** | 1,513,131 reviews of 20,109 products: Turtle Beach, GoPro, Garmin, Nintendo, Pilot, Brother, Nikon, Spigen, Koss, Roku, Fitbit, Arlo |
+| **Sales** | Original quarterly filings (SEC, Korean exchange, company investor pages, via Quartr where possible), each figure read twice by two separate Claude agents working independently |
+| **Market data** | IDC's first-printed PC shipment figures, three Google Trends downloads, daily share prices |
 
-5. Run the tests:
+![Review coverage](docs/figures/02_review_coverage.png)
 
-   ```powershell
-   uv run pytest
-   ```
+## The method
 
-Claude work in this project runs on a Claude Max plan through Claude Code. Do not set `ANTHROPIC_API_KEY` anywhere: Claude Code would bill that key instead of the plan. The key check above reports it if one is set.
+```mermaid
+flowchart LR
+    A["Amazon Reviews 2023<br/>~85M reviews"] --> B["Product lists<br/>brand + store rules,<br/>committed before scoring"]
+    B --> C["Even sample per quarter<br/>random-like pick by<br/>hashed review ID"]
+    C --> D["Language model scores tone<br/>-5 to +5, plus a<br/>seller-or-shipping flag"]
+    D --> E["Quarterly signal<br/>this quarter's tone minus<br/>the previous four quarters'"]
+    F["Company filings<br/>read twice, independently"] --> G["Outcome<br/>sales growth, or its<br/>pick-up on last quarter"]
+    E --> H{"Pre-registered test<br/>rules and code tagged<br/>on GitHub first"}
+    G --> H
+    H --> I["Verdict against a<br/>shuffle test"]
+```
 
-## Phase 1: building the catalogue
+**Scoring the reviews.** Each review's title and text (first 4,000 characters) went to a decision model locked to one fixed version, TypeSafe's Jev (`jev-1.14.0`), with a fixed three-question [rubric](rubric.md): how happy is the customer (nine levels from *furious* to *delighted*, stretched to −5…+5), what is the review mostly about, and is it only about the seller or delivery. The model never saw the star rating, yet its tone score lines up with the stars while still separating, say, a grudging 4-star review from a glowing one. Claude re-scored 200 reviews blind as a cross-check: the two agreed on the side of zero 100% of the time, with a correlation of 0.98.
 
-Run these in order. The first three are slow and only need to run once.
+![Tone by star rating](docs/figures/03_tone_by_stars.png)
+
+**The signal.** For each quarter: the average tone of that quarter's sample, minus the average of the previous four quarters. Positive means customers sound happier than they recently did.
+
+**Judging luck.** Every test asks how often a result at least this good would appear if the reviews had nothing to do with sales, by shuffling the outcomes many times (or counting every arrangement exactly). A test passes only if that chance is below its pre-set mark: 5%, 2.5% or 2%, stricter when more than one signal is tried.
+
+## Test 1 — Logitech: review tone vs revenue growth
+
+*Rule ([rules.md](rules.md)), tagged `phase7-prereg` on 20 Nov 2026 before any held-out revenue was loaded:* if the tone signal is above −0.097, predict that revenue grew more than 9.06% on a year earlier. Both thresholds are medians from 24 training quarters. 72,000 reviews were scored (2,000 per quarter).
+
+**Result: 3 of 8 held-out quarters right (FY2022–FY2023), a 75% chance of luck. Does not pass.** *Held out* means kept aside and unseen while the rule was set; Logitech's fiscal year runs April to March. The signal said "above" six times as Logitech's post-pandemic slump set in; growth was above the threshold only once. A free forecast, "same as last quarter", got 7 of 8.
+
+![Test 1](docs/figures/04_test1_logitech.png)
+
+## Test 2 — PC shipments and Google searches
+
+Revenue growth is sticky, so test 2 asked the harder question: will growth **speed up or slow down** compared with last quarter? Two free, public predictors that come out before Logitech reports were locked in ([rules2.md](rules2.md)): IDC's (a market-research firm's) first-printed worldwide PC shipment growth, and search interest in Logitech from three separate Google Trends downloads. Predictions were tagged `phase9-predictions` before the 14 held-out quarters' revenue was loaded.
+
+**Result: PC shipments 11 of 14 (9.5% chance of luck), Google searches 8 of 14 (50%). The pass mark was 2.5%. Does not pass.** PC shipments did beat every free forecast (the best managed 9 of 14) and called both quarters that came after Claude's knowledge cut-off, but 14 quarters is too few to be sure.
+
+![Test 2](docs/figures/05_test2_scorecard.png)
+
+## Test 3 — twelve companies, ranked against each other
+
+One company gives too few quarters to settle anything, so test 3 ([rules3.md](rules3.md)) pooled 12 companies chosen by a fixed filter (listed, a sales line matching the reviewed products, at least 16 quarters with 500+ reviews). Each quarter, the companies were **ranked against each other**: did the ones whose reviews improved most also see their sales growth pick up most? Ranking within the quarter cancels shocks that hit everyone at once, such as the pandemic. Two signals were tested: tone from 250 sampled reviews per company-quarter (99,000 in all), and the average star rating of *every* review.
+
+**Result: tone +0.009 average correlation (42% chance of luck), stars −0.067 (89%), against a 2% pass mark. Neither passes.** A correlation runs from −1 (opposite) through 0 (no link) to +1 (perfect match). Neither does better after removing what two simple forecasts already predict (−0.044 and −0.122).
+
+![Test 3 null distribution](docs/figures/06_test3_null.png)
+
+The signals were locked on GitHub (`phase10-signals`) before any sales figure was loaded. Then two readers who never saw the signals (separate Claude agents) pulled 360 company-quarters from the filings: they agreed on 358, and the other two (a Spigen subtraction) were settled against the documents.
+
+![Per-company links](docs/figures/07_test3_companies.png)
+
+<p align="center"><img src="docs/figures/08_test3_rank_cloud.png" alt="Rank cloud" width="560"></p>
+
+## Explorations: 200 more ways to look
+
+After the tests, at the owner's request, we tried other delays (reviews from up to four quarters before the sales to one quarter after), other readings (two quarters of falling tone in a row, change on a year earlier, and more), and share prices instead of sales. These are explorations, not tests, so each one is judged by the **corrected** chance of luck: how often the *best* of all the versions tried would look this good by chance.
+
+![Explorations](docs/figures/09_explorations.png)
+
+- **Sales, 120 versions:** best corrected chance 6.8%. The owner's idea, two quarters of falling tone then a worse quarter, shows nothing (49% of next quarters fell below the median, against 50% by chance).
+- **Share prices, 80 versions, 10 companies:** best corrected chance 79%. This quarter's reviews against next quarter's share return relative to the market: −0.016.
+- **The red band** in the middle panel is the backwards pattern: worse reviews when sales are booming, about as strong when the reviews come *after* the sales.
+
+## What we learned
+
+1. **A hit rate means nothing without its base rate.** "3 of 8" sounds poor and "11 of 14" sounds strong, but the honest question is how often luck gets there. Every result here is reported against that.
+2. **Free forecasts are a high bar.** "Same as last quarter" got 7 of 8 in the first test. A signal has to beat what you already know, not just beat a coin.
+3. **Reviews look like an echo, not a forecast.** Logitech's tone fell sharply as the pandemic boom began and peaked just before the slump, the opposite of a forecast, and across companies booms come with slightly worse reviews. The likeliest reason is who is buying: more first-time buyers, stock-outs and launch problems.
+4. **Looking many times guarantees something looks good.** 24 of the 120 sales versions had an uncorrected chance under 5%. None survived the correction.
+5. **A null result is still a result, within limits.** The tests would usually find a strong link (50–91% of the time for tone, 97–100% for stars) and would probably miss a weak one, the size some published studies report. The sales figures were often worldwide while the reviews are Amazon US only.
+
+## How the tests were kept honest
+
+| Safeguard | What it did |
+|---|---|
+| **Pre-registration** | Each test's rules and code were committed and tagged on GitHub before the outcomes were loaded: `phase7-prereg`, `phase9-prereg`, `phase9-predictions`, `phase10-prereg`, `phase10-signals` |
+| **Code that refuses to cheat** | Scoring refuses to run unless the tags match GitHub, no pinned file has changed, and the outcome file was first committed after the lock |
+| **Two independent readers** | In all three tests every sales figure was read twice, by separate Claude agents, from the original filings, with disagreements settled against the documents |
+| **Nothing fitted to outcomes** | Tests 2 and 3 fit nothing; test 1's two thresholds come only from training quarters |
+| **Every miss reported** | All quarters and companies are reported, including the ones that look bad |
+| **A fixed spending cap** | Every model call is checked against per-run and project caps before it is sent and logged in a ledger: 171,061 calls, $9.41 of a $10.00 cap |
+| **Stated in advance** | Each rules file lists its own weaknesses, including that the tests are not fully blind |
+
+![Spend](docs/figures/10_spend.png)
+
+## Reproduce it
+
+Needs Python 3.12+, [uv](https://docs.astral.sh/uv/), and the dataset files (see the [run-book](docs/RUNBOOK.md)). The results and every figure except the tone-by-stars chart rebuild from the committed files; that chart also needs the local, git-ignored third-test sample in `data/interim/`, rebuilt from the dataset:
 
 ```powershell
-uv run python -m tone_signal.download
+uv sync
+uv run pytest
+uv run python -m tone_signal.backtest3 score      # test 3 (checks the tags on GitHub first)
+uv run python -m tone_signal.explore3             # exploration: delays and readings
+uv run python -m tone_signal.figures              # every figure in this README
 ```
 
-```powershell
-uv run python -m tone_signal.catalogue_scan
-```
+Scoring new reviews needs a Vercel AI Gateway key and goes through the spend controls; the [run-book](docs/RUNBOOK.md) has the steps.
 
-```powershell
-uv run python -m tone_signal.review_scan
-```
+## Repository map
 
-```powershell
-uv run python -m tone_signal.catalogue
-```
+| Path | What is there |
+|---|---|
+| [docs/REPORT.md](docs/REPORT.md) | The full write-up: methods, every result, caveats |
+| [rules.md](rules.md), [rules2.md](rules2.md), [rules3.md](rules3.md) | The three pre-registered test plans |
+| [rubric.md](rubric.md) | The exact questions the scoring model answered |
+| [report.md](report.md) | The first test's own report |
+| `docs/phase*_*.md`, `docs/exploration*.md` | Each step's generated report |
+| `src/tone_signal/` | The pipeline: catalogue, sampling, scoring with spend controls, signals, the three tests, explorations, figures |
+| `tests/` | 186 tests, including the spend caps and the pre-registration checks |
+| `data/` | Scores, signals, sales figures, predictors and results (no review text) |
+| [ASSUMPTIONS.md](ASSUMPTIONS.md) | Every decision the owner made along the way |
 
-The results and the list of gaps are in [docs/phase1_catalogue.md](docs/phase1_catalogue.md).
+**Data terms.** The review dataset has no licence and was released for research, so this repository is private and contains no review text. Share prices and IDC excerpts are for personal research only.
 
-**Do not run `tone_signal.storefront`.** It was meant to list products on the live Amazon stores. Amazon refused it, and a signed-in test ended with a temporary account lock (ASSUMPTIONS.md A3). The file is kept only as a record.
-
-## Phase 2: historical reviews
-
-Needs the Phase 1 commands to have run first.
-
-```powershell
-uv run python -m tone_signal.historical
-```
-
-It writes `data/reviews.csv` (about 250 MB, kept out of git) and the counts by fiscal quarter in [docs/phase2_reviews.md](docs/phase2_reviews.md).
-
-## Phase 4: scoring with Jev
-
-Every Jev request goes through the spend controls in `src/tone_signal/spend.py`. Always look at the dry run first; it sends nothing.
-
-```powershell
-uv run python -m tone_signal.score --sample ten --dry-run
-```
-
-The real runs are `--sample one --show-raw` (one review, raw request and reply), `--sample ten` (the 10-review test) and `--limit 200` (the next 200 unscored reviews in the sample plan).
-
-The sample plan is the list of reviews to score: 2,000 from each full fiscal quarter, 72,000 in all (ASSUMPTIONS.md A2c). Build it once with:
-
-```powershell
-uv run python -m tone_signal.sample
-```
-
-Raising `per_quarter` under `[sample]` in `config.toml` and running that command again adds more reviews without changing the ones already picked. Until one request has succeeded, a real run also needs `--owner-confirmed-settings`, which you add only after checking that Auto-reload is off and the key budget is set in Vercel. Spend is recorded in `data/ledger.csv`, scores in `data/scores.csv`, and the questions asked are in [rubric.md](rubric.md).
-
-`--all` scores everything left in the sample plan. A run can be stopped at any time and the same command carries on where it stopped. If the computer crashed mid-run, delete `data/score.lock` first.
-
-Phase 6 builds the quarterly signal, its report and the charts from the scores (free, offline):
-
-```powershell
-uv run python -m tone_signal.signal
-```
-
-Phase 7 scores the rule on the training quarters (free, offline). The `--holdout` run refuses to start until rules.md is approved, committed, tagged `phase7-prereg` and pushed:
-
-```powershell
-uv run python -m tone_signal.backtest
-```
-
-The unscored guidance and share-price charts are built from the release files in `data/financials/` and the price files in `data/prices/` (free, offline once the prices are downloaded):
-
-```powershell
-uv run python -m tone_signal.events
-```
-
-After the full run, this writes the summary, the list of lowest-confidence reviews and (once only) the check set:
-
-```powershell
-uv run python -m tone_signal.checks
-```
-
-## Folder layout
-
-Items marked with a phase number do not exist yet.
-
-```
-BUILD_PROMPT.md          the brief
-README.md                this file
-ASSUMPTIONS.md           open decisions and what was assumed
-config.toml              company, marketplace, dates, Jev price, spend caps
-.env                     your AI Gateway key (git-ignored; you create it)
-.env.example             template for .env
-.gitignore               files git must never store (the key, raw downloads)
-pyproject.toml           Python dependencies
-uv.lock                  exact dependency versions, written by uv
-.venv/                   private Python environment made by "uv sync" (git-ignored)
-docs/
-  phase0_setup.md        confirmed facts with sources, Vercel walkthrough
-  phase1_catalogue.md    catalogue results and gaps
-  phase2_reviews.md      review counts by fiscal quarter
-  phase5_agreement.md    Jev against Claude on the same 200 reviews
-  phase5_scoring.md      summary of the full scoring run
-  phase6_signal.md       the quarterly signal, quarter by quarter
-  phase7_training.md     the rule on the training quarters
-  phase7_results.md      the held-out test, all eight quarters
-src/tone_signal/
-  settings.py            loads config.toml and .env, guards Claude billing
-  check_gateway.py       free key check
-  download.py            downloads the dataset files into data/raw/
-  catalogue_scan.py      (Phase 1) wide net: possibly-Logitech products in the dataset
-  review_scan.py         (Phase 1) pulls those products' reviews out of the big files
-  storefront.py          (Phase 1) live storefront collector; blocked by Amazon, do not run
-  catalogue.py           (Phase 1) keep/leave-out rules; writes products.csv and the gap report
-  fiscal.py              turns a date into a fiscal quarter
-  historical.py          (Phase 2) dataset reviews into reviews.csv
-  scrape.py              (Phase 3, on hold) recent reviews
-  sample.py              (Phase 5) picks the reviews to score, evenly by quarter
-  compare.py             (Phase 5) Jev against Claude on the same reviews
-  checks.py              (Phase 5) run summary, lowest-confidence reviews, the 50-review check set
-  spend.py               (Phase 4) caps, ledger, dry run
-  jev.py                 (Phase 4) one Jev request and its response
-  score.py               (Phase 5) scoring runs
-  signal.py              quarterly signal, its report and charts
-  backtest.py            prediction rule, its guards and the held-out test
-  events.py              unscored guidance and share-price charts at each earnings release
-  weekly.py              (Phase 8, on hold) the weekly update command
-tests/                   automated checks, including the "done" checks
-data/
-  products.csv           one row per parent ASIN
-  products_excluded.csv  near-misses left out of the catalogue, with the reason
-  interim/               working files rebuilt by the scripts (git-ignored)
-  reviews.csv            every review, 250 MB (git-ignored)
-  review_counts_by_quarter.csv  reviews per fiscal quarter
-  scores.csv             one row per scored review (filter to the current model and rubric version)
-  sample_plan.csv        the 72,000 reviews chosen for scoring, in scoring order
-  claude_scores.csv      Claude's scores for the 200-review check
-  claude_low_confidence.csv  Claude's scores for the 100 reviews Jev was least sure of
-  ledger.csv             (Phase 4) one row per Jev request
-  signal.csv             one row per fiscal quarter: mean tone, counts, tag shares, signal
-  check_set.csv          the fixed 50 reviews re-scored every week, with their baseline scores
-  backtest_training.csv  the rule quarter by quarter on the training quarters
-  backtest_training_two_year.csv  the same for the second score (two-year growth)
-  backtest_results.csv   the held-out test quarter by quarter (backtest_results_two_year.csv: second score)
-  release_events.csv     each earnings release: price window, LOGI less S&P 500, outlook change
-  financials/            revenue.csv (training quarters), revenue_holdout.csv (held-out quarters, loaded after
-                         the tag), releases.csv and guidance.csv (earnings releases), quartr_standardized_revenue.csv
-                         (cross-check); all read from Quartr
-  prices/                LOGI.json and GSPC.json, daily prices from Yahoo Finance, July 2017 to June 2023
-  raw/                   dataset downloads, about 15 GB (git-ignored)
-charts/                  signal.png, review_counts.png, reason_shares.png, phase7_results.png,
-                         phase7_guidance_and_price.png
-browser_profile/         (Phase 3) saved Amazon sign-in (git-ignored)
-logs/                    run logs and scraper checkpoints (git-ignored)
-rubric.md                the questions Jev is asked
-rules.md                 the prediction rule, committed and tagged before held-out results load
-report.md                the findings, ending with what an expert would notice
-```
-
-## Measured run times and costs
-
-| Step | Run time | Cost |
-|---|---|---|
-| Phase 0 key check, public catalogue part | under 1 second | US$0 (no key used) |
-| Phase 0 key check, with a key | about 2.5 seconds | US$0 (balance US$20 before and after) |
-| Dataset download (10 files, 15 GB) | about 20 minutes at 15 MB a second | US$0 |
-| Metadata scan (4 million products) | about 4 minutes | US$0 |
-| Review scan (85 million reviews) | about 10 minutes | US$0 |
-| Catalogue build | under 1 minute | US$0 |
-| Historical reviews build | about 1 minute | US$0 |
-| Jev 10-review test (10 requests, 11,289 tokens) | about 1 second a request | US$0.000474 (Vercel's usage page shows US$0) |
-| Scoring stage 1: 10 reviews, eight-tag rubric (12,868 tokens) | about 1 second a request | US$0.000540 (projected US$0.000544) |
-| Scoring stage 2: 200 reviews (264,883 tokens) | 1 minute 56 seconds | US$0.011125 (projected US$0.011162) |
-| Scoring stage 3: 1,000 reviews (1,320,517 tokens) | 11 minutes 36 seconds (0.7 seconds a request) | US$0.055462 (projected US$0.055604) |
-| Scoring, the rest: 70,790 reviews in three sittings (93,194,331 tokens; one request failed and succeeded on retry) | 12 hours 37 minutes (0.64 seconds a request) | US$3.914163 (projected US$3.913714) |
-| Whole project so far: 72,011 Jev requests (94,803,888 tokens) | | US$3.981763 by the ledger, matching Vercel's per-request figures exactly |
-| Claude check on the same 200, scored twice | about 1 minute | US$0 on the Jev side; about 510,000 tokens of Claude plan usage |
-| Claude check on the 100 reviews Jev was least sure of, scored twice, plus a review of the checks script | about 3 minutes | US$0 on the Jev side; about 425,000 tokens of Claude plan usage |
-| Summary, low-confidence list and check set (`tone_signal.checks`) | about 5 seconds | US$0 |
-| Phase 6 signal, report and three charts (`tone_signal.signal`) | about 5 seconds | US$0 |
-| Phase 7 training revenue: 16 earnings releases and 6 annual reports read twice from Quartr by Claude agents | about 3.5 minutes | US$0; about 1,960,000 tokens of Claude plan usage |
-| Phase 7 rule proposal: two rounds of independent review | about 8.5 minutes | US$0; about 500,000 tokens of Claude plan usage |
-| Phase 7 training run (`tone_signal.backtest`) | under 1 second | US$0 |
-| Phase 7 two-year check: computed, then rechecked by two independent Claude agents | about 2 minutes | US$0; about 137,000 tokens of Claude plan usage |
-| Phase 7 second-score review: two rounds by independent Claude agents | about 6.5 minutes | US$0; about 433,000 tokens of Claude plan usage |
-| Phase 7 held-out revenue: 6 quarterly reports, 2 annual reports and 8 earnings releases read twice from Quartr | about 2.5 minutes | US$0; about 403,000 tokens of Claude plan usage |
-| Phase 7 held-out run (`tone_signal.backtest --holdout`) | under 1 second | US$0 |
-| Price download: LOGI and S&P 500 daily prices from Yahoo Finance (322 KB) | about 2 seconds | US$0 |
-| Guidance and release times: 24 earnings releases read twice from Quartr | about 2.5 minutes | US$0; about 658,000 tokens of Claude plan usage |
-| Guidance and price charts (`tone_signal.events`) | about 3 seconds | US$0 |
-
-Later phases add their measured figures here.
-
-## Data terms
-
-The review dataset (Amazon Reviews 2023, Hou et al. 2024, arXiv:2403.03952) has no licence and was released for research. Keep this repository private and do not publish review text. Details are in `docs/phase0_setup.md`, section 6.
-
-The share prices in `data/prices/` come from Yahoo Finance's chart endpoint for personal use. Keep them in the private repository and do not republish them. The filing and earnings-release figures in `data/financials/` were read through the owner's Quartr connection from Logitech's public SEC filings.
+<sub>Built with Claude Code. Review scoring by TypeSafe's Jev through Vercel AI Gateway.</sub>
