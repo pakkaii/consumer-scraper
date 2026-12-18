@@ -1,0 +1,121 @@
+measure,signal,target,lag,company_quarters,mean_correlation,score,chance_own,chance_corrected
+tone,vs previous 4 (the test's signal),pick-up in growth,-1,336,-0.0148,-0.2724,0.7856,1.0
+tone,vs previous 4 (the test's signal),pick-up in growth,0,348,0.0093,0.1723,0.8589,1.0
+tone,vs previous 4 (the test's signal),pick-up in growth,1,336,-0.0319,-0.5764,0.5762,1.0
+tone,vs previous 4 (the test's signal),pick-up in growth,2,324,0.1007,1.7739,0.104,0.9859
+tone,vs previous 4 (the test's signal),pick-up in growth,3,312,0.0552,0.9439,0.346,1.0
+tone,vs previous 4 (the test's signal),pick-up in growth,4,300,0.0806,1.3822,0.187,0.9998
+tone,vs previous 4 (the test's signal),growth on a year earlier,-1,348,-0.16,-2.9888,0.0065,0.318
+tone,vs previous 4 (the test's signal),growth on a year earlier,0,348,-0.1337,-2.4296,0.0124,0.7095
+tone,vs previous 4 (the test's signal),growth on a year earlier,1,336,-0.1525,-2.7631,0.0063,0.4637
+tone,vs previous 4 (the test's signal),growth on a year earlier,2,324,-0.0445,-0.7758,0.5172,1.0
+tone,vs previous 4 (the test's signal),growth on a year earlier,3,312,0.0282,0.4868,0.6651,1.0
+tone,vs previous 4 (the test's signal),growth on a year earlier,4,300,0.1005,1.7133,0.1192,0.9915
+tone,change on last quarter,pick-up in growth,-1,336,0.0,0.0001,1.0,1.0
+tone,change on last quarter,pick-up in growth,0,348,-0.0311,-0.5975,0.5483,1.0
+tone,change on last quarter,pick-up in growth,1,348,-0.0417,-0.7869,0.498,1.0
+tone,change on last quarter,pick-up in growth,2,348,0.0901,1.7603,0.1517,0.9876
+tone,change on last quarter,pick-up in growth,3,348,-0.0014,-0.0256,0.9798,1.0
+tone,change on last quarter,pick-up in growth,4,336,0.0652,1.2148,0.2061,1.0
+tone,change on last quarter,growth on a year earlier,-1,348,-0.0342,-0.6646,0.4598,1.0
+tone,change on last quarter,growth on a year earlier,0,360,-0.0495,-0.9383,0.1626,1.0
+tone,change on last quarter,growth on a year earlier,1,360,-0.0923,-1.7544,0.0277,0.9881
+tone,change on last quarter,growth on a year earlier,2,360,-0.034,-0.6509,0.4677,1.0
+tone,change on last quarter,growth on a year earlier,3,348,-0.0307,-0.5903,0.4397,1.0
+tone,change on last quarter,growth on a year earlier,4,336,0.0873,1.6005,0.0454,0.9973
+tone,change on a year earlier,pick-up in growth,-1,336,0.0323,0.5786,0.5738,1.0
+tone,change on a year earlier,pick-up in growth,0,348,0.0459,0.8674,0.3726,1.0
+tone,change on a year earlier,pick-up in growth,1,336,0.0445,0.7865,0.3901,1.0
+tone,change on a year earlier,pick-up in growth,2,324,0.0876,1.5366,0.143,0.9984
+tone,change on a year earlier,pick-up in growth,3,312,0.0514,0.8962,0.3609,1.0
+tone,change on a year earlier,pick-up in growth,4,300,0.0836,1.4282,0.1919,0.9998
+tone,change on a year earlier,growth on a year earlier,-1,348,-0.1794,-3.3784,0.0033,0.142
+tone,change on a year earlier,growth on a year earlier,0,348,-0.1459,-2.6479,0.0143,0.5464
+tone,change on a year earlier,growth on a year earlier,1,336,-0.0764,-1.3731,0.2467,0.9999
+tone,change on a year earlier,growth on a year earlier,2,324,0.0112,0.1999,0.8728,1.0
+tone,change on a year earlier,growth on a year earlier,3,312,0.0577,0.994,0.3838,1.0
+tone,change on a year earlier,growth on a year earlier,4,300,0.1266,2.1959,0.0456,0.8555
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,-1,336,-0.01,-0.1877,0.8522,1.0
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,0,348,-0.0915,-1.7601,0.0787,0.9876
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,1,348,0.0105,0.2013,0.8334,1.0
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,2,348,0.0571,1.1291,0.2926,1.0
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,3,336,0.0456,0.8455,0.3144,1.0
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,4,324,0.0596,1.0555,0.2818,1.0
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,-1,348,-0.0058,-0.1108,0.924,1.0
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,0,360,-0.1087,-2.1796,0.0461,0.865
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,1,360,-0.1313,-2.636,0.0092,0.5559
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,2,348,-0.0895,-1.7568,0.134,0.9877
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,3,336,-0.0138,-0.2756,0.8334,1.0
+tone,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,4,324,0.0527,0.9305,0.4502,1.0
+tone,last 2 quarters vs 4 before,pick-up in growth,-1,336,0.0145,0.2636,0.7728,1.0
+tone,last 2 quarters vs 4 before,pick-up in growth,0,336,-0.0213,-0.3869,0.6802,1.0
+tone,last 2 quarters vs 4 before,pick-up in growth,1,324,0.053,0.9416,0.2953,1.0
+tone,last 2 quarters vs 4 before,pick-up in growth,2,312,0.1151,1.955,0.0203,0.9548
+tone,last 2 quarters vs 4 before,pick-up in growth,3,300,0.0824,1.4218,0.1422,0.9998
+tone,last 2 quarters vs 4 before,pick-up in growth,4,288,0.074,1.237,0.2435,1.0
+tone,last 2 quarters vs 4 before,growth on a year earlier,-1,336,-0.1663,-2.9944,0.0107,0.3146
+tone,last 2 quarters vs 4 before,growth on a year earlier,0,336,-0.1761,-3.1337,0.0106,0.2414
+tone,last 2 quarters vs 4 before,growth on a year earlier,1,324,-0.1139,-2.0244,0.1239,0.933
+tone,last 2 quarters vs 4 before,growth on a year earlier,2,312,0.0044,0.0772,0.9552,1.0
+tone,last 2 quarters vs 4 before,growth on a year earlier,3,300,0.0715,1.2111,0.3407,1.0
+tone,last 2 quarters vs 4 before,growth on a year earlier,4,288,0.1301,2.1928,0.068,0.8579
+stars,vs previous 4 (the test's signal),pick-up in growth,-1,336,-0.0181,-0.3187,0.7631,1.0
+stars,vs previous 4 (the test's signal),pick-up in growth,0,348,-0.0671,-1.2413,0.2205,1.0
+stars,vs previous 4 (the test's signal),pick-up in growth,1,336,-0.0314,-0.566,0.5167,1.0
+stars,vs previous 4 (the test's signal),pick-up in growth,2,324,0.1131,1.9349,0.0453,0.9593
+stars,vs previous 4 (the test's signal),pick-up in growth,3,312,0.0514,0.8577,0.36,1.0
+stars,vs previous 4 (the test's signal),pick-up in growth,4,300,0.1682,2.8279,0.0085,0.4224
+stars,vs previous 4 (the test's signal),growth on a year earlier,-1,348,-0.1054,-1.927,0.1051,0.9609
+stars,vs previous 4 (the test's signal),growth on a year earlier,0,348,-0.1717,-3.1227,0.015,0.2469
+stars,vs previous 4 (the test's signal),growth on a year earlier,1,336,-0.2098,-3.7089,0.0084,0.0679
+stars,vs previous 4 (the test's signal),growth on a year earlier,2,324,-0.108,-1.8915,0.1808,0.9672
+stars,vs previous 4 (the test's signal),growth on a year earlier,3,312,-0.0561,-0.9852,0.4241,1.0
+stars,vs previous 4 (the test's signal),growth on a year earlier,4,300,0.0731,1.2254,0.2804,1.0
+stars,change on last quarter,pick-up in growth,-1,336,0.053,0.9466,0.3969,1.0
+stars,change on last quarter,pick-up in growth,0,348,-0.0906,-1.6652,0.1032,0.9948
+stars,change on last quarter,pick-up in growth,1,348,-0.0131,-0.2463,0.8136,1.0
+stars,change on last quarter,pick-up in growth,2,348,0.087,1.5813,0.1556,0.9976
+stars,change on last quarter,pick-up in growth,3,348,0.0266,0.4864,0.5982,1.0
+stars,change on last quarter,pick-up in growth,4,336,0.0737,1.3387,0.1202,1.0
+stars,change on last quarter,growth on a year earlier,-1,348,-0.0277,-0.4987,0.5866,1.0
+stars,change on last quarter,growth on a year earlier,0,360,-0.051,-0.9709,0.2953,1.0
+stars,change on last quarter,growth on a year earlier,1,360,-0.1092,-2.032,0.0427,0.9296
+stars,change on last quarter,growth on a year earlier,2,360,-0.0901,-1.6833,0.1275,0.9937
+stars,change on last quarter,growth on a year earlier,3,348,-0.0437,-0.8234,0.3371,1.0
+stars,change on last quarter,growth on a year earlier,4,336,0.0278,0.501,0.5208,1.0
+stars,change on a year earlier,pick-up in growth,-1,336,0.0193,0.3469,0.729,1.0
+stars,change on a year earlier,pick-up in growth,0,348,0.0223,0.4114,0.6634,1.0
+stars,change on a year earlier,pick-up in growth,1,336,0.027,0.4735,0.5365,1.0
+stars,change on a year earlier,pick-up in growth,2,324,0.1093,1.8821,0.0636,0.9685
+stars,change on a year earlier,pick-up in growth,3,312,0.0821,1.3867,0.1573,0.9998
+stars,change on a year earlier,pick-up in growth,4,300,0.1242,2.1172,0.0544,0.8966
+stars,change on a year earlier,growth on a year earlier,-1,348,-0.1552,-2.871,0.0383,0.3928
+stars,change on a year earlier,growth on a year earlier,0,348,-0.1705,-3.0272,0.0418,0.2934
+stars,change on a year earlier,growth on a year earlier,1,336,-0.1451,-2.5662,0.0843,0.607
+stars,change on a year earlier,growth on a year earlier,2,324,-0.0445,-0.7803,0.6101,1.0
+stars,change on a year earlier,growth on a year earlier,3,312,0.0314,0.5432,0.6851,1.0
+stars,change on a year earlier,growth on a year earlier,4,300,0.1333,2.2698,0.0681,0.8143
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,-1,336,-0.0236,-0.4238,0.6329,1.0
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,0,348,-0.1078,-1.9901,0.0563,0.9444
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,1,348,-0.0085,-0.169,0.8596,1.0
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,2,348,0.1096,2.1378,0.0182,0.8864
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,3,336,0.0725,1.3169,0.186,1.0
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",pick-up in growth,4,324,0.0263,0.4956,0.6592,1.0
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,-1,348,0.0247,0.4644,0.687,1.0
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,0,360,-0.0992,-1.9273,0.1108,0.9609
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,1,360,-0.139,-2.7958,0.0296,0.4399
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,2,348,-0.0583,-1.1566,0.3549,1.0
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,3,336,0.0111,0.204,0.8778,1.0
+stars,"two quarters in a row (+1 up, -1 down, 0 mixed)",growth on a year earlier,4,324,0.0269,0.5072,0.6842,1.0
+stars,last 2 quarters vs 4 before,pick-up in growth,-1,336,-0.0024,-0.044,0.9665,1.0
+stars,last 2 quarters vs 4 before,pick-up in growth,0,336,-0.0274,-0.4849,0.5589,1.0
+stars,last 2 quarters vs 4 before,pick-up in growth,1,324,0.0487,0.8437,0.3096,1.0
+stars,last 2 quarters vs 4 before,pick-up in growth,2,312,0.0803,1.3521,0.159,1.0
+stars,last 2 quarters vs 4 before,pick-up in growth,3,300,0.1237,2.0596,0.0198,0.9204
+stars,last 2 quarters vs 4 before,pick-up in growth,4,288,0.1085,1.776,0.0574,0.9855
+stars,last 2 quarters vs 4 before,growth on a year earlier,-1,336,-0.1387,-2.4976,0.0662,0.6582
+stars,last 2 quarters vs 4 before,growth on a year earlier,0,336,-0.1703,-2.9951,0.0453,0.3141
+stars,last 2 quarters vs 4 before,growth on a year earlier,1,324,-0.1243,-2.1414,0.1665,0.8854
+stars,last 2 quarters vs 4 before,growth on a year earlier,2,312,-0.0504,-0.8731,0.5492,1.0
+stars,last 2 quarters vs 4 before,growth on a year earlier,3,300,0.0396,0.6765,0.6148,1.0
+stars,last 2 quarters vs 4 before,growth on a year earlier,4,288,0.1512,2.4842,0.0624,0.6697
